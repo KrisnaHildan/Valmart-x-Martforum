@@ -73,11 +73,13 @@ function onEdit(e) {
       sheet.getRange(effStartRow, APP_CONSTANTS.DB_COLS.DAY, effNumRows, 1).setValues(dayOut);
     }
 
-    // Jika Link Draft (Col I), Status (Col J), atau Catatan (Col K) diedit -> isi Update Terakhir (Col L)
+    // Jika Link Draft (I), Status (J), Catatan (K), Link Live (M), atau Total Views (N) diedit -> isi Update Terakhir (L)
     const editedTeamCols =
       (startCol <= APP_CONSTANTS.DB_COLS.DRAFT_LINK && endCol >= APP_CONSTANTS.DB_COLS.DRAFT_LINK) ||
       (startCol <= APP_CONSTANTS.DB_COLS.STATUS && endCol >= APP_CONSTANTS.DB_COLS.STATUS) ||
-      (startCol <= APP_CONSTANTS.DB_COLS.NOTES && endCol >= APP_CONSTANTS.DB_COLS.NOTES);
+      (startCol <= APP_CONSTANTS.DB_COLS.NOTES && endCol >= APP_CONSTANTS.DB_COLS.NOTES) ||
+      (startCol <= APP_CONSTANTS.DB_COLS.LIVE_LINK && endCol >= APP_CONSTANTS.DB_COLS.LIVE_LINK) ||
+      (startCol <= APP_CONSTANTS.DB_COLS.VIEWS && endCol >= APP_CONSTANTS.DB_COLS.VIEWS);
 
     if (editedTeamCols) {
       const now = new Date();
@@ -179,10 +181,12 @@ function scheduledDailyEmailDigest() {
     if (isTaskLate(dt, status, today)) {
       lateItems.push(`${formatDateIso(dt)} | ${label}`);
     }
-    if (dt.getTime() === today.getTime()) {
-      todayItems.push(label);
-    } else if (dt.getTime() === tomorrow.getTime()) {
-      tomorrowItems.push(label);
+    if (status !== "⚫ Cancel Upload") {
+      if (dt.getTime() === today.getTime()) {
+        todayItems.push(label);
+      } else if (dt.getTime() === tomorrow.getTime()) {
+        tomorrowItems.push(label);
+      }
     }
   }
 

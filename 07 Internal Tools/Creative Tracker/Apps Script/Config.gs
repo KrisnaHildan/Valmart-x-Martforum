@@ -38,7 +38,9 @@ const APP_CONSTANTS = {
     DRAFT_LINK: 9,  // I
     STATUS: 10,     // J
     NOTES: 11,      // K
-    UPDATED_AT: 12  // L
+    UPDATED_AT: 12, // L
+    LIVE_LINK: 13,  // M
+    VIEWS: 14       // N
   },
 
   DB_HEADERS: [
@@ -52,7 +54,9 @@ const APP_CONSTANTS = {
     "🎬 Link Draft Preview",
     "Status",
     "Catatan Review / Feedback",
-    "Update Terakhir"
+    "Update Terakhir",
+    "🔗 Link Live Post",
+    "👁️ Total Views"
   ],
 
   COLORS: {
@@ -80,7 +84,8 @@ const APP_CONSTANTS = {
       "🟠 In Review": { bg: "#FFEDD5", text: "#9A3412" },
       "🔴 Revision": { bg: "#FEE2E2", text: "#991B1B" },
       "🟢 Approved": { bg: "#DCFCE7", text: "#166534" },
-      "🟣 Published": { bg: "#EDE9FE", text: "#5B21B6" }
+      "🟣 Published": { bg: "#EDE9FE", text: "#5B21B6" },
+      "⚫ Cancel Upload": { bg: "#E2E8F0", text: "#334155" }
     }
   },
 
@@ -105,7 +110,8 @@ const APP_CONSTANTS = {
       "🟠 In Review",
       "🔴 Revision",
       "🟢 Approved",
-      "🟣 Published"
+      "🟣 Published",
+      "⚫ Cancel Upload"
     ]
   }
 };
@@ -116,6 +122,16 @@ const APP_CONSTANTS = {
  */
 function setupConfigSheet(sheet, clearExisting) {
   if (!clearExisting && sheet.getLastRow() >= 10) {
+    // Pastikan status default baru (misal ⚫ Cancel Upload) ikut masuk ke daftar J7:J20 tanpa menimpa pengaturan user
+    const existingStatuses = sheet.getRange("J7:J20").getValues().map(r => String(r[0] || "").trim());
+    let nextEmptyIdx = existingStatuses.findIndex(v => v === "");
+    APP_CONSTANTS.DEFAULTS.STATUSES.forEach(st => {
+      if (!existingStatuses.includes(st) && nextEmptyIdx !== -1 && nextEmptyIdx < 14) {
+        sheet.getRange(7 + nextEmptyIdx, 10).setValue(st).setFontFamily(APP_CONSTANTS.FONT_FAMILY).setFontSize(9.5);
+        existingStatuses[nextEmptyIdx] = st;
+        nextEmptyIdx = existingStatuses.findIndex(v => v === "");
+      }
+    });
     return;
   }
 

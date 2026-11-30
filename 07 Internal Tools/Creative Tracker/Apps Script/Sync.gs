@@ -389,11 +389,12 @@ function parseMarkdownSchedule(markdownText) {
 function upsertScheduleToDatabase(dbSheet, parsedRows, config, options) {
   const opts = options || {};
   const startRow = APP_CONSTANTS.DB_START_ROW;
+  const totalCols = APP_CONSTANTS.DB_HEADERS.length;
   const lastRow = dbSheet.getLastRow();
   const numExisting = lastRow >= startRow ? (lastRow - startRow + 1) : 0;
 
-  const existingVals = numExisting > 0 ? dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, numExisting, 11).getValues() : [];
-  const existingFormulas = numExisting > 0 ? dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, numExisting, 11).getFormulas() : [];
+  const existingVals = numExisting > 0 ? dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, numExisting, totalCols).getValues() : [];
+  const existingFormulas = numExisting > 0 ? dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, numExisting, totalCols).getFormulas() : [];
 
   const existingById = {};
   const outputRows = [];
@@ -517,7 +518,9 @@ function upsertScheduleToDatabase(dbSheet, parsedRows, config, options) {
         "",               // I: Link Draft Preview (kosong untuk tim)
         "⚪ Draft",       // J: Status default
         "",               // K: Catatan Review
-        new Date()        // L: Update Terakhir
+        new Date(),       // L: Update Terakhir
+        "",               // M: Link Live Post (opsional tim)
+        ""                // N: Total Views (opsional tim)
       ]);
       existingById[item.id] = newIdx;
       added++;
@@ -583,13 +586,14 @@ function upsertScheduleToDatabase(dbSheet, parsedRows, config, options) {
   }
 
   if (outputRows.length > 0) {
-    const targetRange = dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, outputRows.length, 11);
+    const targetRange = dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.ID, outputRows.length, totalCols);
     targetRange.setValues(outputRows);
     dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DATE, outputRows.length, 1).setNumberFormat("yyyy-mm-dd");
     dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.UPDATED_AT, outputRows.length, 1).setNumberFormat("yyyy-mm-dd hh:mm");
+    dbSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.VIEWS, outputRows.length, 1).setNumberFormat("#,##0");
   }
   if (numExisting > outputRows.length) {
-    dbSheet.getRange(startRow + outputRows.length, APP_CONSTANTS.DB_COLS.ID, numExisting - outputRows.length, 11).clearContent();
+    dbSheet.getRange(startRow + outputRows.length, APP_CONSTANTS.DB_COLS.ID, numExisting - outputRows.length, totalCols).clearContent();
   }
   SpreadsheetApp.flush();
 

@@ -218,9 +218,9 @@ function formatDatabaseSheet(sheet, clearExisting) {
 
   sheet.setTabColor(APP_CONSTANTS.COLORS.ACCENT);
 
-  const totalCols = APP_CONSTANTS.DB_HEADERS.length; // 11 kolom (B..L)
+  const totalCols = APP_CONSTANTS.DB_HEADERS.length; // 13 kolom (B..N)
   const startCol = APP_CONSTANTS.DB_COLS.ID;         // 2 (B)
-  const endColLetter = columnToLetter(startCol + totalCols - 1); // L
+  const endColLetter = columnToLetter(startCol + totalCols - 1); // N
 
   // Title Banner (C2:L2 agar tidak terpotong kolom B yang disembunyikan)
   sheet.getRange(`B2:${endColLetter}2`).breakApart();
@@ -312,7 +312,9 @@ function formatDatabaseSheet(sheet, clearExisting) {
     [9, 150],  // I Link Draft
     [10, 135], // J Status
     [11, 230], // K Catatan
-    [12, 135]  // L Update Terakhir
+    [12, 135], // L Update Terakhir
+    [13, 150], // M Link Live Post
+    [14, 110]  // N Total Views
   ];
   widths.forEach(([col, w]) => sheet.setColumnWidth(col, w));
 
@@ -388,7 +390,8 @@ function applyDatabaseProtection(sheet, capacityRows) {
   protection.setUnprotectedRanges([
     sheet.getRange("D4"),
     sheet.getRange("F4"),
-    sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DRAFT_LINK, rows, 3) // I..K (Link Draft, Status, Catatan)
+    sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DRAFT_LINK, rows, 3), // I..K (Link Draft, Status, Catatan)
+    sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.LIVE_LINK, rows, 2)   // M..N (Link Live Post, Total Views)
   ]);
   protection.setWarningOnly(true);
 }
@@ -454,9 +457,19 @@ function applyDatabaseValidationsAndRules(sheet, capacityRows) {
     .setDataValidation(dateRule)
     .setNumberFormat("yyyy-mm-dd");
 
-  // Format timestamp Update Terakhir
+  // Format timestamp Update Terakhir & Total Views
   sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.UPDATED_AT, maxRows, 1)
     .setNumberFormat("yyyy-mm-dd hh:mm");
+
+  const viewsRule = SpreadsheetApp.newDataValidation()
+    .requireNumberGreaterThanOrEqualTo(0)
+    .setAllowInvalid(false)
+    .setHelpText("Masukkan angka Total Views (>= 0)")
+    .build();
+  sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.VIEWS, maxRows, 1)
+    .setDataValidation(viewsRule)
+    .setNumberFormat("#,##0")
+    .setHorizontalAlignment("right");
 
   // Dropdown dari tab ⚙️ Config (supaya dinamis tanpa edit kode)
   if (configSheet) {
@@ -495,12 +508,12 @@ function applyDatabaseValidationsAndRules(sheet, capacityRows) {
     );
   });
 
-  // Highlight merah untuk baris TELAT (Tanggal < TODAY() & Tanggal tidak kosong & Status <> Published)
+  // Highlight merah untuk baris TELAT (Tanggal < TODAY() & Tanggal tidak kosong & Status <> Published/Cancel Upload)
   const isIndo = isIndonesianLocale();
-  const rowHighlightRange = sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DATE, maxRows, 10); // C..L
+  const rowHighlightRange = sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DATE, maxRows, APP_CONSTANTS.DB_HEADERS.length - 1); // C..N
   rules.push(
     SpreadsheetApp.newConditionalFormatRule()
-      .whenFormulaSatisfied(localizeFormula(`=AND($C${startRow}<>"", $C${startRow}<TODAY(), $J${startRow}<>"🟣 Published")`, isIndo))
+      .whenFormulaSatisfied(localizeFormula(`=AND($C${startRow}<>"", $C${startRow}<TODAY(), $J${startRow}<>"🟣 Published", $J${startRow}<>"⚫ Cancel Upload")`, isIndo))
       .setBackground(APP_CONSTANTS.COLORS.LATE_BG)
       .setFontColor(APP_CONSTANTS.COLORS.LATE_TEXT)
       .setRanges([rowHighlightRange])

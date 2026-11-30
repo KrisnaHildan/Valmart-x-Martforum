@@ -105,13 +105,13 @@ function getMondayOfWeek(refDate) {
 }
 
 /**
- * Menentukan apakah sebuah konten berstatus TELAT (tanggal < hari ini dan belum Published).
+ * Menentukan apakah sebuah konten berstatus TELAT (tanggal < hari ini dan belum Published/Cancel Upload).
  */
 function isTaskLate(dateVal, statusVal, todayRef) {
   const dt = parseDateSafe(dateVal);
   if (!dt) return false;
   const status = String(statusVal || "").trim();
-  if (status === "🟣 Published") return false;
+  if (status === "🟣 Published" || status === "⚫ Cancel Upload") return false;
 
   const ref = todayRef || new Date();
   const todayMidnight = new Date(ref.getFullYear(), ref.getMonth(), ref.getDate());

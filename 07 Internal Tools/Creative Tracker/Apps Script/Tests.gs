@@ -36,6 +36,7 @@ function testRunAll() {
   const refToday = new Date(2026, 10, 25); // 25 Nov 2026
   assert("Deteksi Telat: tanggal kemarin + Draft = TELAT", isTaskLate("2026-11-24", "⚪ Draft", refToday) === true);
   assert("Deteksi Telat: tanggal kemarin + Published = AMAN", isTaskLate("2026-11-24", "🟣 Published", refToday) === false);
+  assert("Deteksi Telat: tanggal kemarin + Cancel Upload = AMAN", isTaskLate("2026-11-24", "⚫ Cancel Upload", refToday) === false);
   assert("Deteksi Telat: hari ini + Draft = AMAN", isTaskLate("2026-11-25", "⚪ Draft", refToday) === false);
 
   const fEn = '=SPARKLINE({COUNTIFS(A, B), COUNTIFS(C, D)}, {"charttype", "bar"; "max", MAX(1, C12); "label", "Aman, oke"})';
@@ -146,6 +147,8 @@ function testRunAll() {
     tempSheet.getRange(rowMid, APP_CONSTANTS.DB_COLS.DRAFT_LINK).setValue("https://drive.google.com/draft-helmy");
     tempSheet.getRange(rowMid, APP_CONSTANTS.DB_COLS.STATUS).setValue("🟠 In Review");
     tempSheet.getRange(rowMid, APP_CONSTANTS.DB_COLS.NOTES).setValue("Sudah oke, tinggal ACC");
+    tempSheet.getRange(rowMid, APP_CONSTANTS.DB_COLS.LIVE_LINK).setValue("https://instagram.com/reel/abc");
+    tempSheet.getRange(rowMid, APP_CONSTANTS.DB_COLS.VIEWS).setValue(15400);
 
     // Simulasi link 404 pada MART + tag [Tidak ada di GitHub] pada rowMid
     const row2Url = buildGithubBlobUrl(dummyCfg, parsed.rows[1].fileNaskah);
@@ -164,6 +167,8 @@ function testRunAll() {
     const savedStatus = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.STATUS).getValue();
     const savedDraft = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.DRAFT_LINK).getValue();
     const savedNotes = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.NOTES).getValue();
+    const savedLiveLink = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.LIVE_LINK).getValue();
+    const savedViews = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.VIEWS).getValue();
     const savedTopic = tempSheet.getRange(startRow, APP_CONSTANTS.DB_COLS.TOPIC).getValue();
     const recoveredLabel = tempSheet.getRange(startRow + 1, APP_CONSTANTS.DB_COLS.SCRIPT_LINK).getValue();
     const recoveredNote = tempSheet.getRange(startRow + 1, APP_CONSTANTS.DB_COLS.NOTES).getValue();
@@ -173,6 +178,7 @@ function testRunAll() {
     assert("Sync #2: Status tim tetap utuh", savedStatus === "🟠 In Review", `${savedStatus} | ${diagC6}`);
     assert("Sync #2: Link Draft tim tetap utuh", savedDraft === "https://drive.google.com/draft-helmy", `${savedDraft} | ${diagC6}`);
     assert("Sync #2: Catatan Review tim tetap utuh", savedNotes === "Sudah oke, tinggal ACC", `${savedNotes} | ${diagC6}`);
+    assert("Sync #2: Link Live & Total Views tim tetap utuh", savedLiveLink === "https://instagram.com/reel/abc" && savedViews === 15400, `${savedLiveLink} / ${savedViews}`);
     assert("Sync #2: Topik dari GitHub terupdate", savedTopic === "Mid-Month ACE Bounty (Revisi Judul)", `${savedTopic} | ${diagC6}`);
     assert("Sync #2: Label Link 404 pulih & tag missing dibersihkan", recoveredLabel === "📖 Buka Naskah" && recoveredNote === "Catatan lama", `${recoveredNote} | ${diagC6}`);
     assert("Sync #2: Baris hilang dari GitHub otomatis dihapus", clearedTrailingId === "", `${clearedTrailingId} | ${diagC6}`);

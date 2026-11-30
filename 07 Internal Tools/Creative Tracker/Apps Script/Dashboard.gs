@@ -31,17 +31,17 @@ function renderDashboard() {
   const cfgName = `'${APP_CONSTANTS.SHEETS.CONFIG}'`;
   const dbStart = APP_CONSTANTS.DB_START_ROW;
 
-  // Pastikan minimal 26 kolom (A..Z) agar kolom bantu tersembunyi O..Z selalu tersedia
-  if (sheet.getMaxColumns() < 26) {
-    sheet.insertColumnsAfter(sheet.getMaxColumns(), 26 - sheet.getMaxColumns());
+  // Pastikan minimal 33 kolom (A..AG) agar kolom bantu tersembunyi O..AG selalu tersedia
+  if (sheet.getMaxColumns() < 33) {
+    sheet.insertColumnsAfter(sheet.getMaxColumns(), 33 - sheet.getMaxColumns());
   }
   sheet.showColumns(1, 14);
-  sheet.hideColumns(15, 12);
+  sheet.hideColumns(15, 19);
 
   // Lepas proteksi, merge lama, & conditional formatting sebelum clear, lalu pasang lagi di akhir
   sheet.getProtections(SpreadsheetApp.ProtectionType.SHEET).forEach(p => p.remove());
   sheet.clearConditionalFormatRules();
-  sheet.getRange(1, 1, Math.max(sheet.getMaxRows(), 50), Math.max(sheet.getMaxColumns(), 26)).breakApart();
+  sheet.getRange(1, 1, Math.max(sheet.getMaxRows(), 70), Math.max(sheet.getMaxColumns(), 33)).breakApart();
   sheet.clear();
   sheet.setTabColor("#10B981");
 
@@ -153,8 +153,8 @@ function renderDashboard() {
 
   createScoreCard(sheet, "L6:M6", "L7:M7", "L8:M8",
     "🚨 KONTEN TELAT",
-    f(`=COUNTIFS(${dbName}!$C$${dbStart}:$C, "<" & TODAY(), ${dbName}!$C$${dbStart}:$C, "<>", ${statusRange}, "<>🟣 Published")`),
-    "Semua Bulan (Lewat & Blm Publish)",
+    f(`=COUNTIFS(${dbName}!$C$${dbStart}:$C, "<" & TODAY(), ${dbName}!$C$${dbStart}:$C, "<>", ${statusRange}, "<>🟣 Published", ${statusRange}, "<>⚫ Cancel Upload")`),
+    "Semua Bulan (Belum Selesai)",
     APP_CONSTANTS.COLORS.LATE_BG, APP_CONSTANTS.COLORS.LATE_TEXT, APP_CONSTANTS.COLORS.LATE_BORDER
   );
 
@@ -357,7 +357,7 @@ function renderDashboard() {
   const lateHeaderRow = Math.max(bBarRow + 2, 22);
   sheet.setRowHeight(lateHeaderRow - 1, 14);
   sheet.getRange(lateHeaderRow, 2, 1, 12).merge()
-    .setValue("⏰ DAFTAR KONTEN TELAT - SEMUA BULAN (LEWAT TANGGAL & BELUM PUBLISHED)")
+    .setValue("⏰ DAFTAR KONTEN TELAT - SEMUA BULAN (LEWAT TANGGAL & BELUM PUBLISHED / CANCEL)")
     .setFontFamily(APP_CONSTANTS.FONT_FAMILY)
     .setFontSize(10)
     .setFontWeight("bold")
@@ -387,7 +387,7 @@ function renderDashboard() {
   const lateDataRow = lateSubRow + 1;
   const lateDisplayRows = 15;
   sheet.getRange(lateDataRow, 15).setFormula(f(
-    `=IFERROR(SORT(FILTER({${dbName}!$C$${dbStart}:$C, ${dbName}!$E$${dbStart}:$E, ${dbName}!$F$${dbStart}:$F, ${dbName}!$G$${dbStart}:$G, ${dbName}!$J$${dbStart}:$J, ${dbName}!$K$${dbStart}:$K}, ${dbName}!$C$${dbStart}:$C<>"", ${dbName}!$C$${dbStart}:$C<TODAY(), ${dbName}!$J$${dbStart}:$J<>"🟣 Published"), 1, TRUE), {"-", "-", "-", "✅ Tidak ada konten telat!", "-", "-"})`
+    `=IFERROR(SORT(FILTER({${dbName}!$C$${dbStart}:$C, ${dbName}!$E$${dbStart}:$E, ${dbName}!$F$${dbStart}:$F, ${dbName}!$G$${dbStart}:$G, ${dbName}!$J$${dbStart}:$J, ${dbName}!$K$${dbStart}:$K}, ${dbName}!$C$${dbStart}:$C<>"", ${dbName}!$C$${dbStart}:$C<TODAY(), ${dbName}!$J$${dbStart}:$J<>"🟣 Published", ${dbName}!$J$${dbStart}:$J<>"⚫ Cancel Upload"), 1, TRUE), {"-", "-", "-", "✅ Tidak ada konten telat!", "-", "-"})`
   ));
 
   const colBFormulas = [];
@@ -459,6 +459,124 @@ function renderDashboard() {
       .build()
   ];
   sheet.setConditionalFormatRules(cfRules);
+
+  // -------------------------------------------------------------------------
+  // SECTION PERFORMA VIEWS & CANCEL UPLOAD (BULAN TERPILIH, helper di AB..AG)
+  // -------------------------------------------------------------------------
+  const viewsRange = `${dbName}!$N$${dbStart}:$N`;
+  const liveLinkRange = `${dbName}!$M$${dbStart}:$M`;
+  const viewsSectionRow = lateOverflowRow + 2;
+  sheet.setRowHeight(viewsSectionRow - 1, 14);
+
+  sheet.getRange(viewsSectionRow, 2, 1, 12).merge()
+    .setValue("👁️ PERFORMA VIEWS & KONTEN BATAL (BULAN TERPILIH)")
+    .setFontFamily(APP_CONSTANTS.FONT_FAMILY)
+    .setFontSize(10)
+    .setFontWeight("bold")
+    .setBackground(APP_CONSTANTS.COLORS.SUBHEADER_BG)
+    .setFontColor(APP_CONSTANTS.COLORS.SUBHEADER_TEXT)
+    .setHorizontalAlignment("center")
+    .setVerticalAlignment("middle");
+  sheet.setRowHeight(viewsSectionRow, 28);
+
+  const viewsCardRow = viewsSectionRow + 1;
+  sheet.setRowHeight(viewsCardRow, 20);
+  sheet.setRowHeight(viewsCardRow + 1, 34);
+  sheet.setRowHeight(viewsCardRow + 2, 20);
+
+  createScoreCard(sheet, `B${viewsCardRow}:E${viewsCardRow}`, `B${viewsCardRow + 1}:E${viewsCardRow + 1}`, `B${viewsCardRow + 2}:E${viewsCardRow + 2}`,
+    "👁️ TOTAL VIEWS (BULAN INI)",
+    f(`=SUMIFS(${viewsRange}, ${dateCondStart}, ${dateCondEnd})`),
+    f(`=IF(COUNTIFS(${dateCondStart}, ${dateCondEnd}, ${viewsRange}, ">0")>0, "Rata-rata: " & TEXT(AVERAGEIFS(${viewsRange}, ${dateCondStart}, ${dateCondEnd}, ${viewsRange}, ">0"), "#,##0") & " / konten", "Isi kolom Total Views di Database")`),
+    "#EEF2FF", "#3730A3", "#A5B4FC"
+  );
+  sheet.getRange(`B${viewsCardRow + 1}:E${viewsCardRow + 1}`).setNumberFormat("#,##0");
+
+  createScoreCard(sheet, `F${viewsCardRow}:I${viewsCardRow}`, `F${viewsCardRow + 1}:I${viewsCardRow + 1}`, `F${viewsCardRow + 2}:I${viewsCardRow + 2}`,
+    "🏆 VIEWS TERTINGGI",
+    f(`=IFERROR(MAX(FILTER(${viewsRange}, ${dbName}!$C$${dbStart}:$C>=DATE($E$4,$C$4,1), ${dbName}!$C$${dbStart}:$C<=EOMONTH(DATE($E$4,$C$4,1),0), ${viewsRange}>0)), 0)`),
+    "Rekor views 1 konten bulan ini",
+    "#F0FDF4", "#166534", "#86EFAC"
+  );
+  sheet.getRange(`F${viewsCardRow + 1}:I${viewsCardRow + 1}`).setNumberFormat("#,##0");
+
+  createScoreCard(sheet, `J${viewsCardRow}:M${viewsCardRow}`, `J${viewsCardRow + 1}:M${viewsCardRow + 1}`, `J${viewsCardRow + 2}:M${viewsCardRow + 2}`,
+    "⚫ CANCEL UPLOAD",
+    f(`=COUNTIFS(${dateCondStart}, ${dateCondEnd}, ${statusRange}, "⚫ Cancel Upload")`),
+    "Konten batal (bebas tag telat)",
+    "#F1F5F9", "#334155", "#CBD5E1"
+  );
+
+  // Top 5 Konten Views Tertinggi
+  const topTitleRow = viewsCardRow + 4;
+  sheet.setRowHeight(topTitleRow - 1, 10);
+  sheet.getRange(topTitleRow, 2, 1, 12).merge()
+    .setValue("🏆 TOP 5 KONTEN VIEWS TERTINGGI (BULAN TERPILIH)")
+    .setFontFamily(APP_CONSTANTS.FONT_FAMILY)
+    .setFontSize(9.5)
+    .setFontWeight("bold")
+    .setBackground("#334155")
+    .setFontColor("#FFFFFF")
+    .setHorizontalAlignment("center")
+    .setVerticalAlignment("middle");
+  sheet.setRowHeight(topTitleRow, 26);
+
+  const topSubRow = topTitleRow + 1;
+  sheet.getRange(topSubRow, 2, 1, 12).setValues([
+    ["Tanggal", "Brand", "PIC & Role", "", "Topik & Hook", "", "", "", "Link Live Post", "", "Total Views", ""]
+  ]);
+  sheet.getRange(topSubRow, 4, 1, 2).merge();  // D:E PIC
+  sheet.getRange(topSubRow, 6, 1, 4).merge();  // F:I Topik
+  sheet.getRange(topSubRow, 10, 1, 2).merge(); // J:K Link Live
+  sheet.getRange(topSubRow, 12, 1, 2).merge(); // L:M Views
+  sheet.getRange(topSubRow, 2, 1, 12)
+    .setFontFamily(APP_CONSTANTS.FONT_FAMILY)
+    .setFontSize(9)
+    .setFontWeight("bold")
+    .setBackground("#F1F5F9")
+    .setFontColor("#475569")
+    .setHorizontalAlignment("center")
+    .setBorder(true, true, true, true, true, true, APP_CONSTANTS.COLORS.BORDER, SpreadsheetApp.BorderStyle.SOLID);
+  sheet.setRowHeight(topSubRow, 24);
+
+  const topDataRow = topSubRow + 1;
+  const topDisplayRows = 5;
+  // Helper di AB..AG (col 28..33)
+  sheet.getRange(topDataRow, 28).setFormula(f(
+    `=IFERROR(ARRAY_CONSTRAIN(SORT(FILTER({${dbName}!$C$${dbStart}:$C, ${dbName}!$E$${dbStart}:$E, ${dbName}!$F$${dbStart}:$F, ${dbName}!$G$${dbStart}:$G, ${liveLinkRange}, ${viewsRange}}, ${dbName}!$C$${dbStart}:$C>=DATE($E$4,$C$4,1), ${dbName}!$C$${dbStart}:$C<=EOMONTH(DATE($E$4,$C$4,1),0), ${viewsRange}>0), 6, FALSE), 5, 6), {"-", "-", "-", "Belum ada data views di bulan ini", "-", 0})`
+  ));
+
+  const topB = [], topC = [], topD = [], topF = [], topJ = [], topL = [];
+  for (let i = 0; i < topDisplayRows; i++) {
+    const r = topDataRow + i;
+    sheet.setRowHeight(r, 24);
+    topB.push([f(`=IF($AB${r}="", "", $AB${r})`)]);
+    topC.push([f(`=IF($AC${r}="", "", $AC${r})`)]);
+    topD.push([f(`=IF($AD${r}="", "", $AD${r})`)]);
+    topF.push([f(`=IF($AE${r}="", "", $AE${r})`)]);
+    topJ.push([f(`=IF($AB${r}="", "", IF($AF${r}="-", "-", IF(REGEXMATCH(TO_TEXT($AF${r}), "^https?://"), HYPERLINK($AF${r}, "🔗 Buka Post"), IF(TRIM(TO_TEXT($AF${r}))="", "-", $AF${r}))))`)]);
+    topL.push([f(`=IF($AB${r}="", "", IF($AB${r}="-", "", $AG${r}))`)]);
+  }
+  sheet.getRange(topDataRow, 2, topDisplayRows, 1).setFormulas(topB).setNumberFormat("yyyy-mm-dd").setHorizontalAlignment("center");
+  sheet.getRange(topDataRow, 3, topDisplayRows, 1).setFormulas(topC).setHorizontalAlignment("center");
+  sheet.getRange(topDataRow, 4, topDisplayRows, 1).setFormulas(topD);
+  sheet.getRange(topDataRow, 6, topDisplayRows, 1).setFormulas(topF);
+  sheet.getRange(topDataRow, 10, topDisplayRows, 1).setFormulas(topJ).setHorizontalAlignment("center");
+  sheet.getRange(topDataRow, 12, topDisplayRows, 1).setFormulas(topL).setNumberFormat("#,##0").setHorizontalAlignment("right").setFontWeight("bold");
+
+  for (let i = 0; i < topDisplayRows; i++) {
+    const r = topDataRow + i;
+    sheet.getRange(r, 4, 1, 2).merge();
+    sheet.getRange(r, 6, 1, 4).merge();
+    sheet.getRange(r, 10, 1, 2).merge();
+    sheet.getRange(r, 12, 1, 2).merge();
+  }
+  sheet.getRange(topDataRow, 2, topDisplayRows, 12)
+    .setFontFamily(APP_CONSTANTS.FONT_FAMILY)
+    .setFontSize(8.5)
+    .setWrap(true)
+    .setVerticalAlignment("middle")
+    .setBorder(true, true, true, true, true, true, "#E2E8F0", SpreadsheetApp.BorderStyle.SOLID);
 
   // Proteksi sheet (Warning Only), sisakan dropdown filter C4, E4, I4:J4 tetap bebas diubah tanpa warning
   const protection = sheet.protect().setDescription("Proteksi Dashboard (Warning Only)");
