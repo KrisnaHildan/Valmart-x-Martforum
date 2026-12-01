@@ -312,12 +312,12 @@ function formatDatabaseSheet(sheet, clearExisting) {
     [6, 175],  // F PIC & Role
     [7, 290],  // G Topik & Hook
     [8, 135],  // H Link Naskah
-    [9, 150],  // I Link Draft
+    [9, 165],  // I Link Draft
     [10, 135], // J Status
     [11, 230], // K Catatan
     [12, 135], // L Update Terakhir
-    [13, 150], // M Link Live Post
-    [14, 110]  // N Total Views
+    [13, 180], // M Link Live Post
+    [14, 140]  // N Total Views
   ];
   widths.forEach(([col, w]) => sheet.setColumnWidth(col, w));
 
@@ -460,9 +460,14 @@ function applyDatabaseValidationsAndRules(sheet, capacityRows) {
     .setDataValidation(dateRule)
     .setNumberFormat("yyyy-mm-dd");
 
-  // Format timestamp Update Terakhir & Total Views
+  // Format timestamp Update Terakhir, Clip URL panjang, & Total Views
   sheet.getRange(startRow, APP_CONSTANTS.DB_COLS.UPDATED_AT, maxRows, 1)
     .setNumberFormat("yyyy-mm-dd hh:mm");
+
+  [APP_CONSTANTS.DB_COLS.SCRIPT_LINK, APP_CONSTANTS.DB_COLS.DRAFT_LINK, APP_CONSTANTS.DB_COLS.LIVE_LINK].forEach(col => {
+    sheet.getRange(startRow, col, maxRows, 1)
+      .setWrapStrategy(SpreadsheetApp.WrapStrategy.CLIP);
+  });
 
   const viewsRule = SpreadsheetApp.newDataValidation()
     .requireNumberGreaterThanOrEqualTo(0)
