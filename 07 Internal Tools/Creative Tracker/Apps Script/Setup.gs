@@ -221,6 +221,9 @@ function formatDatabaseSheet(sheet, clearExisting) {
   const totalCols = APP_CONSTANTS.DB_HEADERS.length; // 13 kolom (B..N)
   const startCol = APP_CONSTANTS.DB_COLS.ID;         // 2 (B)
   const endColLetter = columnToLetter(startCol + totalCols - 1); // N
+  if (sheet.getMaxColumns() < startCol + totalCols - 1) {
+    sheet.insertColumnsAfter(sheet.getMaxColumns(), (startCol + totalCols - 1) - sheet.getMaxColumns());
+  }
 
   // Title Banner (C2:L2 agar tidak terpotong kolom B yang disembunyikan)
   sheet.getRange(`B2:${endColLetter}2`).breakApart();

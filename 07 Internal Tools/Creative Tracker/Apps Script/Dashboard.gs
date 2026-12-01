@@ -31,9 +31,12 @@ function renderDashboard() {
   const cfgName = `'${APP_CONSTANTS.SHEETS.CONFIG}'`;
   const dbStart = APP_CONSTANTS.DB_START_ROW;
 
-  // Pastikan minimal 33 kolom (A..AG) agar kolom bantu tersembunyi O..AG selalu tersedia
+  // Pastikan minimal 33 kolom (A..AG) & 70 baris agar area layout dan kolom bantu O..AG selalu tersedia
   if (sheet.getMaxColumns() < 33) {
     sheet.insertColumnsAfter(sheet.getMaxColumns(), 33 - sheet.getMaxColumns());
+  }
+  if (sheet.getMaxRows() < 70) {
+    sheet.insertRowsAfter(sheet.getMaxRows(), 70 - sheet.getMaxRows());
   }
   sheet.showColumns(1, 14);
   sheet.hideColumns(15, 19);
@@ -41,7 +44,7 @@ function renderDashboard() {
   // Lepas proteksi, merge lama, & conditional formatting sebelum clear, lalu pasang lagi di akhir
   sheet.getProtections(SpreadsheetApp.ProtectionType.SHEET).forEach(p => p.remove());
   sheet.clearConditionalFormatRules();
-  sheet.getRange(1, 1, Math.max(sheet.getMaxRows(), 70), Math.max(sheet.getMaxColumns(), 33)).breakApart();
+  sheet.getRange(1, 1, sheet.getMaxRows(), sheet.getMaxColumns()).breakApart();
   sheet.clear();
   sheet.setTabColor("#10B981");
 
