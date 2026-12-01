@@ -102,15 +102,19 @@
 | VAL-20261203-01 | 2026-12-03 | Valmart | Helmy (Video) | Video #3: Edukasi Koleksi Aman Tangan Pertama (Anti Drama Lobi) | Desember 2026/Week 1 (1 - 6 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261204-02 | 2026-12-04 | Martforum | Audrey (VO) | VO #2: Horor Daily Shop Jam 2 Pagi vs Sistem QRIS 3 Detik | Desember 2026/Week 1 (1 - 6 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261205-01 | 2026-12-05 | Valmart | Helmy (Video) | Video #4: Showcase Koleksi Weekend (Snowfall 2.0) + Ajakan Live Sabtu | Desember 2026/Week 1 (1 - 6 Des 2026)/Brief Valmart Helmy.md |
+| MART-20261205-01 | 2026-12-05 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Poster Resmi Collab Kickoff PFL (Feed & Story IG) | /06 Sponsorship/Martforum x PFL.md |
+| MART-20261206-01 | 2026-12-06 | Martforum | Audrey (VO) | [PFL x Martforum] Video Reels/TikTok Collab: Dari Aktivitas Malam ke Mabar | /06 Sponsorship/Script Video Sponsorship PFL.md |
 | MART-20261207-01 | 2026-12-07 | Martforum | Dika (Editor & Desain) | Poster Keunggulan Layanan Otomatis 24 Jam martforum.id (Feed & Story) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261207-02 | 2026-12-07 | Martforum | Audrey (VO) | VO #3: Debat Skin Daily Shop (Kuronami vs Reaver vs Prime) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261208-01 | 2026-12-08 | Valmart | Helmy (Video) | Video #5: Meme Temen Discord Yang Selalu Minta Drop Skin Buy Phase | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
+| MART-20261208-01 | 2026-12-08 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Carousel Official MVP Voting Matchday 1 (@martforum.id) | /06 Sponsorship/Martforum x PFL.md |
 | MART-20261209-01 | 2026-12-09 | Martforum | Audrey (VO) | VO #4: Edukasi Keamanan — Kenapa Isi Saldo Resmi Cukup Pakai Riot ID | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261209-02 | 2026-12-09 | Valmart | Helmy (Video) | Video #6: Smart Gamer — Tes Feeling Skin Dulu Sebelum Menyesal di Toko | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
 | VAL-20261210-01 | 2026-12-10 | Valmart | Helmy (Video) | Video #7: Skit Nyeleneh "Polisi Skin" Interogasi Inventori Sultan | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261211-01 | 2026-12-11 | Martforum | Dika (Editor & Desain) | Poster Katalog Multi-Game Weekend martforum.id (Feed & Story) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261211-02 | 2026-12-11 | Martforum | Audrey (VO) | VO #5: Persiapan Mabar Akhir Pekan (Valorant VP & WDP MLBB) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261212-01 | 2026-12-12 | Valmart | Helmy (Video) | Video #8: Montase 5 Finisher Favorit + Live Demo Mabar Malam Minggu | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
+| MART-20261212-01 | 2026-12-12 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Infografis Kuis Tebak Skor / Juara Big Match (@martforum.id) | /06 Sponsorship/Martforum x PFL.md |
 | MART-20261214-01 | 2026-12-14 | Martforum | Audrey (VO) | VO #6: Meme Ekspektasi vs Realita Buka Daily Shop Tiap Pagi | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261215-01 | 2026-12-15 | Valmart | Helmy (Video) | Video #9: Meme Daily Shop Zonk? Tetap Bisa Nyicipin Kuronami | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261216-01 | 2026-12-16 | Martforum | Audrey (VO) | VO #7: Trik Pilih Pecahan VP yang Pas Buat Skin Daily Shop | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |

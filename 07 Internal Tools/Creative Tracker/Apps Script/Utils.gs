@@ -122,8 +122,11 @@ function isTaskLate(dateVal, statusVal, todayRef) {
  * Menggabungkan basePath dan relativePath dengan rapi tanpa double slash.
  */
 function joinRepoPath(basePath, relativePath) {
+  const rawRel = String(relativePath || "").replace(/\\/g, "/").trim();
   const cleanBase = String(basePath || "").replace(/\\/g, "/").replace(/^\/+|\/+$/g, "");
-  const cleanRel = String(relativePath || "").replace(/\\/g, "/").replace(/^\/+|\/+$/g, "");
+  const cleanRel = rawRel.replace(/^\/+|\/+$/g, "");
+  // Jika diawali "/" (misal "/06 Sponsorship/..."), anggap path relatif dari root repo
+  if (rawRel.startsWith("/")) return cleanRel;
   if (!cleanBase) return cleanRel;
   if (!cleanRel) return cleanBase;
   // Jika relativePath sudah diawali basePath, jangan digandakan

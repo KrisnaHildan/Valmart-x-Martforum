@@ -2,7 +2,8 @@
 **Event**: PFL *(Pro Futsal League)*  
 **Brand Sponsor**: Martforum.id (`@martforum.id`)  
 **Supervisi**: Ko Jeremy | **Koordinator**: Hildan  
-**Desainer Grafis**: Jonathan | **Talent / VO**: Jonathan / Helmy  
+**Desainer Grafis**: Dika *(ad interim pengganti Jonathan cuti)* | **Talent / VO**: Audrey *(VO)* / Helmy  
+**Kickoff Liga**: 5 Desember 2026  
 **Status**: Deal / Aktif  
 **Target Utama**: Membangun *brand awareness* dan sentimen positif di komunitas olahraga & gaming Gen Z melalui pendekatan **softselling** yang elegan dan organik.
 
@@ -159,9 +160,9 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 
 | Item Pekerjaan | PIC Martforum | PIC PFL | Output / Format | Status |
 | :--- | :---: | :---: | :--- | :---: |
-| **Penyediaan Logo Martforum (Vector & PNG)** | Jonathan | Tim Desain PFL | File SVG & PNG Transparan High-Res | ✅ Siap Kirim |
-| **Aset Banner Live Match (Lower Third)** | Jonathan | Tim Broadcast/OBS | PNG 1920x200 px (Soft Branding) | ⏳ Desain |
-| **Poster Feed Collab (Dua Lapangan Satu Semangat)** | Jonathan | Tim Media PFL | Feed IG 1080x1350 px + Collab Post | 🎨 Siap Layout |
-| **Video Collab (Cinematic Lifestyle 30s)** | Helmy / Jonathan | Tim Media PFL | Video Vertikal 9:16 + Collab Post | 🎬 Siap Rekam VO |
-| **Postingan Feeds Voting MVP PFL** | Jonathan | Tim Humas PFL | Carousel Feed IG + Repost Story | ⏳ Sesuai Jadwal Match |
-| **Postingan Feeds Kuis Tebak Skor PFL** | Jonathan | Tim Humas PFL | Single Feed IG + Pin Comment | ⏳ H-2 Big Match |
+| **Penyediaan Logo Martforum (Vector & PNG)** | Dika *(ex-Jonathan)* | Tim Desain PFL | File SVG & PNG Transparan High-Res | ✅ Siap Kirim |
+| **Aset Banner Live Match (Lower Third)** | Dika *(ex-Jonathan)* | Tim Broadcast/OBS | PNG 1920x200 px (Soft Branding) | ⏳ Desain (Deadline 4 Des) |
+| **Poster Feed Collab (Dua Lapangan Satu Semangat)** | Dika *(ex-Jonathan)* | Tim Media PFL | Feed IG 1080x1350 px + Collab Post | 🎨 Tayang 5 Des |
+| **Video Collab (Cinematic Lifestyle 30s)** | Dika & Audrey *(VO)* | Tim Media PFL | Video Vertikal 9:16 + Collab Post | 🎬 Tayang 6 Des |
+| **Postingan Feeds Voting MVP PFL** | Dika *(ex-Jonathan)* | Tim Humas PFL | Carousel Feed IG + Repost Story | ⏳ Tayang 8 Des |
+| **Postingan Feeds Kuis Tebak Skor PFL** | Dika *(ex-Jonathan)* | Tim Humas PFL | Single Feed IG + Pin Comment | ⏳ Tayang 12 Des |
