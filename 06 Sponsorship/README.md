@@ -1,7 +1,7 @@
-﻿# Master Sponsorship & Kolaborasi Event: Martforum.id
+# Master Sponsorship & Kolaborasi Event: Martforum.id
 **Proyek**: Martforum.id  
-**Supervisi**: Ko Jeremy | **Koordinator**: Hildan  
-**Periode**: Q4 2026 (November – Desember 2026)  
+**Supervisi**: Jeremy | **Koordinator**: Hildan  
+**Periode**: Q4 2026 - 2027  
 **Tujuan Utama**: Memperluas akuisisi user baru, mendongkrak *brand awareness* secara organik di kalangan komunitas olahraga & gamers, serta mengonversi audiens turnamen menjadi pengguna setia ekosistem Martforum.
 
 ---
@@ -26,8 +26,8 @@ Sponsorship Martforum **wajib berorientasi pada direct engagement & authentic co
 
 | No | Inisiatif Event | Penyelenggara & Segmentasi | Bentuk Kerja Sama Kunci | Status | Dokumen Rinci |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| 1 | **COPA 2026** *(Competition of PPIT Athletics)* | **PPI Tiongkok**<br>• Pelajar Indonesia di Tiongkok<br>• Cabor Esports (MLBB) & Olahraga | • Official MVP Voting di IG @martforum.id<br>• Kuis Tebak Juara Region (Adu Gengsi Kota)<br>• Voucher Pelajar Rantau `COPA2026`<br>• Link promosi di deskripsi Livestream | 🟡 Finalisasi Pitch | 📄 **[Martforum x COPA.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/06%20Sponsorship/Martforum%20x%20COPA.md)** |
-| 2 | **PFL** *(Pro Futsal League)* | **Penyelenggara Liga PFL**<br>• Komunitas Olahraga, Futsal, & Gamers Gen Z Indonesia | • Penampilan logo resmi di semua poster PFL<br>• Peletakan banner interaktif di live match stream<br>• Official MVP Voting di IG @martforum.id<br>• Kuis Tebak Tim Juara di IG @martforum.id<br>• **Rancangan 1 Poster & 1 Video Collab (Softselling Awareness)** | 🟢 Deal / Aktif | 📄 **[Martforum x PFL.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/06%20Sponsorship/Martforum%20x%20PFL.md)** |
+| 1 | **COPA** *(Competition of PPIT Athletics)* | **PPI Tiongkok**<br>• Pelajar Indonesia di Tiongkok<br>• Cabor Esports (MLBB) & Olahraga | • Official MVP Voting di IG @martforum.id<br>• Kuis Tebak Juara Region (Adu Gengsi Kota)<br>• Voucher Pelajar Rantau *(menyesuaikan tahun 2027)*<br>• Link promosi di deskripsi Livestream | 🟢 Jadi (Terjadwal 2027) | 📄 **[Martforum x COPA.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/06%20Sponsorship/Martforum%20x%20COPA.md)** |
+| 2 | **PFL** *(Pro Futsal League)* | **Penyelenggara Liga PFL**<br>• Komunitas Olahraga, Futsal, & Gamers Gen Z Indonesia | • Penampilan logo resmi di semua poster PFL<br>• Peletakan banner interaktif di live match stream<br>• Official MVP Voting & Kuis Tebak Skor di IG @martforum.id *(brief mingguan di `04 Strategi Konten dan Kreatif/`)*<br>• Rancangan 1 Poster & 1 Video Collab (Softselling Awareness) | 🟢 Deal / Aktif | 📄 **[Martforum x PFL.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/06%20Sponsorship/Martforum%20x%20PFL.md)** |
 
 ---
 

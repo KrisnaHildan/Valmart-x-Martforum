@@ -1,84 +1,86 @@
-# Brief Konten Voice Over (VO) & Desain — Martforum
-## Week 4: 21 – 27 Desember 2026 (Penyesuaian Libur Dika 24–27 Des)
+# Brief Konten Voice Over (VO) & Desain - Martforum
+## Week 4: 21 - 27 Desember 2026 (Penyesuaian Libur Dika 24 - 27 Des)
 
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Khusus Week 4**: **Senin (21 Des), Selasa (22 Des — Geseran Slot Jumat 25 Des), Rabu (23 Des)**
+**Jadwal Khusus Week 4**: **Senin (21 Des), Selasa (22 Des - Geseran Slot Jumat 25 Des), Rabu (23 Des)**
 
 > [!IMPORTANT]
-> **Pengaturan Deadline Produksi**:
-> Karena Dika berhalangan pada **24–27 Desember 2026**, seluruh editing 3 video VO dan 1 Poster Holiday **wajib selesai paling lambat Rabu, 23 Desember 2026**. Slot rutin Jumat (25 Des) dimajukan penayangannya ke **Selasa, 22 Desember 2026**.
+> **Pengaturan Deadline Produksi:**
+> Karena Dika berhalangan pada **24 - 27 Desember 2026**, seluruh editing 3 video VO dan 1 Poster Holiday **wajib selesai paling lambat Rabu, 23 Desember 2026**. Tanpa template cover maskot jas ungu, buka video dengan gameplay asli, hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
 
 ---
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 🎄 POSTER HOLIDAY MABAR RUSH [Rabu, 23 Des 2026]
-* **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG/Carousel TikTok & Story).
+### 1. 🎄 POSTER HOLIDAY MABAR RUSH & BONUS SEWA VP [Rabu, 23 Des 2026]
+* **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG / Carousel TikTok & Story).
 * **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
-* **Isi Konten**:
-  1. **Headline**: *"LIBUR PANJANG TETAP GAS MABAR!"*
-  2. **Subheadline**: *"Sistem Martforum tetap aktif otomatis 24 jam selama libur Natal & Akhir Tahun."*
-  3. **Highlight Layanan**: Top Up VP Valorant, Diamond MLBB / WDP, & game populer lainnya via **QRIS 3 Detik (Tanpa Antre Admin)**.
-  4. **CTA**: *"Isi amunisi kapan aja di martforum.id"*.
+* **Isi Konten (Berdasarkan Fakta Terverifikasi):**
+  1. **Headline**: *"LIBUR PANJANG TETAP GAS MABAR 24 JAM!"*
+  2. **Subheadline**: *"Sistem martforum.id tetap aktif otomatis 24 jam selama libur Natal & Akhir Tahun."*
+  3. **Highlight Produk & USP**:
+     - Top Up VP Valorant (`475 s.d. 13.050 VP`), Diamond & WDP MLBB, Free Fire, PUBG Mobile via QRIS, VA Bank, & E-Wallet.
+     - **Bonus Sewa Valmart** untuk pembelian VP: **> Rp 200.000** (Kode C 3 jam), **> Rp 500.000** (Kode B 6 jam), **>= Rp 1.000.000** (Kode A 1 hari).
+  4. **CTA**: *"Isi amunisi kapan saja di martforum.id"*.
 
 ---
 
-## 🎙️ Bagian 2: Naskah Voice Over (VO) Martforum — Audrey
+## 🎙️ Bagian 2: Naskah Voice Over (VO) Martforum - Audrey
 
-### 🎙️ Konten VO 9 — Senin, 21 Des 2026 [🎭 MEME: SOLO QUEUE LIBURAN SEKOLAH]
+### 🎙️ Konten VO 9 - Senin, 21 Des 2026 [🎭 MEME: SOLO QUEUE LIBURAN SEKOLAH]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
 * **Format**: Komedi Relatable Lobi Solo Queue.
-* **Durasi**: 22 – 26 detik.
-* **Angle**: Masuk minggu liburan penuh, server SEA dipenuhi pemain random dengan kelakuan tak terduga (instalock 4 duelist, mic berisik). Solusi penenang hati: minimal skin kita paling glowing di tim.
+* **Durasi**: 22 - 26 detik.
+* **Angle**: Masuk minggu liburan penuh, lobi Solo Queue dipenuhi 4 Duelist auto-lock. Solusi jaga kewarasan: minimal skin senjata kita tetap paling keren di lobi.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Layar *Agent Select* berisi 4 Duelist langsung *lock* dalam 2 detik pertama.
-  * 6–15s: Avatar gamer tarik napas panjang sambil pegang kepala.
-  * 15–24s: Gameplay *inspect* skin Vandal mewah yang berkilau.
+  * 0-6s: Layar *Agent Select* Valorant berisi 4 Duelist langsung *lock* dalam 2 detik pertama.
+  * 6-15s: Klip reaksi lucu + gameplay *inspect* skin Vandal/Phantom mewah (Prime 3.0 / Kuronami).
+  * 15-24s: Outro logo & teks **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Realita Solo Queue pas libur sekolah: 4 Duelist auto-lock 💀"
-  * "Rank boleh naik turun, yang penting skin tetap menyala ✨"
+  * "Realita Solo Queue pas libur sekolah: 4 Duelist auto-lock"
+  * "Rank boleh naik turun, yang penting skin tetap nyala!"
 * **Naskah Voice Over (Audrey)**:
-  > *"Selamat datang di Solo Queue edisi libur panjang! Baru masuk agent select belum lima detik, udah langsung disambut empat duelist auto-lock tanpa smoke! Mau marah juga percuma kan bro? Cara terbaik buat jaga kewarasan cuma satu: pastiin skin senjata lu tetap paling menyala di lobi biar mainnya tetep pede! Kalau butuh isi amunisi VP buat ambil skin di toko, langsung ke Martforum aja—QRIS otomatis tiga detik, anti ribet!"*
-* **Sound / SFX**: Suara klik lock beruntun $\rightarrow$ Helikopter/chaos sound tipis $\rightarrow$ Lo-fi chill.
-* **Caption**: *"Siapa yang minggu ini langsung ketemu lobby 4 duelist pas lagi Solo Queue? 😭 Sabar ya bro, yang penting skin tetap wangi!"*
+  > *"Selamat datang di Solo Queue edisi libur panjang! Baru masuk agent select belum lima detik, udah langsung disambut empat duelist auto-lock tanpa smoke! Mau marah juga percuma kan bro? Cara terbaik buat jaga kewarasan cuma satu: pastiin skin senjata lu tetap paling menyala di lobi biar mainnya pede! Kalau butuh isi amunisi VP buat ambil skin di toko, langsung ke Martforum dot id aja, otomatis dua puluh empat jam anti ribet!"*
+* **Sound / SFX**: Klik lock beruntun -> Sound chaos tipis -> Lo-fi chill.
+* **Caption**: *"Siapa yang minggu ini ketemu lobby 4 duelist pas Solo Queue? Sabar ya bro, butuh amunisi VP kapan aja langsung ke martforum.id."*
 
 ---
 
-### 🎙️ Konten VO 10 — Selasa, 22 Des 2026 [🔄 GESERAN SLOT JUMAT: MULTI-GAME LIBUR PANJANG 24 JAM]
-* **Catatan Jadwal**: *Konten ini merupakan penggeseran maju dari slot rutin Jumat (25 Des) karena Dika berhalangan pada 24–27 Des.*
+### 🎙️ Konten VO 10 - Selasa, 22 Des 2026 [🔄 GESERAN SLOT JUMAT: LIBUR PANJANG OTOMATIS 24 JAM & BONUS SEWA VP]
+* **Catatan Jadwal**: *Konten ini merupakan penggeseran maju dari slot rutin Jumat (25 Des) karena Dika berhalangan pada 24 - 27 Des.*
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
-* **Format**: Informatif Santai (Multi-Game: Valorant + MLBB).
-* **Durasi**: 22 – 26 detik.
-* **Angle**: Saat libur Natal dan akhir tahun, banyak toko manual yang ikut libur atau lambat merespons. Martforum menonjolkan keunggulan sistem otomatis 24 jam non-stop untuk Valorant, MLBB, maupun game lainnya.
+* **Format**: Informatif Santai (Multi-Game + Bonus Sewa VP).
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Saat tanggal merah, banyak toko manual libur. Martforum jalan otomatis 24 jam nonstop untuk Valorant, MLBB (WDP 1x-5x), FF, & PUBG Mobile, plus pembelian VP di atas 200rb dapat bonus sewa akun Valmart buat mabar liburan bareng keluarga/teman.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Kalender tanggal merah akhir Desember + tulisan *"Admin toko sebelah: Lagi Libur"*.
-  * 6–15s: Tampilan web `martforum.id` menampilkan pilihan game (Valorant, Mobile Legends, Free Fire).
-  * 15–24s: Simulasi bayar QRIS sukses dalam hitungan detik di jam malam.
+  * 0-6s: Kalender tanggal merah akhir Desember + tulisan *"Admin toko lain: Lagi Libur"*.
+  * 6-16s: Tampilan web `martforum.id` (Valorant, MLBB WDP, Free Fire) + grafis ringkas 3 tier bonus sewa Valmart.
+  * 16-25s: Outro logo & teks **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Tanggal merah bukan halangan buat mabar! 🎄"
-  * "Sistem Martforum tetap jalan otomatis 24 jam nonstop"
+  * "Tanggal merah? Sistem martforum.id tetap aktif otomatis 24 jam!"
+  * "Isi VP >200k / >500k / >=1jt langsung dapet bonus sewa skin Valmart"
 * **Naskah Voice Over (Audrey)**:
-  > *"Masuk libur panjang akhir tahun, biasanya banyak admin toko manual yang slow respon karena lagi liburan! Tapi tenang, sistem otomatis Martforum tetap jalan dua puluh empat jam nonstop selama tanggal merah. Mau isi VP Valorant buat tebus skin di Daily Shop, atau borong Weekly Diamond Pass Mobile Legends buat mabar bareng sepupu di rumah, tinggal masukin ID dan bayar via QRIS. Langsung masuk detik itu juga!"*
-* **Sound / SFX**: Lonceng liburan tipis $\rightarrow$ Sound *ding* transaksi sukses $\rightarrow$ Beat ceria.
-* **Caption**: *"Libur panjang admin lain pada off, Martforum tetep buka otomatis 24 jam! ⚡ Cek pilihan game favorit lu di profil @martforum.id."*
+  > *"Masuk libur Natal dan akhir tahun, biasanya banyak admin toko manual yang lagi libur! Tapi tenang, sistem otomatis Martforum tetap jalan dua puluh empat jam nonstop selama tanggal merah. Mau borong Weekly Diamond Pass Mobile Legends buat mabar di rumah, atau isi VP Valorant buat ngambil skin liburan, semua lengkap! Apalagi kalau isi VP di atas dua ratus ribu, kalian langsung dapet bonus gratis sewa akun di Valmart buat mabar bareng temen. Cek langsung di Martforum dot id!"*
+* **Sound / SFX**: Lonceng liburan tipis -> *Ding* checkout -> Beat ceria.
+* **Caption**: *"Tanggal merah tetap buka otomatis 24 jam! Isi VP >200rb sekalian dapet bonus sewa akun @valomart_id cuma di martforum.id."*
 
 ---
 
-### 🎙️ Konten VO 11 — Rabu, 23 Des 2026 [🛡️ EDUKASI: CIRI ISI SALDO AMAN & ANTI-MINUS]
+### 🎙️ Konten VO 11 - Rabu, 23 Des 2026 [🛡️ EDUKASI: CIRI ISI SALDO AMAN & ANTI-MINUS]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
-* **Format**: Edukasi Keamanan Transaksi (Tanpa Kata Terlarang Pemicu Ban).
-* **Durasi**: 22 – 28 detik.
-* **Angle**: Mengingatkan gamer agar berhati-hati terhadap penawaran saldo murah mencurigakan yang bisa membuat saldo akun menjadi minus di kemudian hari.
+* **Format**: Edukasi Keamanan Transaksi (Bebas Kata Pemicu Ban).
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Mengingatkan gamer agar berhati-hati terhadap penawaran saldo murah mencurigakan di akhir tahun yang berisiko membuat akun minus.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Ilustrasi tanda tanya besar pada promo diskon ekstrem yang gak masuk akal (misal diskon 70% gak resmi).
-  * 6–16s: Penjelasan 3 standar aman Martforum: (1) Jalur distributor resmi, (2) Cukup User/Riot ID tanpa password, (3) Garansi aman anti-minus.
-  * 16–25s: Penutup logo Martforum & tampilan checkout bersih.
+  * 0-6s: Gameplay/tampilan akun dengan peringatan terhadap promo tidak masuk akal di luar jalur resmi.
+  * 6-16s: Penjelasan 3 standar aman Martforum: (1) Jalur resmi, (2) Cukup Riot ID / User ID tanpa password, (3) Bebas minus.
+  * 16-25s: Tampilan checkout `martforum.id` + outro domain **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Hati-hati tergiur harga saldo game yang gak masuk akal! 🚨"
-  * "Pilih yang pasti resmi, aman, dan anti-minus di Martforum"
+  * "Hati-hati tergiur harga saldo game yang gak masuk akal di akhir tahun!"
+  * "Pilih yang resmi tanpa password & anti-minus di martforum.id"
 * **Naskah Voice Over (Audrey)**:
-  > *"Lagi rame promo akhir tahun, jangan sampai kalian kejebak harga isi saldo yang murahnya gak masuk akal ya bro! Kalau bukan dari jalur resmi, risikonya saldo di akun kalian bisa kena potongan minus di belakang hari. Biar akun utama tetap aman sentosa, pastiin selalu isi lewat platform yang pakai jalur distributor resmi dan gak pernah minta password kayak di Martforum. Aman seratus persen, harga tetep bersaing!"*
-* **Sound / SFX**: Sound peringatan lembut $\rightarrow$ SFX perisai *shield* $\rightarrow$ Lo-fi clean.
-* **Caption**: *"Sayangi akun utama lu! Jangan ambil risiko cuma gara-gara selisih harga gak wajar. Pastikan selalu isi lewat jalur resmi @martforum.id 🔒"*
+  > *"Lagi rame promo akhir tahun, jangan sampai kalian kejebak harga isi saldo yang murahnya gak masuk akal ya bro! Kalau bukan dari jalur resmi, risikonya saldo di akun kalian bisa kena potongan minus di belakang hari. Biar akun utama tetap aman, pastiin selalu isi lewat platform yang jalurnya resmi dan gak pernah minta password kayak di Martforum. Cukup masukin Riot ID atau User ID, aman dan otomatis dua puluh empat jam. Cek di Martforum dot id!"*
+* **Sound / SFX**: Sound peringatan lembut -> SFX perisai *shield* -> Lo-fi clean.
+* **Caption**: *"Sayangi akun utama lu! Pastikan isi saldo selalu lewat jalur resmi tanpa password di martforum.id."*

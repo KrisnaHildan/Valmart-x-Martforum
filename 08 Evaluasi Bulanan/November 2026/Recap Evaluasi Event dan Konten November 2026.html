@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluasi November &amp; Rencana Desember 2026 - Valmart x Martforum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #F6F4EF;
+      --bg-surface: #FFFFFF;
+      --bg-dark: #11141B;
+      --bg-dark-alt: #181C26;
+      --ink-dark: #11141B;
+      --ink-secondary: #424957;
+      --ink-light: #F6F4EF;
+      --ink-light-secondary: #C2C8D4;
+      --hairline-light: #DDD8CE;
+      --hairline-dark: #2C3342;
+      --accent-bar: #D93848;
+      --accent-on-light: #B42333;
+      --accent-on-dark: #FF6B79;
+      --mf-blue: #1D4E89;
+      --mf-blue-on-dark: #60A5FA;
+      --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: 1280px 720px;
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+    html, body {
+      background-color: #20242E;
+      font-family: var(--font-body);
+      color: var(--ink-dark);
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
+    }
+
+    main.deck {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      padding: 28px 0;
+    }
+
+    .slide {
+      width: 1280px;
+      height: 720px;
+      background-color: var(--bg-paper);
+      color: var(--ink-dark);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 50px 22px 50px;
+      border-radius: 2px;
+    }
+
+    .slide--dark {
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+    }
+
+    a {
+      color: var(--accent-on-light);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(180, 35, 51, 0.35);
+      cursor: pointer;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent-on-light);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .slide--dark a {
+      color: var(--accent-on-dark);
+      border-bottom-color: rgba(255, 107, 121, 0.45);
+    }
+
+    .slide--dark a:focus-visible {
+      outline-color: var(--accent-on-dark);
+    }
+
+    /* Header bar */
+    .slide-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--hairline-light);
+      margin-bottom: 14px;
+      flex-shrink: 0;
+    }
+
+    .slide--dark .slide-top {
+      border-bottom-color: var(--hairline-dark);
+    }
+
+    .slide-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-on-light);
+    }
+
+    .slide--dark .slide-kicker {
+      color: var(--accent-on-dark);
+    }
+
+    .slide-num {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+    }
+
+    .slide--dark .slide-num {
+      color: var(--ink-light-secondary);
+    }
+
+    .slide-head {
+      margin-bottom: 16px;
+      flex-shrink: 0;
+    }
+
+    h1.hero-title {
+      font-family: var(--font-display);
+      font-size: 76px;
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+    }
+
+    h2.slide-title {
+      font-family: var(--font-display);
+      font-size: 38px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.005em;
+      text-transform: uppercase;
+      color: var(--ink-dark);
+    }
+
+    h3.section-heading {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink-dark);
+      margin-bottom: 6px;
+    }
+
+    /* Dark surface heading visibility lock */
+    .slide--dark h2.slide-title,
+    .slide--dark h3.section-heading,
+    .callout-dark h2,
+    .callout-dark h3,
+    .dark-panel h2,
+    .dark-panel h3 {
+      color: var(--ink-light);
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      margin-top: 4px;
+    }
+
+    .slide--dark .subtitle {
+      color: var(--ink-light-secondary);
+    }
+
+    .slide-foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--hairline-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      flex-shrink: 0;
+    }
+
+    .slide--dark .slide-foot {
+      border-top-color: var(--hairline-dark);
+      color: var(--ink-light-secondary);
+    }
+
+    /* Tags (3px radius vs 6px content cards) */
+    .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 3px;
+      font-size: 11.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .tag--valmart {
+      background-color: #FEE2E2;
+      color: #991B1B;
+    }
+
+    .tag--martforum {
+      background-color: #DBEAFE;
+      color: #1E3A8A;
+    }
+
+    .tag--win {
+      background-color: #DCFCE7;
+      color: #14532D;
+    }
+
+    .tag--warn {
+      background-color: #FEF3C7;
+      color: #78350F;
+    }
+
+    .tag--neutral {
+      background-color: #E2E8F0;
+      color: #1E293B;
+    }
+
+    .slide--dark .tag--valmart {
+      background-color: rgba(217, 56, 72, 0.25);
+      color: #FCA5A5;
+    }
+
+    .slide--dark .tag--martforum {
+      background-color: rgba(96, 165, 250, 0.22);
+      color: #BFDBFE;
+    }
+
+    .mono-code {
+      font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+      font-size: 12px;
+      background-color: rgba(17, 20, 27, 0.07);
+      padding: 1px 6px;
+      border-radius: 3px;
+      color: var(--ink-dark);
+    }
+
+    .slide--dark .mono-code,
+    .callout-dark .mono-code,
+    .dark-panel .mono-code {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: var(--ink-light);
+    }
+
+    /* Slide 1: Cover */
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1.75fr 1fr;
+      gap: 48px;
+      flex: 1;
+      align-items: center;
+    }
+
+    .cover-accent-rule {
+      width: 64px;
+      height: 5px;
+      background-color: var(--accent-bar);
+      margin-bottom: 20px;
+    }
+
+    .cover-lead {
+      font-size: 17.5px;
+      line-height: 1.55;
+      color: var(--ink-light-secondary);
+      margin-top: 18px;
+      max-width: 620px;
+    }
+
+    .cover-meta {
+      border-left: 1px solid var(--hairline-dark);
+      padding-left: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .wordmark {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--ink-light);
+    }
+
+    .wordmark-sub {
+      font-size: 13px;
+      color: var(--ink-light-secondary);
+      margin-top: 2px;
+    }
+
+    .meta-row {
+      border-top: 1px solid var(--hairline-dark);
+      padding-top: 12px;
+    }
+
+    .meta-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-on-dark);
+      margin-bottom: 3px;
+    }
+
+    .meta-value {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-light);
+    }
+
+    .cover-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 16px 0 12px 0;
+      border-top: 1px solid var(--hairline-dark);
+      margin-bottom: 8px;
+    }
+
+    .cover-stat-num {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--ink-light);
+    }
+
+    .cover-stat-num span {
+      color: var(--accent-on-dark);
+    }
+
+    .cover-stat-label {
+      font-size: 12.5px;
+      color: var(--ink-light-secondary);
+      margin-top: 5px;
+    }
+
+    /* Slide 2: 10 KPI Scorecard Table */
+    .kpi-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .kpi-table th {
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 8px 14px;
+    }
+
+    .kpi-table th.num,
+    .kpi-table td.num {
+      text-align: center;
+      width: 140px;
+    }
+
+    .kpi-table td {
+      padding: 6.5px 14px;
+      font-size: 13px;
+      border-bottom: 1px solid var(--hairline-light);
+      color: var(--ink-dark);
+      vertical-align: middle;
+    }
+
+    .kpi-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .kpi-table tr:nth-child(even) td {
+      background-color: #FAF9F6;
+    }
+
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink-dark);
+    }
+
+    .kpi-val--hi {
+      color: var(--accent-on-light);
+    }
+
+    .kpi-val--mf {
+      color: var(--mf-blue);
+    }
+
+    .note-strip {
+      margin-top: 12px;
+      padding: 10px 16px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      border-left: 4px solid var(--accent-bar);
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .note-strip strong {
+      color: var(--ink-dark);
+    }
+
+    /* Content containers */
+    .panel-light {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      padding: 18px 22px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .callout-dark {
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+      padding: 14px 18px;
+      border-radius: 6px;
+      border-left: 4px solid var(--accent-bar);
+    }
+
+    .callout-dark p {
+      font-size: 13px;
+      color: var(--ink-light-secondary);
+      line-height: 1.48;
+    }
+
+    .callout-dark strong {
+      color: var(--ink-light);
+    }
+
+    /* Slide 3: Agenda 1 Content Performance */
+    .perf-grid {
+      display: grid;
+      grid-template-columns: 48fr 52fr;
+      gap: 24px;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .perf-grid .panel-light {
+      padding: 13px 18px;
+    }
+
+    .perf-grid .callout-dark {
+      padding: 11px 16px;
+    }
+
+    .reel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-top: 5px;
+    }
+
+    .reel-item {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--hairline-light);
+      font-size: 12.5px;
+      color: var(--ink-dark);
+    }
+
+    .reel-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .reel-views-num {
+      font-family: var(--font-display);
+      font-size: 17.5px;
+      font-weight: 800;
+      width: 52px;
+      flex-shrink: 0;
+    }
+
+    /* Slide 4: Brand Positioning (Dark) */
+    .pos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+
+    .dark-panel {
+      background-color: var(--bg-dark-alt);
+      border: 1px solid var(--hairline-dark);
+      border-radius: 6px;
+      padding: 18px 22px;
+    }
+
+    .dark-panel--val {
+      border-top: 4px solid var(--accent-bar);
+    }
+
+    .dark-panel--mf {
+      border-top: 4px solid var(--mf-blue-on-dark);
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 10px;
+    }
+
+    .bullet-list li {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      padding-left: 14px;
+      border-left: 2px solid var(--hairline-light);
+      line-height: 1.48;
+    }
+
+    .bullet-list li strong {
+      color: var(--ink-dark);
+    }
+
+    .slide--dark .bullet-list li {
+      color: var(--ink-light-secondary);
+      border-left-color: var(--hairline-dark);
+    }
+
+    .slide--dark .bullet-list li strong {
+      color: var(--ink-light);
+    }
+
+    .recall-diag {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 26px;
+      background-color: var(--bg-dark-alt);
+      border: 1px solid var(--hairline-dark);
+      padding: 16px 22px;
+      border-radius: 6px;
+      align-items: center;
+      flex: 1;
+    }
+
+    /* Slide 5: Customer Trust */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      flex: 1;
+    }
+
+    .trust-col {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      padding: 20px 24px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .trust-col--val {
+      border-top: 4px solid var(--accent-bar);
+    }
+
+    .trust-col--mf {
+      border-top: 4px solid var(--mf-blue);
+    }
+
+    .trust-item {
+      padding: 10px 0;
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .trust-item-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-dark);
+      margin-bottom: 3px;
+    }
+
+    .trust-item-desc {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.46;
+    }
+
+    .trust-bottom-strip {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+      padding: 13px 20px;
+      border-radius: 6px;
+    }
+
+    .trust-strip-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-on-dark);
+    }
+
+    .trust-strip-text {
+      font-size: 13px;
+      color: var(--ink-light);
+      margin-top: 3px;
+    }
+
+    /* Slide 6: Brand Awareness & Campaign */
+    .event-nov-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .event-nov-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      padding: 14px 18px;
+      border-radius: 6px;
+    }
+
+    .event-nov-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--ink-dark);
+      margin-top: 6px;
+    }
+
+    .event-nov-body {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin-top: 6px;
+      line-height: 1.46;
+    }
+
+    .roadmap-band {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      border-left: 5px solid var(--accent-bar);
+      padding: 20px 24px;
+      border-radius: 6px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .roadmap-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .roadmap-col {
+      border-top: 2px solid var(--ink-dark);
+      padding-top: 12px;
+    }
+
+    .roadmap-date {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-on-light);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .roadmap-head {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ink-dark);
+      margin: 3px 0 6px 0;
+    }
+
+    .roadmap-desc {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.48;
+    }
+
+    /* Slide 7: SEO */
+    .seo-grid {
+      display: grid;
+      grid-template-columns: 44fr 56fr;
+      gap: 28px;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .seo-steps {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .seo-step {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      padding: 13px 18px;
+      border-radius: 6px;
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .seo-step-num {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--accent-on-light);
+    }
+
+    /* Slide 8: Affiliate */
+    .aff-grid {
+      display: grid;
+      grid-template-columns: 54fr 46fr;
+      gap: 28px;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .aff-kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .aff-kpi-mini {
+      background-color: var(--bg-paper);
+      border: 1px solid var(--hairline-light);
+      padding: 9px 10px;
+      border-radius: 4px;
+    }
+
+    .aff-kpi-val {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink-dark);
+      line-height: 1;
+    }
+
+    .aff-kpi-lbl {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      margin-top: 3px;
+    }
+
+    /* Slide 9: Content Calendar Dec */
+    .cal-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .cal-table th {
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-align: left;
+      padding: 9px 12px;
+    }
+
+    .cal-table td {
+      padding: 9px 12px;
+      font-size: 12.5px;
+      border-bottom: 1px solid var(--hairline-light);
+      color: var(--ink-dark);
+      vertical-align: top;
+      line-height: 1.42;
+    }
+
+    .cal-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .cal-table tr:nth-child(even) td {
+      background-color: #FAF9F6;
+    }
+
+    /* Slide 10: Advertising Allocation */
+    .ads-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+
+    .ads-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--hairline-light);
+      padding: 20px 24px;
+      border-radius: 6px;
+    }
+
+    .ads-card--val {
+      border-left: 5px solid var(--accent-bar);
+    }
+
+    .ads-card--mf {
+      border-left: 5px solid var(--mf-blue);
+    }
+
+    .ads-amount {
+      font-family: var(--font-display);
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: var(--ink-dark);
+      margin: 8px 0 4px 0;
+    }
+
+    .ads-guard-bar {
+      background-color: var(--bg-dark);
+      color: var(--ink-light);
+      padding: 16px 22px;
+      border-radius: 6px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      flex: 1;
+      align-items: center;
+    }
+
+    .ads-guard-title {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink-light);
+      margin-bottom: 4px;
+    }
+
+    .ads-guard-desc {
+      font-size: 13px;
+      color: var(--ink-light-secondary);
+      line-height: 1.46;
+    }
+
+    /* Slide 11: Final Decisions Table (Dark) */
+    .decision-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--bg-dark-alt);
+      border: 1px solid var(--hairline-dark);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .decision-table th {
+      background-color: #0B0D12;
+      color: var(--accent-on-dark);
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 8px 14px;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .decision-table td {
+      padding: 8.5px 14px;
+      font-size: 12.5px;
+      color: var(--ink-light-secondary);
+      border-bottom: 1px solid var(--hairline-dark);
+      vertical-align: top;
+      line-height: 1.38;
+    }
+
+    .decision-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .decision-table strong {
+      color: var(--ink-light);
+    }
+
+    .closing-strip {
+      margin-top: 10px;
+      padding: 10px 16px;
+      background-color: var(--bg-dark-alt);
+      border: 1px solid var(--hairline-dark);
+      border-left: 4px solid var(--accent-bar);
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    @media print {
+      html, body {
+        background: none;
+      }
+      main.deck {
+        padding: 0;
+        gap: 0;
+      }
+      .slide {
+        border-radius: 0;
+        page-break-after: always;
+        break-after: page;
+      }
+      .slide:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+
+    <!-- SLIDE 01: COVER -->
+    <section class="slide slide--dark" aria-label="Sampul Presentasi">
+      <div class="slide-top">
+        <span class="slide-kicker">RAPAT EVALUASI &amp; RENCANA KERJA</span>
+        <span class="slide-num">01 / 11</span>
+      </div>
+
+      <div class="cover-grid">
+        <div>
+          <div class="cover-accent-rule"></div>
+          <h1 class="hero-title">Evaluasi November<br>&amp; Rencana Desember 2026</h1>
+          <p class="cover-lead">
+            Ringkasan 10 indikator KPI, hasil konten IG dan TikTok, evaluasi event November, serta rencana kerja 8 agenda Desember untuk Valmart dan Martforum.
+          </p>
+        </div>
+
+        <aside class="cover-meta">
+          <div>
+            <div class="wordmark">VALMART.ID</div>
+            <div class="wordmark-sub">Sewa, jual beli akun Valorant &amp; cashout (@valomart_id / @valmart.id)</div>
+          </div>
+          <div>
+            <div class="wordmark">MARTFORUM.ID</div>
+            <div class="wordmark-sub">Top up game otomatis &amp; partner resmi PFL (@martforum.id)</div>
+          </div>
+          <div class="meta-row">
+            <div class="meta-label">Tim Terkait</div>
+            <div class="meta-value">Jeremy &bull; Hildan &bull; Tim Kreatif</div>
+          </div>
+          <div class="meta-row">
+            <div class="meta-label">Periode &amp; Tanggal Rapat</div>
+            <div class="meta-value">Data November 2026 &bull; 2 Desember 2026</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="cover-strip">
+        <div>
+          <div class="cover-stat-num">17.045</div>
+          <div class="cover-stat-label">Views TikTok Valmart Nov (ER 8,3%)</div>
+        </div>
+        <div>
+          <div class="cover-stat-num">405 <span>vs</span> 23</div>
+          <div class="cover-stat-label">Klik Google 28 Hari (GSC Nov)</div>
+        </div>
+        <div>
+          <div class="cover-stat-num">40 <span>Slot</span></div>
+          <div class="cover-stat-label">Jadwal Konten Des (termasuk 4 PFL)</div>
+        </div>
+        <div>
+          <div class="cover-stat-num">Rp 500 <span>rb</span></div>
+          <div class="cover-stat-label">Rencana Budget Iklan Awareness</div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Materi rapat internal Valmart x Martforum</span>
+        <span>Catatan: Detail viewers &amp; klip Sultan Showmatch dicatat terpisah</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 02: 10 KPI INDICATORS -->
+    <section class="slide" aria-label="Tabel 10 Indikator KPI">
+      <div class="slide-top">
+        <span class="slide-kicker">REKAP ANGKA NOVEMBER 2026</span>
+        <span class="slide-num">02 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">10 Indikator KPI: Valmart vs Martforum</h2>
+        <p class="subtitle">Gabungan data Google Search Console, Insight IG, TikTok Studio/Overview, dan catatan posting November 2026.</p>
+      </div>
+
+      <table class="kpi-table">
+        <thead>
+          <tr>
+            <th style="width: 195px;">Indikator</th>
+            <th class="num">VALMART</th>
+            <th class="num">MARTFORUM</th>
+            <th>Penjelasan Singkat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google clicks</strong></td>
+            <td class="num"><span class="kpi-val kpi-val--hi">405</span></td>
+            <td class="num"><span class="kpi-val kpi-val--mf">23</span></td>
+            <td>GSC 28 hari. Valmart rata-rata di posisi 3,3 (CTR 77,6%); Martforum masih di halaman 2 (posisi 15,9).</td>
+          </tr>
+          <tr>
+            <td><strong>Google impressions</strong></td>
+            <td class="num"><span class="kpi-val">522</span></td>
+            <td class="num"><span class="kpi-val">84</span></td>
+            <td>Valmart masih didominasi pencarian nama merek, belum menangkap kata kunci umum.</td>
+          </tr>
+          <tr>
+            <td><strong>Website visits</strong></td>
+            <td class="num"><span class="kpi-val">-</span></td>
+            <td class="num"><span class="kpi-val">-</span></td>
+            <td>Menyusul (GA4 sudah terpasang, datanya sedang disiapkan).</td>
+          </tr>
+          <tr>
+            <td><strong>Instagram followers</strong></td>
+            <td class="num"><span class="kpi-val">68</span></td>
+            <td class="num"><span class="kpi-val">64</span></td>
+            <td>Data akun <span class="mono-code">@valomart_id</span> dan <span class="mono-code">@martforum.id</span> per 30 Nov.</td>
+          </tr>
+          <tr>
+            <td><strong>TikTok followers</strong></td>
+            <td class="num"><span class="kpi-val kpi-val--hi">303</span></td>
+            <td class="num"><span class="kpi-val kpi-val--mf">11</span></td>
+            <td>Data profil per 2 Des (<span class="mono-code">@valmart.id</span> 15,4K likes; <span class="mono-code">@martforum.id</span> 367 likes).</td>
+          </tr>
+          <tr>
+            <td><strong>Instagram views</strong></td>
+            <td class="num"><span class="kpi-val">1,9 rb</span></td>
+            <td class="num"><span class="kpi-val kpi-val--mf">2,3 rb</span></td>
+            <td>30 hari terakhir. Martforum 3x lebih efektif per reel (~383 vs ~127 views/konten).</td>
+          </tr>
+          <tr>
+            <td><strong>TikTok views</strong></td>
+            <td class="num"><span class="kpi-val kpi-val--hi">17.045</span></td>
+            <td class="num"><span class="kpi-val">4,4 rb</span></td>
+            <td>Valmart kuat di TikTok (594 profile views, 489 share). Martforum turun 54% dari bulan lalu.</td>
+          </tr>
+          <tr>
+            <td><strong>Engagement rate</strong></td>
+            <td class="num"><span class="kpi-val">8,3%</span></td>
+            <td class="num"><span class="kpi-val">6,1%</span></td>
+            <td>Valmart stabil (IG 8,6% &amp; TikTok 8,3%); Martforum tinggi di IG (13,6%), tapi TikTok rendah (2,1%).</td>
+          </tr>
+          <tr>
+            <td><strong>Conversion rate</strong></td>
+            <td class="num"><span class="kpi-val">-</span></td>
+            <td class="num"><span class="kpi-val">-</span></td>
+            <td>Menyusul. Catatan order WA Nov: <strong>Valmart 94 tx (Rp 4,73 jt)</strong>; <strong>Martforum 32 tx (Rp 5,23 jt)</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Jumlah konten</strong></td>
+            <td class="num"><span class="kpi-val">15 konten</span></td>
+            <td class="num"><span class="kpi-val">6 konten</span></td>
+            <td>Total posting reguler November 2026 (tayang di IG Reels &amp; TikTok).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-strip">
+        <div><strong>Intinya:</strong> Valmart menang di jangkauan TikTok (17.045 views), sedangkan Martforum lebih tajam di IG Reels (383 views/konten).</div>
+        <div><strong>PR Minggu 1 Des:</strong> Tarik data GA4 biar <span class="mono-code">Website visits</span> dan <span class="mono-code">Conversion rate</span> terisi lengkap.</div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Sumber: GSC Nov, Insight IG PDF, TikTok Overview/Studio, dan Rekap WA November</span>
+        <span>02 / 10 Indikator KPI</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 03: AGENDA 1 - CONTENT PERFORMANCE -->
+    <section class="slide" aria-label="Agenda 1 Performa Konten November">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 1 &bull; PERFORMA KONTEN NOVEMBER</span>
+        <span class="slide-num">03 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Konten Meme Tembus 60,8K; Cover Jualan Jatuh ke 32 Views</h2>
+        <p class="subtitle">Begitu kita pindah dari hiburan gameplay ke cover kartun jualan langsung, jumlah penonton anjlok lebih dari 500x.</p>
+      </div>
+
+      <div class="perf-grid">
+        <!-- Left: TikTok Drop Chart + Callout -->
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div class="panel-light" style="flex: 1;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
+              <h3 class="section-heading" style="margin-bottom: 0;">TikTok Valmart: Meme Asli vs Cover Kartun</h3>
+              <span class="tag tag--valmart">Turun &gt;500x</span>
+            </div>
+            <svg viewBox="0 0 540 246" width="100%" height="226" role="img" aria-label="Perbandingan views TikTok Valmart format meme asli vs cover kartun">
+              <text x="0" y="15" font-size="11.5" font-weight="700" fill="#14532D">VIDEO HIBURAN / GAMEPLAY (PINNED)</text>
+              <rect x="0" y="23" width="420" height="22" rx="3" fill="#D93848"/>
+              <text x="10" y="38" font-size="11.5" font-weight="700" fill="#FFFFFF">POV Sultan di Tim Lu</text>
+              <text x="428" y="39" font-size="14" font-weight="800" fill="#11141B">60.800</text>
+
+              <rect x="0" y="51" width="210" height="22" rx="3" fill="#D93848" opacity="0.88"/>
+              <text x="10" y="66" font-size="11.5" font-weight="600" fill="#FFFFFF">Skin Vandal Konami</text>
+              <text x="218" y="67" font-size="14" font-weight="800" fill="#11141B">26.600</text>
+
+              <rect x="0" y="79" width="185" height="22" rx="3" fill="#D93848" opacity="0.76"/>
+              <text x="10" y="94" font-size="11.5" font-weight="600" fill="#FFFFFF">Muak sama Tim</text>
+              <text x="193" y="95" font-size="14" font-weight="800" fill="#11141B">23.200</text>
+
+              <line x1="0" y1="113" x2="540" y2="113" stroke="#DDD8CE" stroke-width="1" stroke-dasharray="4 3"/>
+
+              <text x="0" y="132" font-size="11.5" font-weight="700" fill="#991B1B">GAYA BARU: COVER KARTUN JUALAN (NOVEMBER)</text>
+              <rect x="0" y="140" width="12" height="20" rx="3" fill="#424957"/>
+              <text x="20" y="154" font-size="12" fill="#424957">Cover "AIM MELESET?" &rarr; <tspan font-weight="800" fill="#991B1B">32 views</tspan></text>
+
+              <rect x="0" y="167" width="22" height="20" rx="3" fill="#424957"/>
+              <text x="30" y="181" font-size="12" fill="#424957">Cover "SKIN SULTAN" &rarr; <tspan font-weight="800" fill="#991B1B">115 views</tspan></text>
+
+              <rect x="0" y="194" width="19" height="20" rx="3" fill="#424957"/>
+              <text x="27" y="208" font-size="12" fill="#424957">Cover "ANTI HACK BACK" &rarr; <tspan font-weight="800" fill="#991B1B">95 views</tspan></text>
+
+              <text x="0" y="234" font-size="11.5" fill="#424957">Di IG @valomart_id selama 30 hari juga tercatat 0 share karena terlalu banyak poster promo.</text>
+            </svg>
+          </div>
+
+          <div class="callout-dark">
+            <h3 class="section-heading" style="font-size: 17px; margin-bottom: 4px;">Hal yang Sama Terjadi di TikTok Martforum</h3>
+            <p>
+              Semua <strong>6 video November</strong> (96 - 612 views) memakai cover maskot jas ungu yang mirip satu sama lain. Tayangan TikTok langsung turun <strong>54%</strong> ke 4,4 rb views.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Top vs Bottom IG Reels (clean human summary) -->
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div class="panel-light">
+            <div style="display: flex; justify-content: space-between; align-items: baseline;">
+              <h3 class="section-heading" style="margin-bottom: 2px;">IG @martforum.id (16 Reels: 126 - 1.888 Views)</h3>
+              <span class="tag tag--martforum">Top Nov: 1.139</span>
+            </div>
+            <div class="reel-list">
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">1.888</span><span class="tag tag--win">Rame</span><span>Opini &amp; komedi user Neon (11 Okt)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">1.887</span><span class="tag tag--win">Rame</span><span>Berita drama VCT China (8 Okt)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">1.139</span><span class="tag tag--win">Top Nov</span><span>Komedi whiff + ajakan ringan di akhir (24 Nov)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #991B1B;">130</span><span class="tag tag--valmart">Sepi Nov</span><span>Jualan langsung Payday Sale (27 Nov)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #991B1B;">190</span><span class="tag tag--valmart">Sepi Nov</span><span>Jualan langsung top up instan (8 Nov)</span></div>
+            </div>
+          </div>
+
+          <div class="panel-light" style="flex: 1;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline;">
+              <h3 class="section-heading" style="margin-bottom: 2px;">IG @valomart_id (24 Reels: 59 - 415 Views*)</h3>
+              <span class="tag tag--valmart">Top Nov: 204</span>
+            </div>
+            <div class="reel-list">
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">415</span><span class="tag tag--win">Rame</span><span>Collab bareng Jeremy "checkout Shopee" (13 Okt)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">204</span><span class="tag tag--win">Top Nov</span><span>Mending sewa simpel &amp; aman (6 Nov)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #14532D;">203</span><span class="tag tag--win">Top Nov</span><span>Konten interaktif 3 tipe player (22 Nov)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #991B1B;">59</span><span class="tag tag--valmart">Sepi Nov</span><span>Ajakan sewa akun langsung di awal video (5 Nov)</span></div>
+              <div class="reel-item"><span class="reel-views-num" style="color: #991B1B;">63 / 67</span><span class="tag tag--valmart">Sepi Nov</span><span>Video katalog &amp; promo ACE Bounty</span></div>
+            </div>
+            <p style="font-size: 11.5px; color: var(--ink-secondary); margin-top: auto; padding-top: 6px;">*Video 1 Des (40 views) tidak dihitung karena baru tayang saat data diambil.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Buka video dengan hiburan/meme dulu; ajakan sewa atau top up cukup ditaruh di akhir</span>
+        <span>03 / Performa Konten</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 04: AGENDA 2 - BRAND POSITIONING -->
+    <section class="slide slide--dark" aria-label="Agenda 2 Brand Positioning">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 2 &bull; ARAH KOMUNIKASI BRAND</span>
+        <span class="slide-num">04 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Pisahkan Peran Brand &amp; Bikin Nama Martforum Nempel</h2>
+        <p class="subtitle">Data pencarian TikTok nunjukkin penonton masih sering salah ingat nama Martforum menjadi "forumgame.id".</p>
+      </div>
+
+      <div class="pos-grid">
+        <div class="dark-panel dark-panel--val">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3 class="section-heading" style="margin-bottom: 0;">VALMART.ID (Akun &amp; Skin Sultan)</h3>
+            <span class="tag tag--valmart">Spesialis Akun</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Peran Utama:</strong> Tempat sewa, jual beli, dan cashout akun Valorant yang aman tangan pertama.</li>
+            <li><strong>Cerita Konten:</strong> Serunya main pakai skin mahal modal Rp 5rb-25rb &amp; tes skin dulu sebelum beli di toko game.</li>
+            <li><strong>Rapikan Handle:</strong> Samakan info akun di tiap bio biar orang tidak bingung antara <span class="mono-code">@valomart_id</span> (IG) dan <span class="mono-code">@valmart.id</span> (TikTok).</li>
+          </ul>
+        </div>
+
+        <div class="dark-panel dark-panel--mf">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3 class="section-heading" style="margin-bottom: 0;">MARTFORUM.ID (Top Up &amp; Komunitas)</h3>
+            <span class="tag tag--martforum">Partner Mabar</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Peran Utama:</strong> Tempat top up game otomatis 24 jam (VP, MLBB, FF) yang dekat sama komunitas esports &amp; futsal (PFL).</li>
+            <li><strong>Cerita Konten:</strong> Bahas berita VCT/PFL, debat skin, dan cerita mabar (bukan langsung teriak "top up murah" dari detik pertama).</li>
+            <li><strong>Wajib Nempel:</strong> Selalu sebut &amp; tampilkan tulisan <span class="mono-code">MARTFORUM.ID</span> di akhir video biar tidak ketukar lagi.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="recall-diag">
+        <div>
+          <h3 class="section-heading" style="margin-bottom: 4px;">Bukti di TikTok Martforum: Apa yang Dicari Orang</h3>
+          <p style="font-size: 12.5px; color: var(--ink-light-secondary); margin-bottom: 8px;">95,8% penonton datang dari FYP, hanya 2,9% dari kolom Cari, dan di sana muncul salah ketik nama brand:</p>
+          <svg viewBox="0 0 540 135" width="100%" height="128" role="img" aria-label="Grafik kata pencarian TikTok Martforum">
+            <text x="0" y="18" font-size="12" fill="#F6F4EF">valorant indo sepi</text>
+            <rect x="200" y="7" width="245" height="15" rx="3" fill="#60A5FA"/>
+            <text x="453" y="19" font-size="12.5" font-weight="700" fill="#F6F4EF">38,6%</text>
+
+            <text x="0" y="44" font-size="12" fill="#C2C8D4">sepi nih kayaknya</text>
+            <rect x="200" y="33" width="58" height="15" rx="3" fill="#60A5FA" opacity="0.75"/>
+            <text x="266" y="45" font-size="12.5" font-weight="700" fill="#C2C8D4">9,1%</text>
+
+            <text x="0" y="70" font-size="12" font-weight="700" fill="#FF6B79">forumgame.id (SALAH INGAT)</text>
+            <rect x="200" y="59" width="44" height="15" rx="3" fill="#FF6B79"/>
+            <text x="252" y="71" font-size="12.5" font-weight="700" fill="#FF6B79">6,8%</text>
+
+            <text x="0" y="96" font-size="12" font-weight="700" fill="#FF6B79">forumgame.iid (SALAH INGAT)</text>
+            <rect x="200" y="85" width="30" height="15" rx="3" fill="#FF6B79" opacity="0.85"/>
+            <text x="238" y="97" font-size="12.5" font-weight="700" fill="#FF6B79">4,5%</text>
+
+            <text x="0" y="122" font-size="12" fill="#C2C8D4">valorant sepi</text>
+            <rect x="200" y="111" width="30" height="15" rx="3" fill="#60A5FA" opacity="0.6"/>
+            <text x="238" y="123" font-size="12.5" font-weight="700" fill="#C2C8D4">4,5%</text>
+          </svg>
+        </div>
+
+        <div style="border-left: 1px solid var(--hairline-dark); padding-left: 22px;">
+          <h3 class="section-heading" style="color: var(--accent-on-dark); margin-bottom: 8px;">Pola Isi Konten 70 / 20 / 10</h3>
+          <p style="font-size: 13.5px; color: var(--ink-light-secondary); margin-bottom: 8px;"><strong style="color: #F6F4EF;">70% Hiburan &amp; Komunitas:</strong> Komedi game, berita VCT, meme Discord, collab kreator &amp; konten PFL.</p>
+          <p style="font-size: 13.5px; color: var(--ink-light-secondary); margin-bottom: 8px;"><strong style="color: #F6F4EF;">20% Edukasi Aman:</strong> Beda akun tangan pertama &amp; cara top up resmi pakai Riot ID.</p>
+          <p style="font-size: 13.5px; color: var(--ink-light-secondary);"><strong style="color: #F6F4EF;">10% Promo Langsung:</strong> Flash sale atau payday setelah stok web dipastikan ada.</p>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Stop cover kartun/maskot seragam &amp; sebut jelas nama Martforum di akhir video</span>
+        <span>04 / Brand Positioning</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 05: AGENDA 3 - CUSTOMER TRUST -->
+    <section class="slide" aria-label="Agenda 3 Customer Trust">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 3 &bull; KEPERCAYAAN PEMBELI</span>
+        <span class="slide-num">05 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Cara Bikin Pembeli Makin Percaya di Desember</h2>
+        <p class="subtitle">Jawab langsung dua ketakutan terbesar calon pembeli: takut akun ditarik balik (Valmart) dan takut VP minus (Martforum).</p>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-col trust-col--val">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <h3 class="section-heading" style="margin-bottom: 0;">Kepercayaan Akun Valmart.id</h3>
+              <span class="tag tag--valmart">Fokus Aman &amp; Anti-HB</span>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">1. Tunjukin Ciri Akun Tangan Pertama (First Mail)</div>
+              <div class="trust-item-desc">Bikin konten edukasi simpel soal beda akun tangan pertama bergaransi anti-HB dibanding akun rawan tarik balik.</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">2. Ingatkan Transaksi Resmi Satu Pintu</div>
+              <div class="trust-item-desc">Kasih peringatan berkala soal akun palsu dan tegaskan transaksi sah hanya lewat website resmi <span class="mono-code">valmart.id</span>.</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">3. Pamerin Bukti Order &amp; Live Mabar Sabtu</div>
+              <div class="trust-item-desc">Tunjukkan bukti transaksi nyata (November tercatat <strong>94 order / Rp 4,73 juta</strong>) dan rutin live TikTok malam Minggu.</div>
+            </div>
+          </div>
+          <div style="font-size: 12px; color: var(--ink-secondary); border-top: 1px solid var(--hairline-light); padding-top: 8px;">
+            <strong>Catatan Penting:</strong> Konten sewa/jual akun disebar organik &amp; live saja, jangan dipasang iklan berbayar biar akun tetap aman.
+          </div>
+        </div>
+
+        <div class="trust-col trust-col--mf">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <h3 class="section-heading" style="margin-bottom: 0;">Kepercayaan Top Up Martforum.id</h3>
+              <span class="tag tag--martforum">Fokus Resmi 100%</span>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">1. Tekankan Cukup Pakai Riot ID (Tanpa Password)</div>
+              <div class="trust-item-desc">Jelaskan ciri top up resmi: tidak pernah minta login akun, proses legal, dan dijamin bebas minus.</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">2. Demo Kecepatan QRIS Otomatis 3 Detik</div>
+              <div class="trust-item-desc">Rekam bukti isi saldo tengah malam saat <em>daily shop</em> ganti jam 2 pagi tanpa harus tunggu admin bangun.</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-item-title">3. Pakai Bukti Partner Resmi Liga Futsal (PFL)</div>
+              <div class="trust-item-desc">Logo Martforum di poster liga dan <em>live streaming</em> PFL nunjukkin brand kita resmi dan aktif di komunitas besar.</div>
+            </div>
+          </div>
+          <div style="font-size: 12px; color: var(--ink-secondary); border-top: 1px solid var(--hairline-light); padding-top: 8px;">
+            <strong>Catatan Order:</strong> Rata-rata nominal transaksi WA Martforum di November cukup besar: <strong>32 order / Rp 5,23 juta</strong> (~Rp 163 rb/order).
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-bottom-strip">
+        <div>
+          <div class="trust-strip-kicker">Checklist #1</div>
+          <div class="trust-strip-text">Pin video panduan transaksi aman di bagian atas profil IG &amp; TikTok kedua brand.</div>
+        </div>
+        <div>
+          <div class="trust-strip-kicker">Checklist #2</div>
+          <div class="trust-strip-text">Update Highlight Story "Testimoni &amp; Bukti Resi" minimal 2x seminggu dari order masuk.</div>
+        </div>
+        <div>
+          <div class="trust-strip-kicker">Checklist #3</div>
+          <div class="trust-strip-text">Pasang tulisan "Official Partner PFL" di bio dan halaman web Martforum selama Desember.</div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Pembuktian nyata dan rutin tampil live bikin pembeli yakin tanpa perlu banting harga terus</span>
+        <span>05 / Kepercayaan Pembeli</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 06: AGENDA 4 - BRAND AWARENESS & CAMPAIGN DEC -->
+    <section class="slide" aria-label="Agenda 4 Event November dan Rencana Campaign Desember">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 4 &bull; EVENT NOVEMBER &amp; CAMPAIGN DESEMBER</span>
+        <span class="slide-num">06 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Pelajaran Event November &amp; 3 Gelombang Campaign Desember</h2>
+        <p class="subtitle">Rapikan kesiapan stok web sebelum promo keluar, lalu maksimalkan momentum PFL dan liburan akhir tahun.</p>
+      </div>
+
+      <!-- Top Band: Nov Event Recap -->
+      <div class="event-nov-strip">
+        <div class="event-nov-box">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="tag tag--warn">Jalan di Valmart Saja</span>
+            <span style="font-size: 11.5px; color: var(--ink-secondary);">11 - 13 Nov</span>
+          </div>
+          <div class="event-nov-title">Mega Sale 11.11</div>
+          <div class="event-nov-body">
+            <strong>Valmart:</strong> 12 tx promo Rp 11rb (order harian naik +78% ke 5,7 tx/hari), tapi mayoritas dibeli 7 penyewa lama.<br>
+            <strong>Martforum:</strong> <strong>0 tx promo</strong> karena pecahan <span class="mono-code">125 VP</span> belum ada di website (mulai 475 VP).
+          </div>
+        </div>
+
+        <div class="event-nov-box">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="tag tag--valmart">Batal (0 Peserta)</span>
+            <span style="font-size: 11.5px; color: var(--ink-secondary);">2 - 30 Nov</span>
+          </div>
+          <div class="event-nov-title">Valmart ACE Bounty</div>
+          <div class="event-nov-body">
+            Tidak ada peserta yang kirim klip hingga akhir bulan karena video promonya cuma ditonton 67 kali. Event seperti ini butuh dorongan langsung dari streamer.
+          </div>
+        </div>
+
+        <div class="event-nov-box">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="tag tag--win">Berjalan Lancar</span>
+            <span style="font-size: 11.5px; color: var(--ink-secondary);">28 - 29 Nov</span>
+          </div>
+          <div class="event-nov-title">Sultan Showmatch</div>
+          <div class="event-nov-body">
+            Turnamen 10 Agent Sama berjalan sesuai jadwal akhir November. Detail jumlah penonton live dan klip dicatat di laporan terpisah.
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Band: December 3-Wave Campaign -->
+      <div class="roadmap-band">
+        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+          <h3 class="section-heading" style="margin-bottom: 0;">3 Gelombang Campaign Desember 2026</h3>
+          <span class="tag tag--neutral">Wajib Cek Stok Web H-3</span>
+        </div>
+
+        <div class="roadmap-cols">
+          <div class="roadmap-col">
+            <div class="roadmap-date">Gelombang 1 &bull; 5 - 12 Desember</div>
+            <div class="roadmap-head">Kickoff Martforum x PFL</div>
+            <div class="roadmap-desc">
+              Motor utama kenalin brand Martforum bulan ini: poster &amp; video collab futsal x gaming (5-6 Des), voting MVP di IG <span class="mono-code">@martforum.id</span> (8 Des), &amp; kuis tebak skor bareng akun PFL (12 Des).
+            </div>
+          </div>
+
+          <div class="roadmap-col">
+            <div class="roadmap-date">Gelombang 2 &bull; 12 - 26 Desember</div>
+            <div class="roadmap-head">12.12 &amp; Libur Sekolah</div>
+            <div class="roadmap-desc">
+              Promo 12.12 wajib pakai produk yang benar-benar ada di web (mulai <strong>475 VP &amp; WDP MLBB</strong>). Valmart fokus konten mabar libur panjang + live TikTok Sabtu buat cari penyewa baru.
+            </div>
+          </div>
+
+          <div class="roadmap-col">
+            <div class="roadmap-date">Gelombang 3 &bull; 28 - 31 Desember</div>
+            <div class="roadmap-head">Payday &amp; Akhir Tahun</div>
+            <div class="roadmap-desc">
+              Manfaatkan momen gajian akhir bulan lewat skit malam tahun baru (Valmart) dan video rekap skin favorit 2026 (Martforum) untuk tutup tahun dengan interaksi tinggi.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Promo tidak boleh rilis sebelum lolos cek katalog web H-3; PFL jadi andalan kenalin Martforum</span>
+        <span>06 / Campaign Desember</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 07: AGENDA 5 - SEO STRATEGY -->
+    <section class="slide" aria-label="Agenda 5 Strategi SEO">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 5 &bull; STRATEGI SEO &amp; KLIK GOOGLE</span>
+        <span class="slide-num">07 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Kejar Kata Kunci Umum &amp; Naikkan Martforum ke Halaman 1</h2>
+        <p class="subtitle">Valmart sudah kuat untuk orang yang memang cari nama "Valmart" (405 klik), sedangkan Martforum masih tenggelam di halaman 2 (23 klik).</p>
+      </div>
+
+      <div class="seo-grid">
+        <!-- Left: GSC Visual Diagnosis -->
+        <div class="panel-light" style="justify-content: space-between;">
+          <div>
+            <h3 class="section-heading">Data Google Search 28 Hari (2 - 29 Nov)</h3>
+            <p style="font-size: 13px; color: var(--ink-secondary); margin-bottom: 12px;">Kondisi performa kedua website di hasil pencarian Google:</p>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <div style="background-color: #FAF9F6; border: 1px solid var(--hairline-light); border-left: 5px solid var(--accent-bar); padding: 14px 16px; border-radius: 6px;">
+              <div style="font-size: 12.5px; font-weight: 800; color: var(--accent-on-light); letter-spacing: 0.03em; margin-bottom: 8px;">VALMART.ID (SUDAH KUAT DI NAMA BRAND)</div>
+              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px;">
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--ink-dark);">405</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Klik</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--ink-dark);">522</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Muncul</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: #14532D;">77,6%</div><div style="font-size: 11.5px; color: var(--ink-secondary);">CTR</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--ink-dark);">3,3</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Posisi</div></div>
+              </div>
+              <div style="font-size: 12.5px; color: var(--ink-secondary);">Cuma sering muncul kalau orang sudah tahu dan mengetik nama "Valmart".</div>
+            </div>
+
+            <div style="background-color: #FAF9F6; border: 1px solid var(--hairline-light); border-left: 5px solid var(--mf-blue); padding: 14px 16px; border-radius: 6px;">
+              <div style="font-size: 12.5px; font-weight: 800; color: var(--mf-blue); letter-spacing: 0.03em; margin-bottom: 8px;">MARTFORUM.ID (MASIH DI HALAMAN 2)</div>
+              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px;">
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--ink-dark);">23</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Klik</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--ink-dark);">84</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Muncul</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--mf-blue);">27,4%</div><div style="font-size: 11.5px; color: var(--ink-secondary);">CTR</div></div>
+                <div><div style="font-family: var(--font-display); font-size: 32px; font-weight: 800; line-height: 1; color: #991B1B;">15,9</div><div style="font-size: 11.5px; color: var(--ink-secondary);">Posisi</div></div>
+              </div>
+              <div style="font-size: 12.5px; color: var(--ink-secondary);">Posisi 15,9 bikin website jarang terlihat pembeli baru di halaman pertama Google.</div>
+            </div>
+          </div>
+
+          <div style="font-size: 12px; color: var(--ink-secondary); border-top: 1px solid var(--hairline-light); padding-top: 8px;">
+            <strong>Target Des - Jan:</strong> Gandakan jumlah tampil Valmart &amp; dorong Martforum masuk 10 besar Google.
+          </div>
+        </div>
+
+        <!-- Right: 4 Action Steps -->
+        <div class="seo-steps">
+          <div class="seo-step">
+            <div class="seo-step-num">01</div>
+            <div>
+              <h3 class="section-heading" style="font-size: 17.5px; margin-bottom: 2px;">Tarik Data GA4 &amp; Link Pelacak (Minggu 1 Des)</h3>
+              <p style="font-size: 13px; color: var(--ink-secondary);">GA4 sudah terpasang, tinggal tarik laporan rutin dan tambah UTM di bio/PFL biar data <span class="mono-code">Website visits</span> &amp; <span class="mono-code">Conversion rate</span> kebaca per kanal.</p>
+            </div>
+          </div>
+
+          <div class="seo-step">
+            <div class="seo-step-num">02</div>
+            <div>
+              <h3 class="section-heading" style="font-size: 17.5px; margin-bottom: 2px;">Kejar Kata Kunci Umum di Valmart</h3>
+              <p style="font-size: 13px; color: var(--ink-secondary);">Rapikan judul halaman, deskripsi Google, dan daftar FAQ untuk kata pencarian pembeli baru: <em>sewa akun valorant murah</em>, <em>rental skin kuronami</em>, &amp; <em>jual akun valorant aman</em>.</p>
+            </div>
+          </div>
+
+          <div class="seo-step">
+            <div class="seo-step-num">03</div>
+            <div>
+              <h3 class="section-heading" style="font-size: 17.5px; margin-bottom: 2px;">Lengkapi Halaman Top Up Martforum</h3>
+              <p style="font-size: 13px; color: var(--ink-secondary);">Tambah penjelasan singkat &amp; FAQ di halaman top up untuk kata <em>top up vp valorant qris 24 jam</em>, <em>top up vp resmi</em>, dan <em>wdp mlbb otomatis</em> biar naik dari posisi 15,9.</p>
+            </div>
+          </div>
+
+          <div class="seo-step">
+            <div class="seo-step-num">04</div>
+            <div>
+              <h3 class="section-heading" style="font-size: 17.5px; margin-bottom: 2px;">Saling Tautkan Web, Sosmed &amp; Materi PFL</h3>
+              <p style="font-size: 13px; color: var(--ink-secondary);">Taruh link saling terhubung di footer <span class="mono-code">valmart.id</span> dan <span class="mono-code">martforum.id</span>, bio IG/TikTok, serta rujukan berita/posting PFL ke web utama.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Klik Google baru naik besar kalau website muncul untuk orang yang belum kenal nama brand kita</span>
+        <span>07 / Strategi SEO</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 08: AGENDA 6 - INFLUENCER MARKETING -->
+    <section class="slide" aria-label="Agenda 6 Evaluasi Influencer dan Affiliate">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 6 &bull; EVALUASI KERJA SAMA STREAMER</span>
+        <span class="slide-num">08 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Affiliate Sudah Untung, Tapi Syarat 15 Order Ketinggian</h2>
+        <p class="subtitle">Total ada 13 order (~Rp 2,55 juta omzet) dari 8 streamer, tapi hadiah Rp 500 ribu tidak keluar karena target 15 order terlalu berat.</p>
+      </div>
+
+      <div class="aff-grid">
+        <!-- Left: Breakdown 8 codes -->
+        <div class="panel-light" style="justify-content: space-between;">
+          <div>
+            <div class="aff-kpi-strip">
+              <div class="aff-kpi-mini">
+                <div class="aff-kpi-val">13 tx</div>
+                <div class="aff-kpi-lbl">8 kode aktif</div>
+              </div>
+              <div class="aff-kpi-mini">
+                <div class="aff-kpi-val" style="color: var(--accent-on-light);">~Rp 2,55 jt</div>
+                <div class="aff-kpi-lbl">Estimasi omzet</div>
+              </div>
+              <div class="aff-kpi-mini">
+                <div class="aff-kpi-val">Rp 143 rb</div>
+                <div class="aff-kpi-lbl">Total komisi</div>
+              </div>
+              <div class="aff-kpi-mini">
+                <div class="aff-kpi-val">Rp 0</div>
+                <div class="aff-kpi-lbl">Hadiah 500k cair</div>
+              </div>
+            </div>
+
+            <svg viewBox="0 0 580 278" width="100%" height="266" role="img" aria-label="Grafik estimasi omzet 8 kode streamer affiliate November">
+              <text x="0" y="15" font-size="11.5" font-weight="700" fill="#424957">ESTIMASI OMZET &amp; ORDER PER KODE STREAMER</text>
+
+              <text x="0" y="42" font-size="12" font-weight="700" fill="#11141B">VALMARTWIDIPU</text>
+              <rect x="135" y="29" width="205" height="19" rx="3" fill="#D93848"/>
+              <text x="348" y="43" font-size="12" font-weight="800" fill="#11141B">Rp 1.052.600 (2 tx: 1 Sewa, 1 Beli)</text>
+
+              <text x="0" y="74" font-size="12" font-weight="700" fill="#11141B">VALMARTANNA</text>
+              <rect x="135" y="61" width="194" height="19" rx="3" fill="#D93848" opacity="0.88"/>
+              <text x="337" y="75" font-size="12" font-weight="800" fill="#11141B">Rp 997.500 (1 tx: Beli Akun)</text>
+
+              <text x="0" y="106" font-size="12" font-weight="600" fill="#11141B">VALMARTRIL</text>
+              <rect x="135" y="93" width="38" height="19" rx="3" fill="#1D4E89"/>
+              <text x="181" y="107" font-size="12" font-weight="700" fill="#11141B">Rp 190.000 (1 tx: Beli Akun)</text>
+
+              <text x="0" y="138" font-size="12" font-weight="700" fill="#11141B">VALMARTNOKY</text>
+              <rect x="135" y="125" width="34" height="19" rx="3" fill="#1D4E89" opacity="0.88"/>
+              <text x="177" y="139" font-size="12" font-weight="700" fill="#11141B">Rp 171.950 (4 tx: Sewa Terbanyak)</text>
+
+              <text x="0" y="170" font-size="12" fill="#424957">VALMARTQI26</text>
+              <rect x="135" y="157" width="14" height="18" rx="3" fill="#424957"/>
+              <text x="157" y="170" font-size="12" fill="#424957">Rp 42.750 (1 Sewa)</text>
+
+              <text x="0" y="198" font-size="12" fill="#424957">VALMARTSAM</text>
+              <rect x="135" y="185" width="12" height="18" rx="3" fill="#424957"/>
+              <text x="155" y="198" font-size="12" fill="#424957">Rp 36.100 (1 Sewa)</text>
+
+              <text x="0" y="226" font-size="12" fill="#424957">VALMARTNANO</text>
+              <rect x="135" y="213" width="10" height="18" rx="3" fill="#424957"/>
+              <text x="153" y="226" font-size="12" fill="#424957">Rp 31.350 (1 Sewa)</text>
+
+              <text x="0" y="254" font-size="12" fill="#424957">VALMARTOO</text>
+              <rect x="135" y="241" width="9" height="18" rx="3" fill="#424957"/>
+              <text x="152" y="254" font-size="12" fill="#424957">Rp 28.500 (2 Sewa)</text>
+            </svg>
+          </div>
+          <div style="font-size: 11.5px; color: var(--ink-secondary);">Plus 1 order memakai kode promo umum <span class="mono-code">VALMART5%</span> (non-streamer).</div>
+        </div>
+
+        <!-- Right: Evaluation & Dec Pivot -->
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div class="callout-dark">
+            <h3 class="section-heading" style="font-size: 18px; margin-bottom: 5px;">Apa yang Terjadi di November?</h3>
+            <p style="margin-bottom: 6px;">1. <strong>Syarat 15 Order Terlalu Berat:</strong> Order terbanyak cuma 4x (<span class="mono-code">VALMARTNOKY</span>), bikin streamer malas mengejar bonus Rp 500rb.</p>
+            <p>2. <strong>Untungnya Datang dari Beli Akun:</strong> <span class="mono-code">WIDIPU</span> + <span class="mono-code">ANNA</span> nyumbang <strong>80,4% omzet affiliate (~Rp 2,05 jt)</strong> hanya dari 3 order.</p>
+          </div>
+
+          <div class="panel-light" style="flex: 1; justify-content: space-between;">
+            <div>
+              <h3 class="section-heading">Perbaikan Skema Desember</h3>
+              <div class="trust-item" style="border-top: none; padding-top: 4px;">
+                <div class="trust-item-title">Ganti Target Order ke Target Total Omzet</div>
+                <div class="trust-item-desc">Kasih bonus berjenjang saat omzet kode tembus Rp 500 rb, Rp 1 jt, dan Rp 2,5 jt biar penjualan akun langsung terasa hasilnya.</div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-item-title">Fokus Rawat 3 Mitra Paling Aktif</div>
+                <div class="trust-item-desc">Prioritaskan kerja sama dengan <strong>WIDIPU</strong>, <strong>ANNA</strong>, dan <strong>NOKY</strong> dulu sebelum rekrut banyak streamer baru.</div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-item-title">Kasih Gambar OBS &amp; Teks Siap Baca</div>
+                <div class="trust-item-desc">Beri banner kecil untuk layar <em>live</em> + contoh ajakan santai biar penonton langsung tertarik coba sewa Rp 5rb-25rb.</div>
+              </div>
+            </div>
+            <div style="font-size: 12px; color: var(--accent-on-light); font-weight: 700;">Aturan: Video streamer tidak dipakai iklan berbayar tanpa izin orangnya.</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Affiliate sudah terbukti cuan (komisi Rp 143rb vs omzet ~Rp 2,55 jt), tinggal ubah sistem bonusnya</span>
+        <span>08 / Influencer &amp; Affiliate</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 09: AGENDA 7 - CONTENT CALENDAR DEC 2026 -->
+    <section class="slide" aria-label="Agenda 7 Content Calendar Desember 2026">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 7 &bull; JADWAL KONTEN DESEMBER 2026</span>
+        <span class="slide-num">09 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">40 Slot Konten Desember: Aman dari Cuti &amp; Blokir</h2>
+        <p class="subtitle">Jadwal resmi tim: 19 video Valmart (Helmy) dan 21 konten Martforum (13 VO Audrey, 4 poster Dika, 4 konten collab PFL).</p>
+      </div>
+
+      <table class="cal-table">
+        <thead>
+          <tr>
+            <th style="width: 112px;">Minggu</th>
+            <th style="width: 315px;">Valmart (Helmy - 19 Video)</th>
+            <th style="width: 345px;">Martforum Reguler (Audrey &amp; Dika)</th>
+            <th style="width: 245px;">Collab PFL (4 Slot)</th>
+            <th>Fokus Minggu Ini</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Week 1</strong><br><span style="color: var(--ink-secondary);">1 - 6 Des</span></td>
+            <td>4 Video: POV Kuronami, Skit Ritual Agent Hush, Edukasi Tangan Pertama, Showcase Snowfall 2.0 + Live</td>
+            <td>2 VO: Reaksi Bundle Snowfall 2.0, Horor Daily Shop Jam 2 Pagi vs QRIS 3 Detik</td>
+            <td><strong>5 Des:</strong> Poster Kickoff PFL<br><strong>6 Des:</strong> Video Collab Futsal x Mabar</td>
+            <td>Buka bulan Desember &amp; kenalin kolaborasi PFL</td>
+          </tr>
+          <tr>
+            <td><strong>Week 2</strong><br><span style="color: var(--ink-secondary);">7 - 13 Des</span></td>
+            <td>4 Video: Meme Teman Minta Skin, Tes Feeling Skin, Skit Polisi Skin, Montase Finisher + Live</td>
+            <td>3 VO + 2 Poster: Debat Daily Shop, Edukasi Riot ID, Mabar Weekend; Poster 24 Jam &amp; Multi-Game</td>
+            <td><strong>8 Des:</strong> Voting MVP Matchday 1<br><strong>12 Des:</strong> Kuis Tebak Skor Big Match</td>
+            <td>Ramein komentar suporter PFL &amp; bukti layanan 24 jam</td>
+          </tr>
+          <tr>
+            <td><strong>Week 3</strong><br><span style="color: var(--ink-secondary);">14 - 20 Des</span></td>
+            <td>4 Video: Meme Daily Shop Zonk, Skit Dukun Aura, Pensiun Mabar Aman, POV Begadang Liburan + Live</td>
+            <td>3 VO: Meme Buka Daily Shop, Trik Pilih Pecahan VP, Meme Anak Discord Awal Liburan</td>
+            <td><span style="color: var(--ink-secondary);">Lanjut tayang di IG &amp; banner live match PFL</span></td>
+            <td>Momen awal libur sekolah &amp; trik daily shop</td>
+          </tr>
+          <tr>
+            <td><strong>Week 4</strong><br><span style="color: var(--ink-secondary);">21 - 27 Des</span></td>
+            <td>4 Video: Meme Sekte Skin Dingin, Waspada Akun Palsu, Meme Malam Libur, Showcase Long Weekend</td>
+            <td>3 VO + 1 Poster: Solo Queue 4 Duelist, Multi-Game 24 Jam, Edukasi Anti-Minus; <strong>Poster Holiday Rush (23 Des)</strong></td>
+            <td><span style="color: var(--ink-secondary);">Desain sudah beres sebelum Dika cuti 24-27 Des</span></td>
+            <td>Puncak libur Natal &amp; amanin jadwal desain</td>
+          </tr>
+          <tr>
+            <td><strong>Week 5</strong><br><span style="color: var(--ink-secondary);">28 - 31 Des</span></td>
+            <td>3 Video: Meme Resolusi Rank 2027, Skit Kembang Api Lobi, Last Match 2026</td>
+            <td>2 VO + 1 Poster: Payday Akhir Tahun, Kilas Balik 2026; Poster New Year 2027 (30 Des)</td>
+            <td><span style="color: var(--ink-secondary);">Rekap tahunan komunitas</span></td>
+            <td>Payday akhir tahun &amp; penutupan 2026</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-strip">
+        <div><strong>Catatan Cuti &amp; Keamanan:</strong> Semua poster Week 4 diselesaikan Dika maksimal <strong>23 Desember</strong> (sebelum libur 24-27 Des), dan semua video pakai pembuka hiburan dulu biar aman dari blokir.</div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Rincian naskah per tanggal sudah lengkap di file Jadwal Konten.md</span>
+        <span>09 / Jadwal Konten Desember</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 10: AGENDA 8 - ADVERTISING ALLOCATION -->
+    <section class="slide" aria-label="Agenda 8 Alokasi Budget Iklan">
+      <div class="slide-top">
+        <span class="slide-kicker">PEMBAHASAN 8 &bull; ALOKASI BUDGET IKLAN DESEMBER</span>
+        <span class="slide-num">10 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">Budget Iklan Rp 500 Ribu: Fokus Kenalin Brand Dulu</h2>
+        <p class="subtitle">Tidak dipaksa menyala 30 hari biar dananya tidak encer. Kita pakai sprint 5 hari &times; Rp 50.000/hari per brand di momen paling pas.</p>
+      </div>
+
+      <div class="ads-split">
+        <div class="ads-card ads-card--val">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="tag tag--valmart">VALMART.ID (50%)</span>
+            <span style="font-size: 12.5px; font-weight: 700; color: var(--ink-secondary);">5 Hari &times; Rp 50.000/hari</span>
+          </div>
+          <div class="ads-amount">Rp 250.000</div>
+          <p style="font-size: 13px; font-weight: 700; color: var(--ink-dark); margin-bottom: 8px;">Platform: TikTok Promote (<span class="mono-code">@valmart.id</span>)</p>
+          <ul class="bullet-list" style="margin-top: 0;">
+            <li><strong>Video yang Diiklankan:</strong> Hanya video meme/gameplay yang sudah terbukti ramai organik di Week 1-2.</li>
+            <li><strong>Jangan Dilanggar:</strong> Dilarang keras pasang iklan di video jual/sewa akun atau harga promo supaya akun tidak kena blokir.</li>
+            <li><strong>Tujuan:</strong> Tarik penonton baru TikTok ke profil &amp; live mabar Sabtu.</li>
+          </ul>
+        </div>
+
+        <div class="ads-card ads-card--mf">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="tag tag--martforum">MARTFORUM.ID (50%)</span>
+            <span style="font-size: 12.5px; font-weight: 700; color: var(--ink-secondary);">5 Hari &times; Rp 50.000/hari</span>
+          </div>
+          <div class="ads-amount" style="color: var(--mf-blue);">Rp 250.000</div>
+          <p style="font-size: 13px; font-weight: 700; color: var(--ink-dark); margin-bottom: 8px;">Platform: TikTok Promote / IG Reels Boost (<span class="mono-code">@martforum.id</span>)</p>
+          <ul class="bullet-list" style="margin-top: 0;">
+            <li><strong>Waktu Jalan:</strong> Pas <strong>Kickoff PFL (5-12 Des)</strong> pakai video collab PFL atau komedi yang nyambung sama gamer.</li>
+            <li><strong>Tujuan Utama:</strong> Bikin nama <span class="mono-code">martforum.id</span> makin dikenal (biar orang tidak salah ingat ke <span class="mono-code">forumgame.id</span> lagi).</li>
+            <li><strong>Hasil yang Diharapkan:</strong> Ramai yang ikut voting MVP &amp; mampir ke profil Martforum.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ads-guard-bar">
+        <div>
+          <div class="ads-guard-title">1. Harus Ramai Organik Dulu</div>
+          <div class="ads-guard-desc">Iklan cuma dipakai buat dorong video yang memang sudah disukai orang di 24 jam pertama, bukan buat nolong konten yang sepi.</div>
+        </div>
+        <div style="border-left: 1px solid var(--hairline-dark); padding-left: 20px;">
+          <div class="ads-guard-title">2. Cek Hasil di Hari ke-2</div>
+          <div class="ads-guard-desc">Pantau harga per 1.000 views &amp; klik profil di Hari ke-2. Jangan biarkan sisa dana habis di video yang responnya dingin.</div>
+        </div>
+        <div style="border-left: 1px solid var(--hairline-dark); padding-left: 20px;">
+          <div class="ads-guard-title">3. Stop Kalau Mahal, Pindah Video</div>
+          <div class="ads-guard-desc">Kalau sampai Hari ke-2 performanya kurang bagus, hentikan iklan dan pindahkan sisa Rp 150rb ke konten Week 2 atau libur Natal.</div>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Kesimpulan: Budget Rp 500rb paling terasa dampaknya kalau ditembakkan 5 hari padat di momen kickoff PFL</span>
+        <span>10 / Alokasi Budget Iklan</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 11: DECISIONS & ACTION PLAN -->
+    <section class="slide slide--dark" aria-label="Keputusan Kunci untuk Tim">
+      <div class="slide-top">
+        <span class="slide-kicker">PENUTUP RAPAT &bull; RENCANA KERJA MINGGU 1 DESEMBER</span>
+        <span class="slide-num">11 / 11</span>
+      </div>
+
+      <div class="slide-head">
+        <h2 class="slide-title">4 Keputusan Kunci untuk Tim</h2>
+        <p class="subtitle">Hal penting yang perlu disepakati hari ini beserta penanggung jawab dan target waktunya.</p>
+      </div>
+
+      <table class="decision-table">
+        <thead>
+          <tr>
+            <th style="width: 330px;">Keputusan yang Diambil</th>
+            <th style="width: 165px;">PIC</th>
+            <th style="width: 135px;">Target Waktu</th>
+            <th>Hasil yang Diharapkan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Stop Cover Kartun/Maskot Jualan</strong><br>Pakai pola konten 70/20/10 sesuai 40 slot jadwal Desember &amp; selalu sebut <span class="mono-code">martforum.id</span> di akhir video.</td>
+            <td>Helmy, Dika, Audrey<br><span style="font-size: 11.5px;">(Pantauan Hildan)</span></td>
+            <td><strong>Mulai 2 Des</strong><br>(Langsung jalan)</td>
+            <td>Views TikTok Valmart balik normal dan penonton makin ingat nama Martforum.</td>
+          </tr>
+          <tr>
+            <td><strong>2. Jalanin Budget Iklan Rp 500 Ribu (Awareness)</strong><br>Bagi rata Rp 250rb per brand (sprint 5 hari &times; Rp 50rb/hari), khusus video yang aman kebijakan platform.</td>
+            <td>Jeremy (Approval)<br>Hildan (Monitor H+2)</td>
+            <td><strong>5 - 12 Des 2026</strong><br>(Pas Kickoff PFL)</td>
+            <td>Ramein peluncuran PFL &amp; tambah penonton baru tanpa buang dana encer 30 hari.</td>
+          </tr>
+          <tr>
+            <td><strong>3. Ubah Syarat Affiliate ke Target Omzet &amp; Cek Stok H-3</strong><br>Ganti minimal 15 order menjadi target total omzet bulanan, plus cek stok web live sebelum promo dibuat.</td>
+            <td>Hildan &amp; Tim Promo</td>
+            <td><strong>Sebelum 10 Des</strong><br>(Pra-12.12)</td>
+            <td>Streamer makin semangat dorong beli akun &amp; tidak ada lagi promo kosong seperti 125 VP.</td>
+          </tr>
+          <tr>
+            <td><strong>4. Tarik Data GA4, UTM &amp; Rapikan Kata Kunci Umum</strong><br>Rekap laporan rutin GA4 (sudah terpasang), tambah link UTM, serta lengkapi judul/FAQ di halaman top up &amp; sewa akun.</td>
+            <td>Jeremy / Tim Web</td>
+            <td><strong>Minggu 1 - 2 Des</strong><br>(Untuk cek akhir Des)</td>
+            <td>Bulan depan data kunjungan web terisi penuh &amp; Martforum pelan-pelan masuk halaman 1 Google.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="closing-strip">
+        <div>
+          <h3 class="section-heading" style="color: var(--accent-on-dark); margin-bottom: 2px;">Kelengkapan Laporan &amp; Pantauan</h3>
+          <p style="font-size: 13px; color: var(--ink-light-secondary);">
+            Google Sheet <strong style="color: #F6F4EF;">Creative Tracker</strong> sudah aktif buat pantau link tayang &amp; views tiap minggu. Data detail <strong style="color: #F6F4EF;">Sultan Showmatch</strong> menyusul terpisah.
+          </p>
+        </div>
+        <div style="text-align: right; white-space: nowrap;">
+          <span class="tag tag--win" style="font-size: 12.5px; padding: 6px 12px;">Siap Dibahas Hari Ini</span>
+        </div>
+      </div>
+
+      <footer class="slide-foot">
+        <span>Evaluasi November &amp; Rencana Desember 2026 - Valmart x Martforum</span>
+        <span>11 / Keputusan Kunci untuk Tim</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    // Preview helper only when ?slide=N is passed for individual PNG verification
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const slideIdx = parseInt(params.get("slide"), 10);
+      if (!Number.isNaN(slideIdx) && slideIdx >= 1) {
+        const deck = document.querySelector("main.deck");
+        if (deck) {
+          deck.style.padding = "0";
+          deck.style.gap = "0";
+        }
+        document.querySelectorAll(".slide").forEach((el, idx) => {
+          el.style.display = (idx + 1 === slideIdx) ? "flex" : "none";
+          el.style.borderRadius = "0";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

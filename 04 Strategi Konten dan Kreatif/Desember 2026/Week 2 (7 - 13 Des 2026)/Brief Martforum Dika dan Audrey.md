@@ -1,86 +1,115 @@
-# Brief Konten Voice Over (VO) & Desain — Martforum
-## Week 2: 7 – 13 Desember 2026 (Pekan Edukasi & Multi-Game Rush)
+# Brief Konten Voice Over (VO) & Desain - Martforum
+## Week 2: 7 - 13 Desember 2026 (Launch USP Baru & Multi-Game Weekend)
 
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)**
+**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)** *(plus aset collab PFL pada **Selasa 8 Des** & **Sabtu 12 Des**; seluruh brief eksekusi mingguan sudah digabungkan di file ini)*
+
+> [!IMPORTANT]
+> **Aturan Produksi Mulai 7 Desember:**
+> 1. **Stop Template Cover Maskot Jas Ungu:** Jangan pakai cover maskot seragam di TikTok/IG. Gunakan visual gameplay, UI website `martforum.id`, atau cuplikan Valorant asli sebagai pembuka.
+> 2. **Wajib Brand Recall `MARTFORUM.ID`:** Sebut secara lisan dan tampilkan tulisan `MARTFORUM.ID` jelas di penutup setiap video.
+> 3. **Fakta Layanan:** Sebut sistem checkout **otomatis 24 jam tanpa tunggu admin** (jangan mengklaim waktu spesifik *"3 detik"*).
+> 4. **[Catatan Internal USP Baru]:** Pastikan mekanisme teknis klaim bonus sewa (cara verifikasi invoice di WA admin Valmart `+62 831-7136-8721`) sudah dikonfirmasi dengan admin & Jeremy sebelum materi di-upload. Jangan menambahkan syarat fiktif yang belum disepakati di desain/naskah.
 
 ---
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 📢 POSTER KEUNGGULAN LAYANAN OTOMATIS `martforum.id` [Senin, 7 Des 2026]
-* **Format**: 1080 x 1350 px (Feed IG/Carousel TikTok) & 1080 x 1920 px (Story).
-* **Aturan Aman**: Fokus ke keunggulan nyata layanan top-up resmi otomatis 24 jam di `martforum.id` tanpa klaim diskon fiktif.
-* **Isi Konten**:
-  1. **Headline**: *"TOP UP GAME OTOMATIS 24 JAM, TANPA NUNGGU ADMIN!"*
-  2. **Subheadline**: *"Main makin lancar dengan proses instan via QRIS, Virtual Account Bank, & E-Wallet."*
-  3. **Poin Utama**: *"Cukup Riot ID / User ID Tanpa Password • Proses Otomatis • 100% Legal"*.
-  4. **CTA**: *"Cek katalog lengkapnya di martforum.id"*.
+### 1. 🚀 POSTER LAUNCHING USP BARU MARTFORUM x VALMART [Senin, 7 Des 2026]
+* **Format**: 1080 x 1350 px (Feed IG / Carousel TikTok) & 1080 x 1920 px (Story).
+* **Isi Konten (Berdasarkan Angka Terverifikasi):**
+  1. **Headline**: *"TOP UP VP DI MARTFORUM, BONUS SEWA AKUN SKIN DI VALMART!"*
+  2. **3 Tier Bonus Resmi**:
+     - Beli VP **> Rp 200.000** *(contoh: `2.050 VP` Rp 212.749 / `2.525 VP` Rp 268.711)* -> **Free Sewa Akun Kode C (3 jam)**
+     - Beli VP **> Rp 500.000** *(contoh: `5.350 VP` Rp 530.886 / `7.300 VP`)* -> **Free Sewa Akun Kode B (6 jam)**
+     - Beli VP **>= Rp 1.000.000** *(contoh: `11.000 VP` Rp 1.043.674 / `13.050 VP`)* -> **Free Sewa Akun Kode A (1 hari / 24 jam)**
+  3. **Poin Layanan**: *"Checkout Otomatis 24 Jam di martforum.id • Cukup Riot ID Tanpa Password"*
+  4. **CTA**: *"Beli VP di martforum.id, klaim bonus sewa lewat admin resmi Valmart!"* *(Catatan internal: cantumkan detail cara klaim sesuai konfirmasi final admin/Jeremy.)*
 
-### 2. 🎮 POSTER KATALOG MULTI-GAME WEEKEND `martforum.id` [Jumat, 11 Des 2026]
+### 2. 🎮 POSTER KATALOG PECAHAN VP RESMI & MULTI-GAME WEEKEND [Jumat, 11 Des 2026]
 * **Format**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
 * **Isi Konten**:
-  1. **Headline**: *"SIAPKAN AMUNISI MABAR AKHIR PEKAN!"*
-  2. **Highlight Produk**: Pecahan VP resmi di `martforum.id` (**475 VP / 1.000 VP / 2.050 VP / 2.525 VP**) serta **Weekly Diamond Pass (1x-5x WDP) & Diamond MLBB**, **Free Fire**, dan **PUBG Mobile**.
-  3. **Badge Keamanan**: *"Resmi & Aman • QRIS, VA Bank (BCA/Mandiri/BNI/BRI/Permata), & E-Wallet"*.
+  1. **Headline**: *"AMUNISI MABAR AKHIR PEKAN OTOMATIS 24 JAM!"*
+  2. **Highlight Produk Nyata**:
+     - **Valorant Points**: `475`, `950`, `1.000`, `1.475`, **`2.050` (Bonus Kode C 3 Jam)**, **`2.525`**, `3.050`, `3.650`, **`5.350` (Bonus Kode B 6 Jam)**, `7.300`, **`11.000` (Bonus Kode A 1 Hari)**, `13.050 VP`.
+     - **Game Lain**: **Weekly Diamond Pass (1x-5x WDP) & Diamond MLBB**, **Free Fire**, **PUBG Mobile**, **Genshin Impact**, **Honor of Kings**.
+  3. **Metode Bayar**: *"QRIS • VA Bank (BCA, Mandiri, BNI, BRI, Permata) • E-Wallet"*.
+
+### 3. ⚽ [PFL x MARTFORUM] CAROUSEL OFFICIAL MVP VOTING MATCHDAY 1 [Selasa, 8 Des 2026]
+* **ID Jadwal**: `MART-20261208-01`
+* **Format**: Carousel Feed IG 1080 x 1350 px + Repost Story (Collab Post `@pflindonesia` x `@martforum.id`).
+* **PIC**: **Dika** (desain aset & posting) + Koordinasi **Hildan** dengan Tim Humas PFL.
+* **Isi Konten**:
+  1. Foto & statistik singkat 3-4 pemain kunci matchday PFL.
+  2. Syarat voting untuk audiens: wajib follow `@martforum.id`, tulis nama pemain pilihan + klub kebanggaan + tag 2 teman futsal di komentar.
+  3. Apresiasi resmi: Piagam/Plakat Digital MVP persembahan Martforum untuk pemain terpilih + undian hadiah untuk 3 voter terpilih.
+
+### 4. 🏆 [PFL x MARTFORUM] INFOGRAFIS KUIS TEBAK SKOR / JUARA BIG MATCH [Sabtu, 12 Des 2026]
+* **ID Jadwal**: `MART-20261212-01`
+* **Format**: Single Feed IG 1080 x 1350 px + Pin Comment (`@martforum.id`).
+* **PIC**: **Dika** (desain aset & posting) + Koordinasi **Hildan** dengan Tim Humas PFL.
+* **Isi Konten**:
+  1. Infografis *Head-to-Head* dua tim yang bertanding di Big Match PFL.
+  2. Ajakan suporter untuk menebak skor akhir pertandingan atau prediksi tim juara di kolom komentar.
+  3. Apresiasi hadiah/saldo dari Martforum untuk penebak tepat tercepat.
 
 ---
 
-## 🎙️ Bagian 2: Naskah Voice Over (VO) Martforum — Audrey
+## 🎙️ Bagian 2: Naskah Voice Over (VO) Martforum - Audrey
 
-### 🎙️ Konten VO 3 — Senin, 7 Des 2026 [🔥 DEBAT SKIN DAILY SHOP: KURONAMI VS REAVER VS PRIME]
+### 🎙️ Konten VO 3 - Senin, 7 Des 2026 [🚀 LAUNCH USP BARU: TOP UP VP BONUS SEWA SKIN]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
-* **Format**: Diskusi & Polling Komunitas Valorant.
-* **Durasi**: 24 – 30 detik.
-* **Angle**: Tiga skin Vandal paling sering diburu pemain saat muncul di Daily Shop: Kuronami, Reaver, dan Prime. Mana yang paling wajib langsung diamankan begitu nongol di toko harian?
+* **Format**: Pengenalan Benefit Baru (Tanpa Cover Maskot Seragam).
+* **Durasi**: 24 - 30 detik.
+* **Angle**: Beli VP untuk isi akun sendiri sudah biasa. Di `martforum.id`, beli VP di atas nominal tertentu sekaligus dapat bonus sewa akun skin sultan di `valmart.id` (bisa dipakai temen mabar atau buat cicipin koleksi skin lain).
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Tampilan Daily Shop Valorant saat muncul Vandal Kuronami, Reaver, dan Prime.
-  * 6–16s: Cuplikan singkat suara tembakan dan animasi reload ketiganya secara bergantian.
-  * 16–26s: Tampilan halaman Valorant di `martforum.id` (input Riot ID + pilihan `1.000 VP`, `2.050 VP`, `2.525 VP`).
+  * 0-6s: Gameplay / layar Store Valorant saat beli bundle/skin (bukan poster maskot!).
+  * 6-18s: Tampilan web `martforum.id` menampilkan pecahan `2.050 VP`, `5.350 VP`, dan `11.000 VP` disandingkan dengan grafis rapi 3 tier bonus Valmart.
+  * 18-26s: Outro logo & teks besar **`MARTFORUM.ID`** di layar.
 * **Text on Screen (TOS)**:
-  * "Kalau 3 skin ini barengan nongol di Daily Shop, ambil yang mana? 👀"
-  * "Kuronami vs Reaver vs Prime!"
+  * "Beli VP buat akun sendiri + dapet bonus sewa skin buat mabar?"
+  * ">200rb: Kode C (3j) • >500rb: Kode B (6j) • >=1jt: Kode A (1 hari)"
 * **Naskah Voice Over (Audrey)**:
-  > *"Kalau suatu pagi kalian buka Daily Shop Valorant terus langsung disambut Vandal Kuronami, Reaver, atau Prime, kalian bakal pilih yang mana? Kuronami unggul di animasi dan suara petir yang modern, Reaver punya lonceng finisher klasik yang bikin pede, sedangkan Prime tetap jadi favorit karena tembakannya bersih. Biar pas skin incaran muncul kalian gak ketinggalan timer reset toko, isi VP-nya langsung di Martforum. Cukup masukin Riot ID tanpa password, pilih metode bayar QRIS atau VA bank, dan sistem otomatis langsung jalan dua puluh empat jam!"*
-* **Sound / SFX**: Sound buka kartu toko $\rightarrow$ SFX tembakan Vandal $\rightarrow$ Lo-fi hiphop.
-* **Caption**: *"Tim Kuronami, Reaver, atau Prime nih kalau lagi nunggu Daily Shop? Tulis pilihan kalian di komentar!"*
+  > *"Kalau biasanya kalian isi VP cuma dapet VP masuk ke akun sendiri, sekarang beda cerita di Martforum! Buat kalian yang isi Valorant Points di atas dua ratus ribu rupiah, misalnya pecahan dua ribu lima puluh VP, kalian langsung dapet gratis sewa akun Kode C selama tiga jam di Valmart. Di atas lima ratus ribu dapet Kode B enam jam, dan kalau sejuta ke atas dapet Kode A satu hari penuh! Lumayan banget buat dipake mabar bareng temen atau nyobain skin lain. Cek detailnya sekarang di Martforum dot id!"*
+* **Sound / SFX**: Sound buka menu Store Valorant -> SFX *pop* grafis tier -> Beat upbeat bersih.
+* **Caption**: *"Isi VP di martforum.id sekarang sekaligus dapet bonus sewa koleksi skin di @valomart_id! Cek katalog pecahannya di martforum.id."*
 
 ---
 
-### 🎙️ Konten VO 4 — Rabu, 9 Des 2026 [🔒 EDUKASI: KENAPA ISI SALDO RESMI GAK PERLU PASSWORD]
+### 🎙️ Konten VO 4 - Rabu, 9 Des 2026 [🔒 EDUKASI: ISI SALDO CUKUP RIOT ID + BONUS SEWA VP]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
-* **Format**: Edukasi Keamanan Gamer (Aman dari Trigger Filter).
-* **Durasi**: 22 – 28 detik.
-* **Angle**: Masih banyak pemain pemula yang bingung membedakan sistem resmi via ID vs sistem yang meminta login email/password. Edukasi ini membangun *trust* kuat untuk Martforum.
+* **Format**: Edukasi Keamanan & Pengingat USP Baru.
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Banyak pemain masih ragu cari tempat top up karena takut dimintai email/password. Tekankan sistem resmi `martforum.id` cukup Riot ID + Tagline, otomatis 24 jam, dan beli VP >200rb tetap dapat bonus sewa akun Valmart.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Tanda silang merah di ilustrasi *"Masukin Email & Password"* vs centang hijau di *"Cukup Riot ID + Tagline"*.
-  * 6–16s: Penjelasan visual singkat cara menyalin `Nama#Tagline` langsung dari lobi Valorant.
-  * 16–25s: Screencast input Riot ID di halaman `martforum.id` dengan ikon gembok aman.
+  * 0-6s: Tanda silang pada ilustrasi *"Minta Email & Password"* vs centang pada *"Cukup Riot ID + Tagline"*.
+  * 6-16s: Screencast asli halaman Valorant di `martforum.id` saat input `Nama#Tagline`, pilih metode QRIS/VA/E-Wallet, dan highlight `2.050 VP` / `5.350 VP`.
+  * 16-25s: Outro logo & teks **`MARTFORUM.ID`** jelas.
 * **Text on Screen (TOS)**:
-  * "Masih dimintain password pas isi VP? Mending skip! 🛑"
-  * "Di Martforum: Cukup Riot ID + Tagline, 100% Aman!"
+  * "Isi VP masih dimintain password? Skip aja!"
+  * "Di martforum.id: Cukup Riot ID + Otomatis 24 Jam"
 * **Naskah Voice Over (Audrey)**:
-  > *"Buat kalian yang baru main Valorant, ingat satu aturan paling dasar ini: kalau ada tempat isi saldo game yang minta email sama password akun kalian, mending langsung mundur pelan-pelan! Sistem jalur resmi sekarang udah serba praktis. Di Martforum, kalian cukup masukin Riot ID plus Tagline aja, gak perlu login sama sekali. Selain datanya tetap aman, prosesnya juga otomatis dua puluh empat jam pakai QRIS. Hemat, cepat, dan bikin tidur nyenyak!"*
-* **Sound / SFX**: Sound error *buzzer* $\rightarrow$ Sound *chime* aman $\rightarrow$ Upbeat clean.
-* **Caption**: *"Jangan pernah sembarangan kasih login akun ke siapa pun! Pastikan selalu pakai jalur resmi via Riot ID di @martforum.id 🔒"*
+  > *"Ingat satu aturan dasar sebelum isi VP: kalau ada tempat yang minta email sama password akun Valorant kalian, mending langsung skip! Jalur resmi sekarang udah simpel. Di Martforum, kalian cukup masukin Riot ID dan Tagline, pilih metode bayar QRIS, virtual account bank, atau e-wallet, terus sistem otomatisnya langsung jalan dua puluh empat jam tanpa tunggu admin. Plus kalau belinya di atas dua ratus ribu, kalian juga dapet bonus sewa akun Valmart. Aman, praktis, langsung cek di Martforum dot id!"*
+* **Sound / SFX**: Sound *buzzer* pelan -> *chime* verifikasi -> Lo-fi clean.
+* **Caption**: *"Jangan pernah kasih login akun ke siapa pun! Pastikan isi saldo resmi cukup pakai Riot ID di martforum.id."*
 
 ---
 
-### 🎙️ Konten VO 5 — Jumat, 11 Des 2026 [⚡ WEEKEND MULTI-GAME: VALORANT VP & WDP MLBB]
+### 🎙️ Konten VO 5 - Jumat, 11 Des 2026 [🔥 WEEKEND: BUNDLE PRIME 3.0 & WDP MLBB]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
-* **Format**: Edukasi Layanan Multi-Game Jelang Akhir Pekan.
-* **Durasi**: 20 – 25 detik.
-* **Angle**: Menjelang akhir pekan, pemain bukan cuma butuh VP Valorant untuk Battlepass atau Daily Shop, tapi juga Weekly Diamond Pass (WDP) Mobile Legends, Diamond Free Fire, atau UC PUBG Mobile.
+* **Format**: Update Bundle Terbaru & Multi-Game Akhir Pekan.
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Bundle **Prime 3.0** yang baru rilis Desember 2026 (kisaran `7.100 VP`: Warden, Outlaw, Ghost, Bulldog, Melee) masuk kategori pembelian **> Rp 500.000** kalau isi `5.350 VP` atau `7.300 VP` di `martforum.id`, sehingga pembeli otomatis masuk tier bonus **Kode B (6 jam)**! Sekalian ingatkan kebutuhan **WDP MLBB (1x-5x)** buat mabar akhir pekan.
 * **Visual (Arahan Edit Dika)**:
-  * 0–5s: Tampilan halaman utama `martforum.id` dengan deretan ikon game populer (Valorant, MLBB, Free Fire, PUBG Mobile).
-  * 5–15s: Sorot menu Mobile Legends (opsi **Weekly Diamond Pass 1x-5x** & Diamond reguler) serta halaman Valorant (**475 / 1.000 / 2.050 / 2.525 VP**).
-  * 15–23s: Pilihan metode bayar QRIS, Virtual Account bank, & e-wallet di `martforum.id`.
+  * 0-6s: Cuplikan gameplay/inspect **Prime 3.0** (Outlaw, Ghost, Bulldog, Melee).
+  * 6-16s: Tampilan pecahan **`5.350 VP`** (Rp 530.886) & `7.300 VP` di `martforum.id` (masuk tier >500rb = Free Kode B 6 jam), lalu geser ke halaman MLBB (**1x-5x Weekly Diamond Pass**).
+  * 16-25s: Penutup logo & domain **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Besok udah malam minggu! Amunisi mabar udah siap? 🎮"
-  * "Valorant, MLBB (WDP), Free Fire, PUBG: otomatis 24 jam di martforum.id"
+  * "Mau ngambil Prime 3.0 atau WDP MLBB buat weekend?"
+  * "Isi 5.350 VP di martforum.id = Bonus Sewa Kode B 6 Jam!"
 * **Naskah Voice Over (Audrey)**:
-  > *"Besok udah masuk akhir pekan, lobi mabar pasti mulai ramai dari sore sampai malam! Buat yang lagi ngincer skin di Daily Shop Valorant atau mau ngamanin Weekly Diamond Pass buat mabar Mobile Legends bareng temen, semua lengkap di Martforum. Ada juga Free Fire sampai PUBG Mobile dengan pilihan bayar QRIS, virtual account bank, sampai e-wallet. Prosesnya otomatis dua puluh empat jam, tinggal cek aja katalog lengkapnya di profil!"*
-* **Sound / SFX**: Sound klik game $\rightarrow$ SFX *ding* sukses $\rightarrow$ Beat enerjik.
-* **Caption**: *"Dari Valorant sampai Weekly Diamond Pass MLBB, semua siap nemenin mabar malam minggu kalian di martforum.id!"*
+  > *"Weekend udah di depan mata! Buat yang lagi ngincer bundle Prime tiga titik nol, mulai dari Outlaw, Ghost, sampai melee kunainya, kalau kalian isi lima ribu tiga ratus lima puluh atau tujuh ribu tiga ratus VP di Martforum, nominalnya udah di atas lima ratus ribu dan otomatis dapet bonus sewa akun Kode B enam jam di Valmart. Buat yang mabar Mobile Legends, Weekly Diamond Pass satu sampai lima kali juga lengkap. Semua otomatis dua puluh empat jam di Martforum dot id!"*
+* **Sound / SFX**: SFX senjata Prime -> Transisi beat enerjik -> Sound klik checkout.
+* **Caption**: *"Amankan amunisi weekend kalian di martforum.id! Dari Prime 3.0 sampai WDP MLBB otomatis 24 jam."*

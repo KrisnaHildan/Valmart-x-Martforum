@@ -1,27 +1,24 @@
-﻿# Direktori Tim & Workflow Operasional
+# Direktori Tim & Workflow Operasional
 **Proyek**: Valmart.id & Martforum.id  
-**Supervisi**: Ko Jeremy  
-**Koordinator**: Hildan  
-**Terakhir Diperbarui**: 20 Oktober 2026
+**Supervisi**: Jeremy | **Koordinator**: Hildan  
+**Pembaruan Terakhir**: 7 Desember 2026
 
-Selamat datang di modul dokumentasi tim dan alur kerja untuk ekosistem **Valmart** dan **Martforum**. Folder ini berisi panduan praktis mengenai peran, tanggung jawab, dan jadwal kerja harian & mingguan.
+Folder ini menjadi acuan peran tim inti aktif serta ritme kerja mingguan untuk operasional **Valmart** dan **Martforum**.
 
 ---
 
-## 📁 Daftar Dokumen dalam Folder Ini
+## 👥 Ringkasan Tim Inti Aktif
+* **Jeremy**: Owner & Final Approval (keputusan bisnis, budget, dan konfirmasi promo).
+* **Hildan**: Digital Marketing Coordinator (strategi konten, brief mingguan, koordinasi promo, serta materi promosi/poster/banner Loyalty Card In-Web).
+* **Jhona**: PIC Streamer / KOL (rekrutmen, koordinasi, dan evaluasi performa affiliate streamer).
+* **Helmy**: PIC Sosmed & Video Editor Valmart (`@valomart_id`, `@valmart.id`, IG Katalog baru; jadwal tayang **Selasa, Rabu, Kamis, Sabtu** + Live TikTok Sabtu 20.00 WIB).
+* **Dika (`@Jamor anyar Moklet`)**: Ad Interim Video Editor & Desain Grafis Martforum (edit video VO, desain poster promo/PFL/Loyalty Card; catatan cuti **24-27 Des 2026**).
+* **Audrey**: Talent VO Martforum (rekam VO **Senin, Rabu, Jumat**) & Event Support.
+* **Devlin**: PIC Sistem Web (pengembangan & pemeliharaan web, termasuk sistem **Loyalty Card In-Web `valmart.id`**).
+* **Jonathan**: Status **Cuti Sementara (Nov-Des 2026)**.
 
-1. **[Struktur dan Peran.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/02%20Tim%20dan%20Workflow/Struktur%20dan%20Peran.md)**
-   * Profil dan ruang lingkup tugas 5 anggota tim:
-     * **Jeremy**: Owner (All-Role & Decision Maker)
-     * **Hildan**: Digital Marketing Coordinator
-     * **Helmy**: PIC Sosmed & Short Video Valmart (Post 4x/minggu)
-     * **Jonathan**: Web Asset Designer, Brand Persona & Voice Over Martforum (Post 3x VO/minggu)
-     * **Audrey**: KOL Manager & Event Manager (Scrims/Turnamen)
-   * Matriks RACI (Responsible, Accountable, Consulted, Informed).
+---
 
-2. **[Workflow Mingguan.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/02%20Tim%20dan%20Workflow/Workflow%20Mingguan.md)**
-   * Siklus mingguan & pembagian jadwal harian:
-     * Jadwal post Valmart (Helmy: 4x seminggu).
-     * Jadwal post Martforum (Jonathan: 3x VO seminggu).
-     * Weekend gaming rush & Live TikTok.
-   * Matriks jadwal posting mingguan & jam *Prime Time* gamer.
+## 📁 Daftar Dokumen
+1. **[Struktur dan Peran.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/02%20Tim%20dan%20Workflow/Struktur%20dan%20Peran.md)** - Pembagian peran tim inti aktif dan Matriks RACI.
+2. **[Workflow Mingguan.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/02%20Tim%20dan%20Workflow/Workflow%20Mingguan.md)** - Ritme produksi, jadwal tayang, alur approval, dan aturan sumber jadwal tunggal.

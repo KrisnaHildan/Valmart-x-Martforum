@@ -1,83 +1,64 @@
 # Workflow Mingguan & Ritme Operasional
 **Proyek**: Valmart.id & Martforum.id  
-**Supervisi**: Ko Jeremy | **Koordinator**: Hildan
+**Supervisi**: Jeremy | **Koordinator**: Hildan  
+**Pembaruan Terakhir**: 7 Desember 2026
 
 ---
 
-## 1. Siklus Mingguan (Weekly Rhythm)
+## 1. Aturan Sumber Tunggal (Single Source of Truth)
+
+Agar tidak ada jadwal ganda atau miskomunikasi antar tim:
+1. **Master Jadwal & Status**: Selalu mengacu pada [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md) (tersinkronisasi ke Google Sheets Creative Tracker), termasuk jadwal **sponsorship PFL** dan event.
+2. **Naskah & Brief Eksekusi**: Seluruh brief video, poster, dan deliverables sponsorship mingguan berada di satu tempat per minggu di `04 Strategi Konten dan Kreatif/Desember 2026/Week X/`.
+3. **Acuan Fakta & Nominal**: Seluruh copywriting dan desain wajib sesuai [Product Knowledge Resmi.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/01%20Informasi%20Project/Product%20Knowledge%20Resmi.md).
+
+---
+
+## 2. Siklus Kerja Mingguan
 
 ```mermaid
 flowchart TD
-    Senin["SENIN: Planning & Briefing<br>• Hildan: Rilis brief konten & hook<br>• Jeremy: Review budget & target mingguan<br>• Audrey: Update status KOL/Turnamen"]
-    SelasaKamis["SELASA - KAMIS: Fase Produksi & Asset Creation<br>• Helmy: Syuting & edit 3-5 video Valmart<br>• Jonathan: Desain banner web & konten talent Martforum<br>• Audrey: Outreach streamer & pendaftaran turnamen"]
-    JumatSabtu["JUMAT - SABTU: Weekend Gaming Rush<br>• Helmy: Live streaming TikTok Valmart<br>• Jonathan: Monitoring promo weekend top up<br>• Audrey: Eksekusi match day scrim/turnamen"]
-    Minggu["MINGGU: Quality Check & Rekap Data<br>• Cek performa views video & CTR web<br>• Persiapan bahan meeting awal pekan"]
+    Senin["SENIN: Alignment & Kickoff Martforum<br>- Hildan: Rilis brief & cek jadwal konten<br>- Audrey & Dika: Tayang VO #1 + Poster promo<br>- Devlin & Jhona: Update status web & KOL"]
+    SelKam["SELASA - KAMIS: Produksi & Tayang Inti<br>- Helmy: Tayang video Valmart (Sel, Rab, Kam)<br>- Audrey & Dika: Tayang VO #2 (Rab) & produksi aset weekend<br>- Koordinasi promo & PFL sesuai jadwal"]
+    JumSab["JUMAT - SABTU: Weekend Rush & Live<br>- Audrey & Dika: Tayang VO #3 + Poster/PFL (Jum/Sab)<br>- Helmy: Tayang video #4 + Live TikTok (Sab 20.00 WIB)"]
+    Minggu["MINGGU: Monitoring & Rekap<br>- Cek performa views, komentar, & trafik web<br>- Hildan siapkan penyesuaian minggu berikutnya"]
 
-    Senin --> SelasaKamis --> JumatSabtu --> Minggu --> Senin
+    Senin --> SelKam --> JumSab --> Minggu --> Senin
 ```
 
 ---
 
-## 2. Agenda Rinci Harian
+## 3. Matriks Jadwal Posting Mingguan
 
-### Senin: Alignment & Content Sprint Launch
-* **09:30 - 10:30**: Weekly Sync Tim (online / group chat).
-  * Evaluasi: Video mana yang FYP minggu lalu? Berapa akun sewa yang closing? Berapa transaksi top up Martforum?
-  * Hildan membagikan **Content Brief Mingguan** (hook, referensi video, instruksi CTA) ke Helmy & Jonathan.
-* **Jadwal Post Hari Ini**:
-  * 🎙️ **Jonathan (Martforum - Konten VO #1)**: Upload konten edukasi/reaksi update skin Valorant terbaru.
-* **11:00 - 17:00**:
-  * Audrey menyerahkan daftar rekomendasi KOL baru untuk disetujui Jeremy.
-  * Jonathan mulai menyusun konsep visual banner web untuk event/promo minggu berjalan.
-
-### Selasa: Valmart Content Drop
-* 🎬 **Helmy (Valmart - Video Singkat #1)**: Upload video TikTok & Reels (Fokus: Hook POV Sewa Akun Murah 15rb mabar).
-* Audrey: Follow-up streamer yang berminat barter akun sewa.
-
-### Rabu: Martforum Mid-Week Boost
-* 🎙️ **Jonathan (Martforum - Konten VO #2)**: Upload konten review kecepatan top up QRIS detik / tips hemat VP.
-* Jonathan: Finalisasi aset banner web jika ada flash sale.
-
-### Kamis: Valmart Trust & Security Content
-* 🎬 **Helmy (Valmart - Video Singkat #2)**: Upload video edukasi Anti-HB (Perbedaan akun First Mail vs suntikan, proses kurasi aman).
-* Audrey: Membuka pendaftaran turnamen mini / scrim (via Google Form / Discord).
-
-### Jumat: Weekend Rush Kickoff (Double Drop)
-* 🎬 **Helmy (Valmart - Video Singkat #3)**: Upload video sensasi finisher skin langka (Mempersiapkan rental mabar weekend).
-* 🎙️ **Jonathan (Martforum - Konten VO #3)**: Upload promo weekend flash sale top up VP.
-* Jonathan: Memastikan banner promo weekend di homepage Martforum sudah aktif.
-
-### Sabtu: Review Performa & Community Care
-* **Helmy & Jonathan**: Memantau interaksi komentar di TikTok & Instagram, menjawab pertanyaan seputar rental/top up, dan mengarahkan ke link bio.
-* **Audrey**: Menjaga komunikasi dengan streamer partner dan komunitas Discord.
-
-### Minggu: Rest & Reporting
-* Tim produksi istirahat dari syuting aktif (recharge ide konten).
-* Hildan merekap data performa (views, likes, link clicks, sales) ke dalam log evaluasi mingguan.
-
----
-
-## 3. Matriks Jadwal Posting Mingguan (Formula 4:3 Valmart & Martforum)
-
-| Hari | Valmart (`@valmart.id`) — Helmy (4x/minggu) | Martforum (`@martforum.id`) — Jonathan (3x/minggu VO) |
+| Hari | Martforum (`@martforum.id`) - Audrey (VO) & Dika (Edit/Desain) | Valmart (`@valomart_id`, `@valmart.id`, IG Katalog) - Helmy |
 | :---: | :--- | :--- |
-| **Senin** | *(Fase Produksi / Riset Footage)* | 🎙️ **POST 1**: Konten VO Update Game / Leak Bundle / Reset Toko |
-| **Selasa** | 🎬 **POST 1**: Video POV Sewa Akun Sultan 15rb | *(Fase Desain UI / Banner Web)* |
-| **Rabu** | 🎬 **POST 2**: Video Edukasi Anti-HB & FMail Asli | 🎙️ **POST 2**: Konten VO Kecepatan QRIS 3 Detik / Trust |
-| **Kamis** | 🎬 **POST 3**: Video Debat Skin / Cashout Pensiun | *(Fase Desain Aset Promo Weekend)* |
-| **Jumat** | 🎬 **POST 4**: Video Sensasi Finisher & Call to Rent | 🎙️ **POST 3**: Konten VO Weekend Promo Flash Sale & Bundle |
-| **Sabtu** | *(Monitoring Performa Video & Community Care)* | *(Monitoring Performa Promo Web & Community Care)* |
-| **Minggu** | *(Off / Monitoring Komentar & Evaluasi Data)* | *(Off / Monitoring Komentar & Evaluasi Data)* |
+| **Senin** | VO #1 + Poster Promo/USP *(jika terjadwal)* | *(Produksi / riset footage & update stok IG Katalog)* |
+| **Selasa** | *(Aset Collab PFL sesuai jadwal)* | **Video #1**: Meme / IG Katalog / Tema Vektor-Meme |
+| **Rabu** | **VO #2**: Edukasi / Trust / Trik Pecahan VP | **Video #2**: Loyalty Card In-Web / Edukasi Aman |
+| **Kamis** | *(Produksi konten & poster Jumat)* | **Video #3**: Awareness Cashout Aman *(lepas koleksi ke Valmart)* |
+| **Jumat** | **VO #3**: Update Bundle / Multi-Game + Poster | *(Persiapan aset weekend & rundown Live TikTok)* |
+| **Sabtu** | *(Aset Kuis PFL / monitoring interaksi)* | **Video #4**: Weekend Showcase + **Live TikTok 20.00 WIB** |
+| **Minggu** | *(Off / evaluasi mingguan)* | *(Off / monitoring komentar & evaluasi mingguan)* |
+
+> [!NOTE]
+> **Pengecualian Week 4 (Natal, 21-27 Desember 2026):**
+> **Dika** cuti pada **24-27 Desember 2026**. Seluruh aset desain Martforum dan edit video VO Week 4 diselesaikan paling lambat **23 Desember**, sehingga slot VO Jumat (`25 Des`) digeser maju tayang ke **Selasa, 22 Desember 2026**. Dika aktif kembali **Senin, 28 Desember 2026**.
 
 ---
 
-## 4. Jadwal Prime Time Posting (Khusus Audiens Gamer)
+## 4. Alur Review & Upload
 
-Berdasarkan kebiasaan gamer bermain Valorant dan game kompetitif di Indonesia:
+1. **Briefing**: Hildan menyiapkan brief di folder minggu berjalan paling lambat H-2 sebelum pekan baru dimulai.
+2. **Produksi**: Helmy (Valmart) dan Audrey + Dika (Martforum) memproduksi aset sesuai format dan protokol anti-suspend.
+3. **Konfirmasi Promo / Sistem**: Setiap materi promo baru, S&K klaim bonus sewa, dan UI Loyalty Card In-Web wajib terkonfirmasi dengan **Jeremy** dan **Devlin** sebelum tayang.
+4. **Update Status**: Setelah tayang, status di Creative Tracker diperbarui agar rekap mingguan akurat.
 
-| Slot Waktu | Jam (WIB) | Karakter Audiens | Rekomendasi Format Konten |
-| :--- | :---: | :--- | :--- |
-| **Lunch Break** | 12:00 – 13:15 | Siswa/mahasiswa/karyawan istirahat sambil scroll medsos. | Konten ringan: Meme Valorant, klip momen kocak, tips aim cepat. |
-| **After School/Office** | 17:00 – 18:30 | Waktu santai sore sebelum mandi & makan malam. | Konten edukasi: Cara bedain akun suntikan vs FMail, update harga bundle skin. |
-| **Prime Gaming Rush** | 19:30 – 21:30 | Jam persiapan mabar (Golden Hours). | Konten penawaran: **Sewa Akun Valmart** (POV skin sultan harga receh) & **Top Up Kilat Martforum**. |
-| **Late Night Scroll** | 22:30 – 23:45 | Selesai mabar atau begadang. | Re-share testimoni transaksi sukses, live TikTok santai, atau teaser akun restock. |
+---
+
+## 5. Jam Tayang Disarankan (Prime Time Gamer)
+
+| Slot | Jam (WIB) | Jenis Konten yang Cocok |
+| :--- | :---: | :--- |
+| **Siang (Istirahat)** | 12.00 - 13.15 | Meme Valorant/gaming ringan, klip *relatable* tongkrongan. |
+| **Sore (Sepulang Sekolah/Kerja)** | 17.00 - 18.30 | Edukasi keamanan (Riot ID, jalur resmi), informasi Loyalty Card & USP. |
+| **Malam (Jam Mabar)** | 19.30 - 21.30 | Showcase finisher, ajakan cek IG Katalog / top up weekend, & **Live TikTok (20.00 WIB)**. |

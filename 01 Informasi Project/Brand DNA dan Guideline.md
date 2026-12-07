@@ -1,7 +1,7 @@
-﻿# BRAND DNA & CONTENT GUIDELINE
+# BRAND DNA & CONTENT GUIDELINE
 ## Valmart.id & Martforum.id
 
-Dokumen ini merupakan panduan resmi identitas brand (*Brand DNA*), gaya komunikasi, aturan konten media sosial, serta batasan kreatif untuk **Valmart** dan **Martforum** di bawah supervisi Ko Jeremy.
+Dokumen ini merupakan panduan resmi identitas brand (*Brand DNA*), gaya komunikasi, aturan konten media sosial, serta batasan kreatif untuk **Valmart** dan **Martforum** di bawah supervisi Jeremy.
 
 > [!IMPORTANT]
 > Sebelum membuat brief, poster, atau naskah video baru, **wajib cross-check** seluruh nominal produk, durasi, jam operasional, dan alur checkout ke [Product Knowledge Resmi.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/01%20Informasi%20Project/Product%20Knowledge%20Resmi.md).
@@ -19,7 +19,8 @@ Valmart adalah brand yang berfokus pada **jual-beli dan penyewaan (rental) akun 
 3. **Praktis dan Mudah Dipahami:** Alur sewa, beli, dan jual tidak berbelit-belit. *Straight to the point*.
 4. **Profesional, tapi Santai & Gaul:** Nada bicara seperti teman mabar sebaya yang paham seluk-beluk game, bukan customer service formal korporat yang kaku.
 
-### C. Content Style & Tone of Voice
+### C. Content Style, Arah Visual Baru, & Tone of Voice
+* **Tema Visual Baru Valmart (Mulai Desember 2026):** Mengarah ke karakter **badan vektor dengan kepala/muka orang asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** oleh tim inti (**Helmy**), sambil tetap menghindari cover brosur harga/teks jualan vulgar agar akun aman dari suspend.
 * **Vibes:** Seru, santai, kompetitif, dan penuh kultur gaming.
 * **Humor & Meme:** Aktif menyisipkan meme tren terkini di komunitas gaming/TikTok/X.
 * **Sentuhan Shitpost / Jomok:** Diperbolehkan menggunakan sedikit sentuhan humor *jomok* / meme absurd Gen Z yang sedang tren, dengan catatan **tetap berkelas, tidak menjurus ke pornografi/pelecehan vulgar, dan tidak merusak reputasi brand**.
@@ -38,22 +39,29 @@ Valmart adalah brand yang berfokus pada **jual-beli dan penyewaan (rental) akun 
 * **Customer Pain Points:** Takut tertipu, takut akun kena *Hackback (HB)* / ditarik pemilik lama, dan malas dengan birokrasi pendaftaran yang ribet.
 
 ### F. Unique Selling Point (USP) Resmi
-1. **Sewa Akun Fleksibel Mulai 3 Jam:** Akses koleksi skin tier tinggi dengan pilihan durasi **3 jam, 6 jam, 12 jam, hingga 24 jam (1 hari)** — harga menyesuaikan tier & katalog di `valmart.id` (opsi termurah mulai **Rp 5.000 / goceng**).
+1. **Sewa Akun Fleksibel Mulai 3 Jam:** Akses koleksi skin tier tinggi dengan pilihan durasi **3 jam, 6 jam, 12 jam, hingga 24 jam (1 hari)** - harga menyesuaikan tier & katalog di `valmart.id` (opsi termurah mulai **Rp 5.000 / goceng**).
 2. **Verifikasi Simpel & Aman:** Pendaftaran sewa cukup unggah foto identitas (KTP) dan data diri untuk keamanan transaksi, dipandu admin resmi tanpa birokrasi berbelit.
-3. **Layanan Cepat via Katalog Web & WhatsApp Resmi:** Katalog lengkap tersedia di `valmart.id`, dilanjutkan proses order cepat via **WhatsApp resmi admin (*chat-only*)** — layanan sewa beroperasi pukul **08.00 – 01.00 WIB**, sedangkan jual-beli aktif **24 jam** dengan dukungan QRIS, transfer bank, & e-wallet.
+3. **Layanan Cepat via Katalog Web & WhatsApp Resmi:** Katalog lengkap tersedia di `valmart.id` dan IG Katalog khusus, dilanjutkan proses order via **WhatsApp resmi admin (`+62 831-7136-8721`, *chat-only*)** - layanan sewa beroperasi pukul **08.00 - 01.00 WIB**, sedangkan jual-beli aktif **24 jam** dengan dukungan QRIS, transfer bank, & e-wallet.
 4. **Garansi HB Uang Kembali 100%:** Jaminan perlindungan total; jika akun terbukti bermasalah/kena hackback, uang customer dijamin kembali 100%.
+5. **Loyalty Card In-Web Valmart (`valmart.id`, Mulai Desember 2026):** Program pelanggan setia langsung di website (PIC sistem web: **Devlin**; promosi, poster & banner web: **Hildan**) dengan hadiah **5x sewa -> Free Sewa Akun Kode C (12 jam)** dan **10x sewa -> Free Sewa Akun Kode B (12 jam)** *[ketentuan teknis tracking & klaim mengikuti konfirmasi Devlin]*.
 
 ### G. Sumber Referensi & Kurasi Konten
 * Riset tren harian diambil dari **X (Twitter)** skena Valorant, bocoran akun/skin (**leaks**), drama komunitas Discord, serta turnamen VCT terkini.
 
-### H. Instagram Guideline (`@valomart._id`)
+### H. Instagram Guideline - Pemisahan Akun Utama (`@valomart_id`) vs IG Katalog (`[Handle IG Katalog Valmart - isi setelah akun dibuat]`)
+
+1. **Akun Utama (`@valomart_id` & TikTok `@valmart.id`)** - Fokus hiburan, meme, edukasi aman, *awareness* cashout (jual akun ke Valmart), Loyalty Card, dan *trust* (dilarang keras pasang cover kartun jualan atau daftar harga mentah):
 
 | Penempatan | Konten & Fokus | Tujuan |
 | :--- | :--- | :--- |
-| **Highlights** | • **Jual**: Alur & syarat cashout akun.<br>• **Beli**: Cara beli & katalog unggulan.<br>• **Sewa**: Cara sewa & paket durasi rental.<br>• **How to Order**: Step-by-step pemesanan via web.<br>• **Testi & Legit**: Bukti chat pembeli puas & bukti akun aman anti-HB.<br>• **List Ready**: Update skin/akun yang lagi *available*. | Membangun trust instan dan memudahkan navigasi pembeli baru. |
-| **Pinned Posts** | 1. **Informasi Customer Service & Jam Operasional** (Peringatan akun resmi agar tidak kena impersonator/penipu).<br>2. **Panduan Sewa Akun Murah** (Infografis simpel alur sewa akun).<br>3. **Standar Keamanan Anti-HB** (Edukasi komitmen keamanan Valmart). | Filter pertama yang dilihat pengunjung profil IG. |
-| **Feeds** | • Daily news seputar Valorant (patch note, bundle baru, esports VCT).<br>• Carousel meme relatable dunia mabar (minimal 1-2x seminggu).<br>• Infografis edukasi (FMail vs suntikan, tips push rank). | Menjaga engagement harian dan estetika feed yang hidup. |
-| **Reels / TikTok** | • **POV Rental**: *"Mabar modal goceng pake Kuronami depan gebetan"*, *"Sensasi finisher pas clutch"*, drama mabar.<br>• Skit komedi & meme gaming Gen Z (termasuk hook jomok/absurd tipis). | Pintu masuk penarik views organik dan viralitas. |
+| **Highlights** | • **Jual ke Valmart**: Alur aman lepas koleksi/cashout.<br>• **Cara Sewa**: Step-by-step order katalog via web & WA.<br>• **Loyalty Card Web**: Info program 5x & 10x free sewa di `valmart.id`.<br>• **Testi & Legit**: Bukti chat pelanggan puas & bukti akun aman anti-HB.<br>• **IG Katalog**: Arahkan langsung ke akun IG Katalog baru & `valmart.id`. | Membangun trust instan dan menjaga akun utama tetap aman dari suspend. |
+| **Pinned Posts** | 1. **Informasi CS & Akun Resmi** (WA `+62 831-7136-8721`, `@valomart_id`, `@valmart.id`, & IG Katalog resmi anti-penipu).<br>2. **Panduan Sewa Akun Simpel** (Infografis alur sewa).<br>3. **Standar Keamanan Anti-HB & First Mail** (Komitmen keamanan Valmart). | Filter pertama yang dilihat pengunjung profil IG utama. |
+| **Feeds** | • Daily news seputar Valorant (patch note, bundle baru, esports VCT).<br>• Carousel meme relatable dunia mabar & awareness lepas akun pensiun.<br>• Infografis edukasi (First Mail, keamanan transaksi, info Loyalty Card). | Menjaga engagement harian tanpa terlihat seperti brosur iklan. |
+| **Reels / TikTok** | • **Tema Vektor + Meme**: Karakter badan vektor muka besar ala Upin Ipin (*back to old days* mix meme).<br>• **POV Rental & Finisher**: *"Mabar modal goceng pake Kuronami"*, drama Discord, *Night Market* zonk.<br>• **Awareness Jual Akun ke Valmart**: Sudut pandang pensiun/sibuk kerja-kuliah tanpa kata pemicu ban.<br>• Skit komedi & meme gaming Gen Z (wajib bebas teks brosur jualan/harga di 3 detik awal). | Menarik views organik, mendorong repeat order, dan menambah suplai stok akun. |
+
+2. **IG Katalog Valmart (`[Handle IG Katalog Valmart - isi setelah akun dibuat]`)** - Khusus etalase akun:
+   - Posting feed stok akun siap jual/sewa dengan status jelas (`READY` / `SOLD`), ringkasan skin unggulan, tier/kode akun, serta pilihan durasi sewa (`3/6/12/24 jam`).
+   - Setiap caption mengarahkan transaksi ke `valmart.id` & WhatsApp resmi admin (`+62 831-7136-8721`, chat-only).
 
 ---
 
@@ -92,8 +100,14 @@ Martforum adalah platform digital gaming yang berfokus pada layanan top-up game 
 
 ### G. Unique Selling Point (USP) Resmi
 1. **UI Mudah Digunakan dan Simpel:** Tampilan website `martforum.id` bersih, ringan, dan cukup input **Riot ID + Tagline** (tanpa password) + nomor WhatsApp aktif.
-2. **Harga Kompetitif & Pecahan Resmi Lengkap:** Diskon promo aktif di website dengan pilihan pecahan VP Valorant resmi (**475, 950, 1.000, 1.475, 2.050, 2.525, 3.050, 3.650, 5.350, 7.300, 11.000, dan 13.050 VP**), MLBB (Diamond & 1x–5x WDP), Free Fire, PUBG Mobile, Genshin Impact, Honor of Kings, CODM, voucher, dan pulsa.
-3. **Sistem Proses Instan 24 Jam:** Pembayaran otomatis via **QRIS**, **Virtual Account Bank** (BCA, Mandiri, BNI, BRI, Permata), **E-Wallet** (GoPay, OVO, DANA, LinkAja), serta Saldo Martforum tanpa menunggu admin manual.
+2. **Harga Kompetitif & Pecahan Resmi Lengkap:** Diskon promo aktif di website dengan pilihan pecahan VP Valorant resmi (**475, 950, 1.000, 1.475, 2.050, 2.525, 3.050, 3.650, 5.350, 7.300, 11.000, dan 13.050 VP**), MLBB (Diamond & 1x-5x WDP), Free Fire, PUBG Mobile, Genshin Impact, Honor of Kings, CODM, voucher, dan pulsa.
+3. **Sistem Proses Otomatis 24 Jam:** Pembayaran otomatis via **QRIS**, **Virtual Account Bank** (BCA, Mandiri, BNI, BRI, Permata), **E-Wallet** (GoPay, OVO, DANA, LinkAja), serta Saldo Martforum tanpa menunggu admin manual. *(Hindari klaim waktu spesifik seperti "3 detik" di naskah.)*
+4. **USP Pembeda (Cross-Benefit Top Up VP Dapat Bonus Sewa Valmart):** Pembelian Valorant Points di `martforum.id` mendapat bonus gratis sewa akun di `valmart.id`:
+   - **> Rp 200.000** (mulai `2.050 VP`) -> **Free Sewa Akun Kode C (3 jam)**
+   - **> Rp 500.000** (mulai `5.350 VP`) -> **Free Sewa Akun Kode B (6 jam)**
+   - **>= Rp 1.000.000** (mulai `11.000 VP`) -> **Free Sewa Akun Kode A (1 hari / 24 jam)**
+   *(Catatan internal: S&K klaim invoice dikonfirmasi admin/Jeremy sebelum rilis.)*
+5. **Aturan Brand Recall & Cover (Wajib Desember):** Dilarang menggunakan template cover maskot jas ungu yang seragam di TikTok/IG; buka video dengan gameplay/tampilan asli game, lalu sebut dan tampilkan nama **`MARTFORUM.ID`** secara jelas di akhir video.
 
 ### H. Instagram Guideline (`@martforum.id`)
 

@@ -1,83 +1,84 @@
-# Brief Konten Video Valmart — Helmy
-## Week 3: 14 – 20 Desember 2026 (Daily Shop Zonk & Awal Liburan Sekolah)
+# Brief Konten Video Valmart - Helmy
+## Week 3: 14 - 20 Desember 2026 (Daily Shop Zonk, Skit Loyalty, & Awareness Cashout #2)
 
-**Target Akun**: `@valmart.id` (TikTok) & `@valomart._id` (Instagram Reels)  
+**Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Handle IG Katalog Valmart - isi setelah akun dibuat]`** & `valmart.id`  
 **Talent / Editor**: Helmy  
 **Jadwal Posting**: **Selasa (15 Des), Rabu (16 Des), Kamis (17 Des), Sabtu (19 Des)**
 
 > [!WARNING]
-> **Ceklis Anti-Suspend**:
-> - Video #11 bertema pensiun/lepas inventori **dilarang keras** menyebut *"jual akun"*, *"cashout cair 15 menit"*, atau angka nominal uang. Gunakan kata *"pensiun mabar / lepas koleksi aman tanpa drama"*.
+> **Aturan Wajib Visual Baru, Anti-Suspend, & Anti-Asumsi:**
+> - **Arah Visual Baru:** Bawakan dengan tema **karakter badan vektor + kepala/muka asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** oleh **Helmy** dipadukan gameplay Valorant, tanpa cover brosur teks harga/jualan di 3 detik awal.
+> - **Video #11 (Cashout):** Dilarang menyebut *"jual akun"*, *"cair 15 menit"*, atau nominal uang di 3 detik awal/caption. Arahkan ke jalur resmi WhatsApp admin (`+62 831-7136-8721`, chat-only, jual-beli 24 jam) dan `valmart.id`.
 
 ---
 
-### 🎬 Video 9 — Selasa, 15 Des 2026 [🃏 MEME: DAILY SHOP ZONK VS SOLUSI MABAR]
+### 🎬 Video 9 - Selasa, 15 Des 2026 [🃏 MEME: DAILY SHOP ZONK VS CEK IG KATALOG]
 * **Format**: POV Reaksi Komedi.
-* **Durasi**: 20 – 25 detik.
-* **Angle**: Penuh semangat bangun pagi cek rotasi *Daily Shop*, eh isinya skin polos semua tanpa efek (*Smite, Convex, Galleria*). Untung masih bisa nyicipin skin bagus buat mabar tanpa harus nunggu toko hoki.
+* **Durasi**: 20 - 25 detik.
+* **Angle**: Semangat bangun pagi cek rotasi *Daily Shop*, isinya skin polos semua (*Smite, Convex, Galleria*). Solusinya: daripada nunggu toko hoki, mending mampir ke **IG Katalog baru Valmart** / `valmart.id` buat cicipin skin impian.
 * **Visual**:
-  * 0–5s: Helmy berdoa khusyuk sebelum membuka halaman *Daily Shop* di lobi Valorant.
-  * 5–14s: Toko terbuka: isinya skin tanpa animasi semua. Helmy langsung tatap kamera dengan ekspresi kosong (*thousand yard stare*).
-  * 14–22s: Transisi ke gameplay Helmy pegang Kuronami/Champions di match: *"Toko boleh ampas, lobi tetap berkelas"*.
+  * 0-5s: Helmy berdoa khusyuk sebelum buka halaman *Daily Shop* di lobi Valorant.
+  * 5-14s: Toko terbuka: isinya skin tanpa animasi. Helmy tatap kamera datar.
+  * 14-22s: Transisi ke gameplay Helmy pegang Kuronami + tampilan IG Katalog baru Valmart.
 * **Text on Screen (TOS)**:
-  * "Tiap pagi berharap Vandal Kuronami, yang nongol di Daily Shop malah begini... 💀"
-  * "Tenang, tetap bisa nyicipin Kuronami pas mabar kok ✨"
+  * "Berharap Kuronami pas buka Daily Shop, yang nongol malah begini..."
+  * "Toko ampas? Cek stok koleksi ready di IG Katalog Valmart & valmart.id!"
 * **Audio / Script (Helmy)**:
-  > *"Udah berharap banget bangun pagi disambut Kuronami atau Reaver di Daily Shop, eh pas dibuka malah dikasih koleksi museum semua! Tapi gak usah sedih berlarut-larut bro. Lu tetep bisa ngerasain sensasi main pakai Kuronami, Champions, sampai Arcane bareng temen tongkrongan cuma modal seharga es teh. Gak perlu nunggu toko hoki!"*
-* **Sound / SFX**: Sound drum tegang $\rightarrow$ Suara jangkrik / *sad violin* $\rightarrow$ Beat phonk masuk saat gameplay Kuronami.
-* **Caption**: *"Coba spill isi Daily Shop lu hari ini di kolom komentar, bagusan punya lu atau punya mimin yang lebih ampas? 😭"*
+  > *"Udah berharap banget bangun pagi disambut Kuronami atau Reaver di Daily Shop, eh pas dibuka malah dikasih koleksi museum semua! Gak usah sedih berlarut-larut bro. Lu tetep bisa ngerasain sensasi main pakai Kuronami, Champions, sampai Prime terbaru bareng temen tongkrongan cuma modal receh. Langsung aja cek stok yang lagi ready di IG Katalog kita atau valmart dot id!"*
+* **Sound / SFX**: Drum tegang -> Suara jangkrik -> Beat phonk saat gameplay Kuronami.
+* **Caption**: *"Spill isi Daily Shop lu hari ini di komentar! Buat cek stok koleksi yang lagi ready, mampir ke [Handle IG Katalog Valmart] & valmart.id."*
 
 ---
 
-### 🎬 Video 10 — Rabu, 16 Des 2026 [🔮 NYELENEH: DUKUN PEMBACA AURA DAILY SHOP]
-* **Format**: Komedi Absurd (*Unhinged*), 100% Hiburan + Watermark Brand.
-* **Durasi**: 22 – 28 detik.
-* **Angle**: Skit konyol "jasa baca aura Daily Shop" biar skin incaran keluar di reset berikutnya (murni hiburan & share ke Discord, tanpa janji promo fiktif).
+### 🎬 Video 10 - Rabu, 16 Des 2026 [🚓 NYELENEH: POLISI SKIN + REMINDER LOYALTY CARD IN-WEB]
+* **Format**: Komedi Absurd (*Unhinged-to-Convert*, tema badan vektor muka besar ala Upin Ipin) + Reminder Loyalty Card In-Web.
+* **Durasi**: 24 - 30 detik.
+* **Angle**: Helmy "diinterogasi" Polisi Skin karena hampir tiap minggu gonta-ganti koleksi mewah, lalu mengaku pakai jurus **Loyalty Card In-Web di `valmart.id`** (`5x` Free Kode C 12 jam, `10x` Free Kode B 12 jam).
+* *[Catatan Internal: Tunggu konfirmasi teknis final dari Devlin (PIC Web) sebelum tayang.]*
 * **Visual**:
-  * 0–5s: Helmy pakai kacamata hitam di ruangan remang, menatap layar monitor seolah membaca aura akun.
-  * 5–16s: Helmy baca "ramalan" dengan suara berat serius: *"Aura mouse lu terlalu kering... gua ramal Daily Shop lu besok isinya Smite Knife sama Galleria lagi!"*.
-  * 16–25s: Helmy ketawa jahil: *"Kalau ramalan gua bener, langsung cek profil kita buat obat sakit hatinya!"*.
+  * 0-5s: Karakter badan vektor muka Helmy segede Upin Ipin duduk di ruangan gelap kena sorot lampu meja interogasi + kabel mouse dililit ke tangan (bukan brosur harga!).
+  * 5-16s: Suara "detektif": *"Ngaku! Kenapa tiap minggu akun lu gonta-ganti Kuronami sama Champions terus?!"*.
+  * 16-26s: Helmy cengengesan nunjukin halaman **Loyalty Card In-Web di `valmart.id`** (`5x -> Kode C 12 jam`, `10x -> Kode B 12 jam`).
 * **Text on Screen (TOS)**:
-  * "Dukun spesialis baca aura Daily Shop lu 🔮"
-  * "Yang tokonya sering ampas, langsung ngumpul di komen!"
+  * "Diinterogasi Polisi Skin gara-gara tiap minggu ganti koleksi"
+  * "Rahasianya: Loyalty Card In-Web valmart.id (5x Kode C 12j | 10x Kode B 12j)"
 * **Audio / Script (Helmy)**:
-  > *"Sini gua baca aura Daily Shop kalian! Dari cara pegang mouse lu yang sering panik pas clutch, gua ramal rotasi toko besok isinya gak jauh dari skin polos tanpa efek! Gak usah nangis di pojokan, kalau beneran zonk, tinggal mampir ke profil Valmart aja buat nyari hiburan skin sultan!"*
-* **Sound / SFX**: Musik mistis komedi $\rightarrow$ SFX *vine boom* $\rightarrow$ Ketawa pelan.
-* **Caption**: *"Ramalan mimin bener gak nih? 🤣 Tag temen lu yang paling apes tiap cek Daily Shop!"*
+  > *"Ngaku kamu! Kenapa tiap minggu lobi kamu gonta-ganti Kuronami, Reaver, sampai Arcane terus?! Santai pak detektif, gak aneh-aneh kok! Gua emang langganan main lewat katalog Valmart, terus sekarang udah ada Loyalty Card langsung di website valmart dot id: lima kali transaksi dapet bonus gratis Kode C dua belas jam, sepuluh kali dapet Kode B dua belas jam! Yang mau mabar irit tapi tetep gaya, cek aja langsung di valmart dot id!"*
+* **Sound / SFX**: Sirene pelan -> Gebrakan meja -> Beat komedi.
+* **Caption**: *"Yang kepo cara dapet bonus Kode C & Kode B 12 jam lewat Loyalty Card In-Web Valmart, langsung cek website valmart.id!"*
 
 ---
 
-### 🎬 Video 11 — Kamis, 17 Des 2026 [📦 TRUST: PENSIUN MABAR? LEPAS KOLEKSI TANPA DRAMA]
-* **Format**: Edukasi Singkat & Solusi Praktis (Versi Aman Pengganti Kata "Cashout/Jual Akun").
-* **Durasi**: 22 – 28 detik.
-* **Angle**: Banyak pemain yang sibuk kuliah/kerja atau mau berhenti main Valorant, bingung mau apakan koleksi skin yang sudah nganggur, dan takut tertipu perantara palsu di grup Facebook.
+### 🎬 Video 11 - Kamis, 17 Des 2026 [📦 AWARENESS CASHOUT #2: BUTUH DANA AKHIR TAHUN / PENSIUN AMAN]
+* **Format**: Edukasi Singkat & Solusi Praktis (Versi Aman Pengganti *"Jual Akun"*).
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Akhir tahun banyak kebutuhan (liburan, upgrade gear, atau memang mau rehat dari Valorant). Ingatkan bahwa Valmart menerima pelepasan koleksi akun lewat jalur resmi admin (`+62 831-7136-8721`, 24 jam) supaya tidak tertipu perantara abal-abal.
 * **Visual**:
-  * 0–5s: Helmy menghela napas sambil tutup laptop pelan: *"Udah sibuk kerja/kuliah, jarang sempet buka game lagi..."*.
-  * 5–15s: Teks ilustrasi bahaya perantara abal-abal di grup sosmed (akun dibawa kabur, tidak dibayar).
-  * 15–24s: Helmy nunjuk layar `valmart.id`: *"Daripada ngendap atau kena tipu orang gak dikenal, lepas inventori lu lewat jalur resmi yang aman dan cepat"*.
+  * 0-6s: Helmy pegang HP / lihat wishlist barang akhir tahun sambil melirik layar PC Valorant yang jarang dimainkan.
+  * 6-16s: Teks ilustrasi bahaya transaksi langsung di grup Facebook/Discord tanpa jaminan (rawan penipuan).
+  * 16-24s: Tampilkan `valmart.id` & kontak WA resmi di bio.
 * **Text on Screen (TOS)**:
-  * "Udah pensiun mabar dan koleksi skin cuma nganggur? 📦"
-  * "Hindari perantara abal-abal yang rawan drama!"
-  * "Cek jalur aman & resmi di profil kita"
+  * "Lagi butuh dana akhir tahun atau mau rehat dari Valorant?"
+  * "Hindari perantara asal comot di grup! Lepas koleksi lewat jalur resmi Valmart"
 * **Audio / Script (Helmy)**:
-  > *"Buat kalian yang udah mulai sibuk kerja, skripsi, atau mau rehat panjang dari Valorant sampai koleksi skin cuma berdebu di inventori, hati-hati kalau mau mindahin koleksinya di grup media sosial! Banyak banget modus perantara palsu yang ujung-ujungnya bikin rugi. Di Valmart ada jalur resmi yang prosesnya transparan, aman, dan gak bikin pusing nunggu lama. Sayang kan kalau koleksinya nganggur gitu aja?"*
-* **Sound / SFX**: Suara ketik keyboard pelan $\rightarrow$ SFX peringatan $\rightarrow$ Lo-fi calm.
-* **Caption**: *"Kalau lagi rehat panjang dari game, pastikan urusan inventori tetap lewat jalur aman ya bro! Detailnya ada di profil."*
+  > *"Akhir tahun lagi pengen upgrade gear atau sekalian rehat dari Valorant, tapi bingung koleksi skin di inventori mau diapain? Jangan sampai nekat transaksi lewat perantara gak jelas di grup medsos karena risikonya gede banget. Kalau mau jalur yang aman dan jelas, langsung aja tawarin koleksi lu ke admin resmi Valmart yang siap bantu dua puluh empat jam. Gak ribet, gak pake drama, langsung cek kontak resminya di bio atau valmart dot id!"*
+* **Sound / SFX**: Ketik keyboard pelan -> Sound peringatan halus -> Lo-fi calm.
+* **Caption**: *"Pensiun mabar atau lagi ada kebutuhan akhir tahun? Pastikan urusan inventori tetap lewat jalur resmi admin Valmart (aktif 24 jam) di valmart.id."*
 
 ---
 
-### 🎬 Video 12 — Sabtu, 19 Des 2026 [🏫 LIBURAN SEKOLAH: PUSH RANK BEGADANG MALAM MINGGU]
+### 🎬 Video 12 - Sabtu, 19 Des 2026 [🏫 LIBURAN SEKOLAH: PUSH RANK MALAM MINGGU + LIVE TIKTOK]
 * **Format**: POV Liburan Akhir Tahun + Ajakan Live Mabar Sabtu Malam.
-* **Durasi**: 20 – 25 detik.
-* **Angle**: Pelajar/mahasiswa resmi masuk masa libur akhir tahun. Waktunya begadang mabar sampai subuh pakai koleksi skin terbaik!
+* **Durasi**: 20 - 25 detik.
+* **Angle**: Awal liburan sekolah/kampus! Waktunya push rank bareng squad dan merapat ke Live TikTok jam 20.00 WIB. Sekalian ingatkan bonus sewa gratis bisa didapatkan lewat top up VP >200rb di `@martforum.id` atau langsung pilih stok di IG Katalog Valmart.
 * **Visual**:
-  * 0–5s: Helmy lempar tas/buku ke kasur, langsung nyalain RGB PC: *"Resmi libur! Saatnya mode nokturnal!"*.
-  * 5–15s: Klip *ace* / *clutch* dengan skin Vandal & Phantom favorit (Kuronami, Recon, Champions).
-  * 15–22s: Ajakan mabar Live TikTok malam ini pukul 20.00 WIB.
+  * 0-5s: Helmy lempar tas/buku ke kasur, langsung nyalain PC: *"Resmi libur! Saatnya push rank!"*.
+  * 5-15s: Klip *ace* / *clutch* dengan skin Vandal & Phantom favorit (Kuronami, Prime 3.0, Champions).
+  * 15-22s: Ajakan Live TikTok jam 20.00 WIB + cek IG Katalog.
 * **Text on Screen (TOS)**:
-  * "Ujian kelar = waktunya mode nokturnal mabar sampai subuh! 🌙"
-  * "Merapat ke Live malam ini jam 20.00 WIB!"
+  * "Ujian kelar = waktunya push rank bareng squad!"
+  * "Merapat ke Live TikTok jam 20.00 WIB • Stok ready ada di IG Katalog"
 * **Audio / Script (Helmy)**:
-  > *"Ujian udah kelar, tugas udah beres, artinya resmi masuk mode libur panjang! Malam minggu ini jangan sampai mabar lu terasa hambar gara-gara skin standar. Buat yang mau nyicipin koleksi sultan buat nemenin begadang push rank, langsung cek aja ke profil kita. Jam delapan nanti jangan lupa merapat ke Live TikTok buat mabar bareng!"*
-* **Sound / SFX**: Suara bel sekolah $\rightarrow$ Beat upbeat gaming enerjik.
-* **Caption**: *"Yang udah resmi libur mana suaranya?! 🔥 Malam ini kita mabar bareng di Live jam 20.00 WIB!"*
+  > *"Ujian udah kelar, tugas udah beres, artinya resmi masuk mode libur panjang! Malam minggu ini jangan sampai mabar lu hambar gara-gara senjata polos. Buat yang mau nyicipin koleksi sultan mulai durasi tiga jam, cek aja stok terbarunya di IG Katalog Valmart atau valmart dot id. Plus buat yang lagi isi VP di Martforum di atas dua ratus ribu, kalian juga dapet bonus sewa gratis di sini! Jangan lupa merapat ke Live jam delapan malam nanti!"*
+* **Sound / SFX**: Bel sekolah -> Beat gaming enerjik.
+* **Caption**: *"Yang udah resmi libur mana suaranya?! Merapat ke Live jam 20.00 WIB malam ini! List akun ready cek di [Handle IG Katalog Valmart] & valmart.id."*

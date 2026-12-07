@@ -1,11 +1,14 @@
 # Sponsorship & Kolaborasi: Martforum.id x PFL
 **Event**: PFL *(Pro Futsal League)*  
 **Brand Sponsor**: Martforum.id (`@martforum.id`)  
-**Supervisi**: Ko Jeremy | **Koordinator**: Hildan  
+**Supervisi**: Jeremy | **Koordinator**: Hildan  
 **Desainer Grafis**: Dika *(ad interim pengganti Jonathan cuti)* | **Talent / VO**: Audrey *(VO)* / Helmy  
 **Kickoff Liga**: 5 Desember 2026  
 **Status**: Deal / Aktif  
 **Target Utama**: Membangun *brand awareness* dan sentimen positif di komunitas olahraga & gaming Gen Z melalui pendekatan **softselling** yang elegan dan organik.
+
+> [!NOTE]
+> Dokumen ini merupakan acuan induk perjanjian kerja sama & aset dasar PFL. Seluruh brief eksekusi konten mingguan (termasuk jadwal **8 Des** & **12 Des**) sudah digabungkan ke [Brief Martforum Dika dan Audrey.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Desember%202026/Week%202%20(7%20-%2013%20Des%202026)/Brief%20Martforum%20Dika%20dan%20Audrey.md) dan tercatat di [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md).
 
 ---
 
@@ -52,7 +55,7 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
 ### 3. Official MVP Voting di Instagram `@martforum.id`
 * **Konsep**: Hak eksklusif pemilihan **Pemain Terbaik (Man of The Match / MVP)** mingguan atau babak puncak PFL dialihkan ke Instagram `@martforum.id`.
 * **Mekanisme**:
-  1. Martforum (Jonathan) merilis postingan carousel foto dan profil statistik 3–4 pemain kunci matchday.
+  1. Martforum (Dika) merilis postingan carousel foto dan profil statistik 3-4 pemain kunci matchday.
   2. Akun resmi PFL melakukan *Collab Post* atau repost ke Story dengan link langsung ke feeds Martforum.
   3. **Syarat Voting untuk Audiens**:
      - Follow `@martforum.id`.
@@ -127,7 +130,7 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 #### 4. Copywriting Caption Instagram (Collab Post `@pflindonesia` x `@martforum.id`)
 > Dari peluit pertama sampai detik terakhir, keringat dan kerja keras selalu jadi bukti dedikasi di atas lapangan futsal. ⚽  
 > 
-> Tapi buat kita, kebersamaan gak berhenti pas pertandingan selesai. Duduk bareng di pinggir lapangan, buka es teh, lalu lanjut mabar bareng teman satu tim—itu cara kita menjaga kekompakan dan merayakan setiap proses.  
+> Tapi buat kita, kebersamaan gak berhenti pas pertandingan selesai. Duduk bareng di pinggir lapangan, buka es teh, lalu lanjut mabar bareng teman satu tim - itu cara kita menjaga kekompakan dan merayakan setiap proses.  
 > 
 > Martforum.id bangga resmi menjadi Official Partner Pro Futsal League (PFL). Hadir menemani setiap langkah perjuangan, baik saat berjuang di lapangan maupun saat seru-seruan bareng di arena game.  
 > 
@@ -143,11 +146,11 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 * **Format**: Video Vertikal 9:16 (Instagram Reels & TikTok).
 * **Durasi**: **25 – 30 detik**.
 * **Gaya Pengemasan**: *Cinematic Documentary & Relatable Lifestyle* (Bercerita santai, visual sinematik, no hard push).
-* **Talent / VO**: Jonathan (gaya narasi tenang, hangat, bersahabat, dan dewasa).
+* **Talent / VO**: Audrey (gaya narasi tenang, hangat, bersahabat, dan dewasa).
 
 #### 2. Storyboard Detik per Detik
 
-| Detik | Visual Scene | Teks di Layar (TOS) | Audio & Narasi Voice Over (Jonathan) |
+| Detik | Visual Scene | Teks di Layar (TOS) | Audio & Narasi Voice Over (Audrey) |
 | :---: | :--- | :--- | :--- |
 | **00:00 – 00:06**<br>*(Opening Cinematic)* | **Visual Futsal**: Klip slow-motion keringat pemain PFL menetes, tali sepatu diikat kencang, lalu suara tendangan keras membentur tiang gawang. Emosi dan determinasi tinggi. | *"Semua dimulai dari sini..."* | 🔊 **SFX**: Hembusan nafas berat, gesekan sepatu di lantai interlock.<br>🎙️ **VO**: *"Di atas lapangan futsal, kita belajar tentang arti fokus, strategi, dan gak kenal kata menyerah..."* |
 | **00:06 – 00:14**<br>*(The Transition)* | **Momen Relatable**: Peluit panjang bunyi. Pemain jalan lelah ke pinggir lapangan/bale-bale, minum air, lap keringat. Salah satu teman ngerangkul sambil nunjukin layar HP: *"Yuk mabar satu game santai"*. Mereka semua ketawa rileks. | *"Tapi kebersamaan gak selesai di peluit akhir."* | 🔊 **Music**: Masuk petikan gitar akustik / lo-fi hangat yang menenangkan.<br>🎙️ **VO**: *"...tapi di luar lapangan, cara kita menjaga kekompakan sesederhana duduk bareng, ngelepas penat, dan mabar bareng teman seperjuangan."* |

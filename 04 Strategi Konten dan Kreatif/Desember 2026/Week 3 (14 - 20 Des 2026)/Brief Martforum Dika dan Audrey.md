@@ -1,64 +1,67 @@
-# Brief Konten Voice Over (VO) & Desain — Martforum
-## Week 3: 14 – 20 Desember 2026 (Daily Shop & Awal Liburan)
+# Brief Konten Voice Over (VO) & Desain - Martforum
+## Week 3: 14 - 20 Desember 2026 (Daily Shop & Awal Liburan)
 
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
 **Jadwal Posting**: **Senin (14 Des), Rabu (16 Des), Jumat (18 Des)**
 
+> [!IMPORTANT]
+> **Aturan Produksi:** Buka video dengan gameplay atau tampilan store game asli (bukan cover maskot jas ungu), hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
+
 ---
 
-### 🎙️ Konten VO 6 — Senin, 14 Des 2026 [🃏 MEME: EKSPEKTASI VS REALITA DAILY SHOP]
+### 🎙️ Konten VO 6 - Senin, 14 Des 2026 [🃏 MEME DAILY SHOP + REMINDER BONUS SEWA 2.050 VP]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
 * **Format**: Reaksi Komedi Komunitas Valorant.
-* **Durasi**: 22 – 26 detik.
-* **Angle**: Momen klasik cek *Daily Shop* tiap pagi: harapan tinggi dapet Vandal incaran langsung runtuh lihat isi toko, atau pas beneran hoki nongol skin idaman dan butuh VP cepat sebelum reset.
+* **Durasi**: 22 - 26 detik.
+* **Angle**: Momen cek *Daily Shop* tiap pagi: entah zonk atau tiba-tiba muncul skin tierExclusive `2.175 VP` / `1.775 VP`. Kalau beneran hoki, ingatkan bahwa isi `2.050 VP` atau `2.525 VP` di `martforum.id` sudah di atas Rp 200rb dan berhak dapat bonus Free Sewa Kode C 3 jam di Valmart.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Layar *Daily Shop* penuh efek berkilau (ekspektasi: Vandal Kuronami, Reaver, Prime).
-  * 6–15s: Realita: Isi toko penuh senjata yang jarang dipakai.
-  * 15–24s: Transisi ke opsi kalau beneran hoki nongol skin impian: langsung cek `martforum.id`.
+  * 0-6s: Layar *Daily Shop* penuh efek berkilau (harapan: Kuronami / Reaver / Prime).
+  * 6-15s: Realita isi toko senjata standar vs momen pas beneran hoki muncul skin mahal.
+  * 15-24s: Screencast halaman `martforum.id` memilih `2.050 VP` (Rp 212.749) lalu outro logo **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Ekspektasi buka Daily Shop pagi ini: Kuronami / Reaver ✨"
-  * "Realita: Senjata yang gak pernah disentuh 💀"
+  * "Ekspektasi buka Daily Shop pagi ini vs Realita"
+  * "Hoki dapet skin incaran? Isi 2.050 VP di martforum.id = Bonus Sewa Kode C 3 Jam!"
 * **Naskah Voice Over (Audrey)**:
-  > *"Ada dua tipe orang pas buka Daily Shop tiap pagi: tipe pertama yang langsung disambut skin impian sebelum berangkat aktivitas, dan tipe kedua yang isinya cuma bikin pengen tutup game lagi! Nah, buat kalian yang masuk tipe pertama dan lagi hoki hari ini, jangan kelamaan mikir keburu reset. Langsung aja isi amunisi VP di Martforum, cukup Riot ID, bayar via QRIS atau VA bank, dan sistem otomatis langsung memproses dua puluh empat jam!"*
-* **Sound / SFX**: Sound *fanfare* mewah $\rightarrow$ *Record scratch* $\rightarrow$ Lo-fi upbeat.
-* **Caption**: *"Kalian masuk tipe pertama yang hoki atau tipe kedua yang langsung pengen tutup game nih? 😭 Spill isi Daily Shop hari ini di komen!"*
+  > *"Ada dua tipe orang pas buka Daily Shop tiap pagi: yang langsung disambut skin impian, atau yang baru lihat isi tokonya langsung pengen tutup game lagi! Nah, kalau kalian lagi hoki ketemu skin incaran dan butuh dua ribuan VP, langsung aja ke Martforum. Selain otomatis dua puluh empat jam pakai QRIS tanpa password, beli pecahan dua ribu lima puluh VP juga udah di atas dua ratus ribu, jadi kalian langsung dapet bonus sewa akun Kode C tiga jam di Valmart. Langsung cek Martforum dot id!"*
+* **Sound / SFX**: Sound *fanfare* -> *Record scratch* -> Lo-fi upbeat.
+* **Caption**: *"Kalian tim hoki atau tim tutup game nih pas cek Daily Shop pagi ini? Isi VP di martforum.id sekarang ada bonus sewa skin di @valomart_id!"*
 
 ---
 
-### 🎙️ Konten VO 7 — Rabu, 16 Des 2026 [🧮 EDUKASI: TRIK PILIH PECAHAN VP HEMAT]
+### 🎙️ Konten VO 7 - Rabu, 16 Des 2026 [🧮 EDUKASI: TRIK PILIH PECAHAN VP PAS & TIER BONUS SEWA]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
 * **Format**: Tips Hemat & Edukatif (*High Save Rate*).
-* **Durasi**: 24 – 30 detik.
-* **Angle**: Saat beli skin di *Daily Shop* (misal skin tier Deluxe `1.275 VP` atau Premium `1.775 VP` / Exclusive `2.175 VP`), pemain sering asal klik paket besar (`2.050 VP` atau `3.650 VP`), padahal di `martforum.id` tersedia pecahan antara yang lebih pas (**`475 VP`**, **`950 VP`**, **`1.000 VP`**, **`1.475 VP`**, **`2.050 VP`**, **`2.525 VP`**, **`3.050 VP`**) supaya sisa saldonya tidak mubazir.
+* **Durasi**: 24 - 30 detik.
+* **Angle**: Bantu gamer memilih pecahan VP resmi yang paling pas di `martforum.id` (**`475, 950, 1.000, 1.475, 2.050, 2.525, 3.050, 3.650, 5.350, 7.300, 11.000, 13.050 VP`**) supaya tidak boros, sekaligus tunjukkan 3 titik pecahan yang mengaktifkan bonus sewa akun di Valmart.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Contoh harga skin di *Daily Shop* (misal tier Deluxe 1.275 VP, Premium 1.775 VP, atau Exclusive 2.175 VP).
-  * 6–16s: Sorot pilihan pecahan antara di layar `martforum.id` (misal **`950 VP`**, **`1.475 VP`**, atau **`2.525 VP`**) biar tidak perlu beli kelebihan.
-  * 16–26s: Screencast memilih nominal pas di `martforum.id` dengan harga promo & pembayaran QRIS otomatis.
+  * 0-6s: Contoh harga skin di *Daily Shop* (1.275 VP / 1.775 VP / 2.175 VP / Bundle ~7.100 VP).
+  * 6-18s: Sorot daftar pecahan resmi di `martforum.id`, beri tanda khusus pada **`2.050 VP`** (>200rb -> Kode C 3 jam), **`5.350 VP`** (>500rb -> Kode B 6 jam), dan **`11.000 VP`** (>=1jt -> Kode A 1 hari).
+  * 18-26s: Penutup logo & domain **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Jangan asal klik nominal pas beli skin di Daily Shop! 🧮"
-  * "Pilih pecahan pas (475 / 950 / 1.000 / 1.475 / 2.525 VP) biar hemat"
+  * "Cara pilih pecahan VP yang pas + sekalian dapet bonus sewa!"
+  * "475 s.d. 13.050 VP lengkap di martforum.id"
 * **Naskah Voice Over (Audrey)**:
-  > *"Kalau skin incaran di Daily Shop harganya seribu dua ratusan atau dua ribu seratusan VP, jangan langsung kalap beli paket gede tiga ribuan VP ya bro! Cek dulu sisa saldo di akun kalian, terus pilih pecahan antara yang paling pas biar gak ada duit mubazir. Di Martforum pilihannya lengkap banget, dari empat ratus tujuh lima, sembilan ratus lima puluh, seribu, seribu empat ratus tujuh lima, sampai dua ribu lima ratus dua lima VP. Tinggal masukin Riot ID, bayar via QRIS, langsung beres!"*
-* **Sound / SFX**: Suara mesin hitung / *ding* ide $\rightarrow$ Beat lo-fi cerdas.
-* **Caption**: *"Simpan video ini biar gak bingung milih pecahan VP pas beli skin di Daily Shop! 💡 Cek daftar nominal lengkapnya di profil @martforum.id."*
+  > *"Biar gak salah beli nominal pas ngisi VP, cek dulu sisa saldo akun kalian dan sesuaikan sama kebutuhan! Di Martforum pilihannya lengkap dari empat ratus tujuh lima, sembilan ratus lima puluh, seribu, sampai seribu empat ratus tujuh lima VP buat beli eceran. Nah, kalau sekalian mau ngejar bonus gratis sewa akun di Valmart, ingat batasnya: dua ribu lima puluh VP ke atas dapet Kode C tiga jam, lima ribu tiga ratus lima puluh VP ke atas dapet Kode B enam jam, dan sebelas ribu VP dapet Kode A sehari penuh! Simpan video ini dan cek di Martforum dot id!"*
+* **Sound / SFX**: Sound mesin hitung / *ding* ide -> Beat lo-fi cerdas.
+* **Caption**: *"Simpan video ini biar gak bingung pilih pecahan VP resmi! Cek semua nominalnya di martforum.id."*
 
 ---
 
-### 🎙️ Konten VO 8 — Jumat, 18 Des 2026 [🎭 MEME DISCORD: KELAKUAN ANAK LIBURAN]
+### 🎙️ Konten VO 8 - Jumat, 18 Des 2026 [🎭 MEME DISCORD: KELAKUAN ANAK AWAL LIBURAN]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**
 * **Format**: Skit Relatable Tongkrongan Discord.
-* **Durasi**: 20 – 25 detik.
-* **Angle**: Awal libur akhir pekan, grup Discord langsung ramai bahas isi amunisi game bareng—ada yang minta traktir, ada yang masih nunggu admin manual, dan ada yang langsung sat-set beres pakai QRIS.
+* **Durasi**: 20 - 25 detik.
+* **Angle**: Awal libur akhir pekan, Discord penuh kelakuan teman: ada yang minta traktir, ada yang masih nunggu admin manual balas chat malam-malam, dan ada yang sudah kelar isi VP lewat sistem otomatis 24 jam `martforum.id`.
 * **Visual (Arahan Edit Dika)**:
-  * 0–6s: Mockup Discord voice channel berisi 4 avatar gamer dengan bubble chat heboh.
-  * 6–15s: Perbandingan lucu antara "Si Nunggu Admin Manual" vs "Si Sat-Set QRIS 3 Detik".
-  * 15–23s: Layar kemenangan game / *match found* dengan skin menyala.
+  * 0-6s: Mockup voice channel Discord berisi 4 avatar gamer dengan bubble chat heboh.
+  * 6-15s: Perbandingan "Masih Nunggu Admin Manual" vs "Checkout Otomatis 24 Jam di `martforum.id`".
+  * 15-23s: Layar *match found* + outro teks **`MARTFORUM.ID`**.
 * **Text on Screen (TOS)**:
-  * "Tipe temen di Discord pas malam libur tiba 🎮"
-  * "Yang sat-set udah keburu main, yang manual masih nunggu balasan chat 💀"
+  * "Tipe temen di Discord pas malam libur tiba"
+  * "Yang lain masih nunggu admin, yang ini udah beres di martforum.id!"
 * **Naskah Voice Over (Audrey)**:
-  > *"Begitu masuk akhir pekan pertama liburan, voice channel Discord pasti langsung penuh sama tiga tipe temen: tipe pertama yang sibuk minta traktir, tipe kedua yang ngeluh saldonya belum masuk karena adminnya lagi makan malam, dan tipe ketiga yang udah siap nge-lock agent gara-gara isi amunisinya di Martforum! Gak pake lama, QRIS otomatis tiga detik, langsung gas push rank!"*
-* **Sound / SFX**: Sound join/leave Discord $\rightarrow$ Vine boom $\rightarrow$ Musik enerjik.
-* **Caption**: *"Tag temen lu yang paling sering jadi beban nungguin antrean isi saldo pas lagi find match! 🤣"*
+  > *"Begitu masuk akhir pekan pertama liburan, voice channel Discord pasti langsung penuh sama tiga tipe temen: tipe pertama yang sibuk minta jajanin skin, tipe kedua yang saldonya belum masuk karena toko langganannya tutup jam malam, dan tipe ketiga yang udah siap lock agent gara-gara isi amunisinya di Martforum! Sistem kita jalan otomatis dua puluh empat jam lewat QRIS, virtual account bank, atau e-wallet, gak pake nunggu admin bangun. Langsung gas di Martforum dot id!"*
+* **Sound / SFX**: Sound join/leave Discord -> Vine boom -> Musik enerjik.
+* **Caption**: *"Tag temen lu yang paling sering nyuruh nungguin dia top up manual pas lagi find match! Isi saldo 24 jam di martforum.id."*

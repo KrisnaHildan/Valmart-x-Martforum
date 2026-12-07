@@ -1,13 +1,13 @@
-# Product Knowledge Resmi — Martforum.id & Valmart.id
+# Product Knowledge Resmi - Martforum.id & Valmart.id
 **Status**: Dokumen Acuan Wajib Sebelum Menulis Skrip, Poster, & Brief Konten  
-**Sumber Verifikasi**: Website resmi `martforum.id` & `valmart.id` + koreksi langsung Ko Jeremy (Update: 28 November 2026)
+**Sumber Verifikasi**: Website resmi `martforum.id` & `valmart.id` + koreksi langsung Jeremy (Update: 7 Desember 2026)
 
 > [!CAUTION]
 > **Aturan Wajib Tim & AI Sebelum Menulis Konten / Poster / Brief**:
 > 1. **Dilarang mengarang nominal, harga, durasi, atau fitur** di luar daftar terverifikasi di dokumen ini.
 > 2. **Jangan tertukar alur antara Martforum dan Valmart**:
 >    - **Martforum (`martforum.id`)**: Checkout 100% otomatis di website **24 jam** (cukup ID game tanpa password).
->    - **Valmart (`valmart.id`)**: Lihat katalog di website, lalu transaksi/verifikasi diproses lewat **WhatsApp resmi admin** (*chat-only*), dengan jam operasional sewa **08.00 – 01.00 WIB** dan jual-beli **24 jam**.
+>    - **Valmart (`valmart.id`)**: Lihat katalog di website atau IG Katalog khusus, lalu transaksi/verifikasi diproses lewat **WhatsApp resmi admin** (*chat-only*), dengan jam operasional sewa **08.00 - 01.00 WIB** dan jual-beli **24 jam**.
 
 ---
 
@@ -21,7 +21,19 @@
   * **Free Fire & Free Fire Max** (Diamonds & Weekly Membership / Weekly Pass)
   * **PUBG Mobile** (UC & Paket Voucher)
   * **Genshin Impact**, **Honor of Kings**, **Call of Duty Mobile**, dan judul populer lainnya.
-* **Integrasi Ekosistem**: Terhubung dengan layanan **Valmart** untuk jual-beli, sewa, dan cashout akun Valorant.
+* **Integrasi Ekosistem**: Terhubung dengan layanan **Valmart** untuk jual-beli, sewa, dan cashout akun Valorant (termasuk program baru *Cross-Benefit* bonus sewa Valmart untuk pembelian VP tertentu di Martforum).
+
+### A1. USP Baru Martforum x Valmart (Cross-Benefit Top Up VP ke Sewa Akun)
+*Berlaku mulai rancangan strategi 7 Desember 2026 untuk pembelian Valorant Points di `martforum.id`:*
+
+| Nominal Pembelian VP (`martforum.id`) | Bonus Gratis Sewa di `valmart.id` | Contoh Pecahan VP Resmi yang Memenuhi |
+| :--- | :--- | :--- |
+| **> Rp 200.000** | Free Sewa Akun **Kode C (3 jam)** | Mulai **`2.050 VP`** (Rp 212.749), `2.525 VP`, `3.050 VP`, `3.650 VP` |
+| **> Rp 500.000** | Free Sewa Akun **Kode B (6 jam)** | Mulai **`5.350 VP`** (Rp 530.886), `7.300 VP` |
+| **>= Rp 1.000.000** | Free Sewa Akun **Kode A (1 hari / 24 jam)** | Mulai **`11.000 VP`** (Rp 1.043.674), `13.050 VP` |
+
+> [!NOTE]
+> **[Catatan Internal - Wajib Konfirmasi Sebelum Rilis]:** Mekanisme teknis klaim (masa berlaku klaim, aturan akumulasi invoice, batas hari klaim, dan verifikasi kode ke admin WA Valmart) wajib dikonfirmasi final dengan admin & Jeremy sebelum materi promo dipublikasikan. Dilarang mengarang syarat tambahan di naskah konten publik sebelum aturan resminya disahkan.
 
 ### B. Daftar Pecahan Resmi Valorant Points (VP) di `martforum.id`
 Gunakan **hanya** nominal yang memang tersedia di halaman Valorant `martforum.id`:
@@ -75,24 +87,31 @@ Gunakan **hanya** nominal yang memang tersedia di halaman Valorant `martforum.id
 ### A. Tiga Layanan Utama
 1. **Sewa / Rental Akun Valorant**:
    * **Durasi Fleksibel**: Mulai dari **3 jam** *(pilihan: **3 jam, 6 jam, 12 jam, hingga 24 jam / 1 hari**)*, menyesuaikan tier akun dan koleksi skin.
-   * **Jam Operasional Sewa**: **08.00 – 01.00 WIB**.
+   * **Jam Operasional Sewa**: **08.00 - 01.00 WIB**.
    * **Penentuan Harga**: Bervariasi dinamis sesuai tier, rank, dan koleksi skin pada katalog `valmart.id` *(hindari mengklaim durasi 24 jam selalu flat Rp 5.000; jika memakai hook harga hemat internal seperti goceng, sebut sebagai tarif mulai termurah/singkat, bukan mengklaim semua akun 24 jam seharga Rp 5.000)*.
+   * **Loyalty Card In-Web Valmart (`valmart.id`)**:
+     * **PIC Sistem Web**: **Devlin** | **PIC Promosi, Poster & Banner Web**: **Hildan**
+     * **5x sewa** -> **Free Sewa Akun Kode C (12 jam)**
+     * **10x sewa** -> **Free Sewa Akun Kode B (12 jam)**
+     * *[Catatan Internal: Konfirmasi teknis basis tracking progres (akun login vs nomor WA) dan mekanisme klaim ke Devlin sebelum poster & banner final naik.]*
 2. **Jual Beli Akun Valorant (Jubel)**:
    * Katalog akun siap pakai dengan beragam koleksi skin & tier.
    * **Jam Operasional Jubel**: **24 jam**.
    * **Jaminan**: Klaim **100% Garansi Uang Kembali** & keamanan akun (*First Mail* / *Anti-HB*).
 3. **Cashout Akun Valorant**:
-   * Layanan jual cepat bagi pemilik akun pensiun dengan pencairan dana cepat melalui admin resmi.
+   * Layanan jual akun milik pemain ke Valmart dengan proses aman melalui admin resmi (`+62 831-7136-8721`). *(Jangan menjanjikan waktu pencairan spesifik seperti "15 menit" sebelum ada SLA tertulis resmi.)*
 
-### B. Alur Transaksi & Aturan Komunikasi Valmart
-* **Katalog vs Transaksi**: Katalog stok dan spesifikasi akun ditampilkan di `valmart.id`, sedangkan proses pemesanan, konfirmasi ketersediaan, verifikasi identitas (data diri/KTP untuk sewa/keamanan), dan pembayaran dikoordinasikan lewat **WhatsApp resmi admin (`+62 831-7136-8721`, chat-only — tidak melayani telepon)**.
+### B. Alur Transaksi, Pemisahan Kanal, & Aturan Komunikasi Valmart
+* **Katalog vs Transaksi**: Katalog stok dan spesifikasi akun ditampilkan di `valmart.id` serta dipisah ke **Instagram Katalog khusus Valmart** (`[Handle IG Katalog Valmart - isi setelah akun dibuat]`), sedangkan **IG Utama `@valomart_id`** dan **TikTok `@valmart.id`** fokus konten hiburan, edukasi aman, & trust.
+* **Proses Order**: Pemesanan, konfirmasi ketersediaan, verifikasi identitas (data diri/KTP untuk sewa/keamanan), dan pembayaran dikoordinasikan lewat **WhatsApp resmi admin (`+62 831-7136-8721`, chat-only, tidak melayani telepon)**.
 * **Metode Pembayaran yang Didukung**: QRIS, transfer bank, dan e-wallet.
-* **Koreksi Wajib**: Jangan menulis di skrip bahwa *"sewa akun di `valmart.id` serba otomatis di web tanpa admin 24 jam"* — narasi yang benar adalah **pilih katalog di `valmart.id`, transaksi cepat & aman lewat WhatsApp resmi admin (`08.00–01.00 WIB` untuk sewa; `24 jam` untuk jual-beli)**.
+* **Koreksi Wajib**: Jangan menulis di skrip bahwa *"sewa akun di `valmart.id` serba otomatis di web tanpa admin 24 jam"* - narasi yang benar adalah **pilih katalog di `valmart.id` atau IG Katalog, lalu transaksi cepat & aman lewat WhatsApp resmi admin (`08.00-01.00 WIB` untuk sewa; `24 jam` untuk jual-beli)**.
 
 ---
 
 ## 3. Ceklis Verifikasi Fakta Game (Valorant)
 Sebelum menyebut nama bundle, agent, atau fitur skin di skrip:
-* **Agent Terbaru (Per Okt/Nov 2026)**: **Hush** (Duelist dari China, Patch 13.09).
-* **Bundle Terbaru (Nov 2026)**: **Snowfall 2.0** (rilis 11 Nov 2026, kisaran **5.100 VP**, tier **Deluxe Edition** — menonjolkan model senjata tema salju/diorama musim dingin & *custom inspect*, **TIDAK memiliki efek finisher/kill banner**).
-* **Skin dengan Finisher**: Kuronami, Reaver, Champions, Primordium, Araxys, Prelude to Chaos, dll.
+* **Agent Terbaru (Per Okt/Nov 2026)**: **Hush** (Duelist dari China, rilis 27 Oktober 2026).
+* **Bundle Desember 2026**: **Prime 3.0** (rilis **1 Desember 2026**, kisaran **7.100 VP** full bundle / ~1.775 VP per senjata: **Warden, Outlaw, Ghost, Bulldog, dan Melee**; varian warna upgradable).
+* **Bundle November 2026**: **Snowfall 2.0** (rilis 11 Nov 2026, kisaran **5.100 VP**, tier **Deluxe Edition** - menonjolkan model senjata tema salju/diorama musim dingin & *custom inspect*, **TIDAK memiliki efek finisher/kill banner**).
+* **Skin dengan Finisher**: Kuronami, Reaver, Prime, Champions, Primordium, Araxys, Prelude to Chaos, dll.

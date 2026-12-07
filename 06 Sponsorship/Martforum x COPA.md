@@ -1,8 +1,11 @@
 # Sponsorship & Kolaborasi: Martforum.id x COPA PPI Tiongkok
 **Event**: COPA *(Competition of PPIT Athletics)*  
 **Penyelenggara**: Departemen Pemuda dan Olahraga PPI Tiongkok (Perhimpunan Pelajar Indonesia di Tiongkok)  
-**Status**: Pengajuan / Finalisasi Pitch  
-**PIC Tim**: Hildan & Jonathan  
+**Status**: Jadi / Terjadwal Tahun Depan (2027)  
+**PIC Tim**: Hildan & Tim Martforum  
+
+> [!NOTE]
+> Kerja sama COPA sudah disetujui untuk pelaksanaan **tahun depan (2027)**. Kode voucher `COPA2026` di bawah akan disesuaikan menjadi tahun pelaksanaan saat kickoff.
 
 ---
 
@@ -37,7 +40,7 @@ Kami menghindari skema sponsor pasif (hanya tempel logo). Seluruh aktivasi diran
 ### 1. Official MVP Esports Voting di Instagram `@martforum.id`
 * **Mekanisme**:
   - Voting Pemain Terbaik (MVP) cabor MLBB / Esports COPA dipusatkan di feeds Instagram `@martforum.id`.
-  - Jonathan menyiapkan 1 carousel postingan berisi foto/roster kapten per region.
+  - Tim Desain Martforum menyiapkan 1 carousel postingan berisi foto/roster kapten per region.
   - Panitia COPA wajib menyebarkan tautan postingan tersebut ke grup-grup WeChat kontingen kampus.
   - **Syarat Voting Bagi Audiens**:
     1. Wajib Follow `@martforum.id`.
@@ -77,7 +80,7 @@ Kami menghindari skema sponsor pasif (hanya tempel logo). Seluruh aktivasi diran
 
 | PIC | Deliverables | Waktu Pengerjaan | Status |
 | :--- | :--- | :---: | :---: |
-| **Jonathan** | Desain Feeds Instagram: (1) Poster Voting MVP & (2) Poster Tebak Juara | 1 hari kerja | ⏳ Antrean |
+| **Tim Desain Martforum** | Desain Feeds Instagram: (1) Poster Voting MVP & (2) Poster Tebak Juara | 1 hari kerja | ⏳ Menunggu Jadwal 2027 |
 | **Admin Web** | Pembuatan kode kupon diskon `COPA2026` di sistem CMS `martforum.id` | 5 menit | ⏳ Menunggu Jadwal |
 | **Hildan** | Finalisasi negosiasi dan pengiriman materi promosi ke Panitia PPI Tiongkok | H-7 Matchday | 🔄 Berjalan |
 | **Panitia COPA** | Penyebaran link voting ke grup WeChat & penempatan flyer di E-Handbook | H-3 Matchday | ⏳ Menunggu Match |
@@ -95,12 +98,12 @@ Kami menghindari skema sponsor pasif (hanya tempel logo). Seluruh aktivasi diran
 > 4. **Link di Livestream**: Cantumkan link pendek Martforum di deskripsi live YouTube COPA.  
 > Semua aset desain poster dan hadiah kita yang siapkan full dari tim Martforum. Kira-kira dari temen-temen panitia oke untuk skema ini? Thank you! 🙏
 
-### B. Format Chat Internal (Ko Jeremy & Tim)
-> Halo guys / Ko Jeje, update soal sponsor **Martforum x COPA**:  
+### B. Format Chat Internal (Jeremy & Tim)
+> Halo guys / Jeremy, update soal sponsor **Martforum x COPA**:  
 > Biar gak cuma buang budget pasang logo pasif, kita arahkan kerja sama ke model low effort tapi langsung narik engagement & sales ke Martforum:  
 > 1. Voting MVP Esports dipusatkan di IG @martforum.id (panitia wajib share link ke grup WeChat mahasiswa per region).  
 > 2. Kuis Tebak Juara Region di feeds IG jelang final.  
 > 3. Voucher khusus `COPA2026` diselipkan di PDF E-Handbook peserta.  
 > 4. Link Martforum di deskripsi live streaming.  
-> Beban kerja kita sangat ringan (Jonathan siapin 2 feeds & admin set kupon promo di web). Sisanya panitia yang bantu distribusi.
+> Beban kerja kita sangat ringan (Tim Desain siapin 2 feeds & admin set kupon promo di web). Sisanya panitia yang bantu distribusi.
 
