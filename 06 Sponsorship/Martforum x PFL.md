@@ -9,11 +9,11 @@
 **Target Utama**: Membangun *brand awareness* dan sentimen positif di komunitas pelajar Indonesia di Tiongkok & gaming Gen Z melalui pendekatan **softselling** yang elegan dan organik.
 
 > [!NOTE]
-> Dokumen ini merupakan acuan induk perjanjian kerja sama & aset dasar PFL. Seluruh brief eksekusi konten mingguan (termasuk jadwal **8 Des** & **12 Des**) sudah digabungkan ke [Brief Martforum Dika dan Audrey.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Desember%202026/Week%202%20(7%20-%2013%20Des%202026)/Brief%20Martforum%20Dika%20dan%20Audrey.md) dan tercatat di [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md).
+> Dokumen ini merupakan acuan induk perjanjian kerja sama & aset dasar PFL. Seluruh brief eksekusi konten mingguan (Tebak Skor PFL - jadwal main menyusul) sudah digabungkan ke [Brief Martforum Dika dan Audrey.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Desember%202026/Week%202%20(7%20-%2013%20Des%202026)/Brief%20Martforum%20Dika%20dan%20Audrey.md) dan tercatat di [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md).
 
 ---
 
-## 📌 Ruang Lingkup & 5 Poin Kesepakatan Resmi
+## 📌 Ruang Lingkup & 4 Poin Kesepakatan Resmi
 
 Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi komunitas medsos yang simpel, serta peluncuran konten kolaborasi khusus:
 
@@ -25,13 +25,14 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
        ┌──────────────────────────────┼──────────────────────────────┐
        │                              │                              │
 [1. Branding Resmi]          [2. Engagement Media Sosial]    [3. Aset Khusus Collab (Softselling)]
- • Logo di Poster PFL         • Voting MVP Simpel @martforum  • 1 Poster Feed/Story (Kebersamaan Pelajar x Mabar)
- • Banner Live Match Stream   • Tebak Skor Simpel di IG       • 1 Video Reels/TikTok (Cinematic Bonding)
+ • Logo di Poster PFL         • Tebak Skor Per Match di IG    • 1 Poster Feed/Story (Kebersamaan Pelajar x Mabar)
+ • Banner Live Match Stream     @martforum (Semi Final,       • 1 Video Reels/TikTok (Cinematic Bonding)
+                                Juara 3, Final)
 ```
 
 ---
 
-## 🔍 Detail Teknis 5 Poin Kerja Sama
+## 🔍 Detail Teknis 4 Poin Kerja Sama
 
 ### 1. Penampilan Logo pada Poster-Poster Resmi PFL
 * **Hak Martforum**: Logo resmi Martforum.id terpasang pada seluruh materi publikasi grafis PFL:
@@ -53,25 +54,17 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
 
 ---
 
-### 3. Voting MVP Simpel di Instagram `@martforum.id`
-* **Konsep**: Pemilihan **Pemain Terbaik (MVP)** mingguan PFL secara simpel di Instagram `@martforum.id`.
-* **Mekanisme (Dibuat Ringkas, Tanpa Ribet)**:
-  1. Martforum (Dika) merilis 1 postingan Feed simpel atau IG Story Polling berisi foto/nama 3-4 pemain pilihan matchday (tanpa tabel statistik rumit).
-  2. Akun resmi PFL (`[Handle IG PFL / PPIT Fun League]`) melakukan *Collab Post* atau repost ke Story.
-  3. **Syarat Voting Audiens**:
-     - Follow `@martforum.id`.
-     - Tulis nama pemain pilihan di kolom komentar atau pilih langsung di polling Story.
-  4. **Apresiasi**:
-     - **Shoutout resmi di IG Story `@martforum.id`** untuk MVP terpilih *(hadiah atau voucher tambahan bersifat opsional jika disetujui Jeremy)*.
-
----
-
-### 4. Kuis Simpel "Tebak Skor / Tim Juara" di Instagram `@martforum.id`
-* **Konsep**: Aktivasi ringan jelang pertandingan PFL untuk meramaikan komentar & Story.
-* **Mekanisme (Dibuat Ringkas)**:
-  1. Martforum mengunggah 1 postingan Feed atau IG Story simpel berisi nama/logo dua tim yang bertanding (tanpa infografis rumit).
-  2. Audiens diajak menebak skor akhir atau memilih tim jagoan di kolom komentar / polling Story.
-  3. **Apresiasi**: **Shoutout pemenang di IG Story `@martforum.id`** *(saldo/voucher opsional hanya jika ada arahan Jeremy)*.
+### 3. Kuis Tebak Skor Per Match di Instagram `@martforum.id`
+* **Konsep**: Aktivasi tebak skor per pertandingan di IG `@martforum.id` untuk 3 match penentuan PFL *(PPIT Fun League)*.
+* **Daftar 3 Match & Hadiah (Total 3 Pemenang = 3x WDP MLBB)**:
+  1. **Match Semi Final**: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
+  2. **Match Penentuan Juara 3**: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
+  3. **Match Final**: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
+* **Mekanisme Simpel**:
+  1. Dika unggah 1 Post Feed atau IG Story simpel berisi nama/logo dua tim yang bertanding.
+  2. Audiens follow `@martforum.id` dan tulis tebakan skor + tim pemenang di kolom komentar / Story *(contoh: `3-1 win Tim A`)*.
+  3. 1 penebak tepat per match mendapatkan **1x WDP MLBB** + pengumuman di IG Story `@martforum.id`.
+* **Jadwal Main**: **Menyusul** *(menunggu konfirmasi jadwal resmi dari Panitia PFL)*.
 
 ---
 
@@ -164,5 +157,4 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 | **Aset Banner Live Match (Lower Third)** | Dika | Panitia PFL | PNG 1920x200 px (Soft Branding) | 🎨 Siap |
 | **Poster Feed Collab** | Dika | Panitia PFL | Feed IG 1080x1350 px + Collab Post | 🎨 Tayang 5 Des |
 | **Video Collab (30s)** | Dika & Audrey *(VO)* | Panitia PFL | Video Vertikal 9:16 + Collab Post | 🎬 Tayang 6 Des |
-| **Post/Story Simpel Voting MVP PFL** | Dika | Panitia PFL | Feed / IG Story Polling Simpel | ⏳ Tayang 8 Des |
-| **Post/Story Simpel Tebak Skor PFL** | Dika | Panitia PFL | Feed / IG Story Polling Simpel | ⏳ Tayang 12 Des |
+| **Post/Story Simpel Tebak Skor PFL (Semi Final, Juara 3, Final)** | Dika | Panitia PFL | 3x Feed / IG Story Simpel (Hadiah 1 WDP/match) | ⏳ Jadwal Main Menyusul |

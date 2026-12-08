@@ -4,7 +4,7 @@
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)** *(plus aset collab PFL pada **Selasa 8 Des** & **Sabtu 12 Des**; seluruh brief eksekusi mingguan sudah digabungkan di file ini)*
+**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)** *(plus aset Tebak Skor PFL - jadwal main menyusul; seluruh brief eksekusi mingguan sudah digabungkan di file ini)*
 
 > [!IMPORTANT]
 > **Aturan Produksi Mulai 7 Desember:**
@@ -37,23 +37,15 @@
      - **Game Lain**: **Weekly Diamond Pass (1x-5x WDP) & Diamond MLBB**, **Free Fire**, **PUBG Mobile**, **Genshin Impact**, **Honor of Kings**.
   3. **Metode Bayar**: *"QRIS • VA Bank (BCA, Mandiri, BNI, BRI, Permata) • E-Wallet"*.
 
-### 3. 🏆 [PFL x MARTFORUM] POST/STORY SIMPEL VOTING MVP MATCHDAY 1 [Selasa, 8 Des 2026]
-* **ID Jadwal**: `MART-20261208-01`
-* **Format**: Single Feed IG / Carousel Simpel (1080 x 1350 px) atau IG Story Polling (`@martforum.id` + collab/repost `[Handle IG PFL / PPIT Fun League]`).
+### 3. 🎯 [PFL x MARTFORUM] TEBAK SKOR PER MATCH (SEMI FINAL, JUARA 3, & FINAL) [Jadwal Menyusul]
+* **ID Jadwal**: `MART-20261212-01` *(slot placeholder di `Jadwal Konten.md`; tanggal final menyusul jadwal resmi Panitia PFL)*.
+* **Format**: Single Feed IG (1080 x 1350 px) atau IG Story simpel per match (`@martforum.id`).
 * **PIC**: **Dika** (desain template simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
 * **Isi Konten**:
-  1. Foto & nama 3-4 kandidat pemain PFL (PPIT Fun League), tanpa tabel statistik rumit.
-  2. Ajakan simpel: follow `@martforum.id` & tulis nama pemain pilihan di komentar / pilih langsung di polling Story.
-  3. Apresiasi: **Shoutout resmi di IG Story `@martforum.id`** untuk MVP terpilih *(hadiah tambahan bersifat opsional jika disetujui Jeremy)*.
-
-### 4. 🎯 [PFL x MARTFORUM] POST/STORY SIMPEL TEBAK SKOR / TIM JUARA PFL [Sabtu, 12 Des 2026]
-* **ID Jadwal**: `MART-20261212-01`
-* **Format**: Single Feed IG (1080 x 1350 px) atau IG Story Polling (`@martforum.id`).
-* **PIC**: **Dika** (desain simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
-* **Isi Konten**:
-  1. Template simpel nama/logo 2 tim yang bertanding di PFL (PPIT Fun League).
-  2. Ajakan simpel tebak skor akhir atau pilih tim jagoan di kolom komentar / polling Story.
-  3. Apresiasi: **Shoutout penebak tepat di IG Story `@martforum.id`** *(saldo/voucher opsional hanya jika ada konfirmasi Jeremy)*.
+  1. Dijalankan untuk **3 match PFL (PPIT Fun League)**: **Semi Final**, **Penentuan Juara 3**, dan **Final**.
+  2. Template simpel nama/logo 2 tim bertanding (tanpa infografis rumit).
+  3. Ajakan simpel: follow `@martforum.id` + komen tebakan skor & tim pemenang *(contoh: `3-1 win Tim A`)*.
+  4. Hadiah: **1 match = 1 pemenang = 1x Weekly Diamond Pass (WDP) MLBB** *(total 3 pemenang = 3x WDP MLBB)* + pengumuman di IG Story `@martforum.id`.
 
 ---
 

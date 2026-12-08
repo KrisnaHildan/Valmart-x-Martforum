@@ -51,7 +51,7 @@
 * **Catatan Libur**: Berhalangan pada **24-27 Desember 2026** (seluruh aset Week 4 selesai sebelum 24 Des; aktif kembali Senin, 28 Des).
 * **Tanggung Jawab**:
   * Mengedit video VO Audrey dengan gaya visual gameplay/UI asli `martforum.id` (tanpa cover maskot jas ungu seragam) dan menampilkan brand recall **`MARTFORUM.ID`** jelas di akhir video.
-  * Mendesain poster promo Martforum, katalog pecahan VP resmi (`475`-`13.050 VP`), poster/banner Loyalty Card sesuai arahan Hildan, serta aset PFL (Voting MVP & Kuis Tebak Skor).
+  * Mendesain poster promo Martforum, katalog pecahan VP resmi (`475`-`13.050 VP`), poster/banner Loyalty Card sesuai arahan Hildan, serta aset PFL (Kuis Tebak Skor Semi Final, Juara 3, & Final).
 
 ---
 
@@ -86,7 +86,7 @@
 | **Strategi, Promo Desember, & Brief Mingguan** | A | R | C | C | C | C | C |
 | **Konten Video Valmart (`@valomart_id`, `@valmart.id`, IG Katalog)** | I | A | I | R | I | I | I |
 | **Konten VO & Desain Martforum (`@martforum.id`)** | I | A | I | I | R | R | I |
-| **Konten Sponsorship PFL (`8 Des` & `12 Des`)** | A | R/A | I | I | R | C | I |
+| **Konten Sponsorship PFL (Tebak Skor - Jadwal Menyusul)** | A | R/A | I | I | R | C | I |
 | **Program Streamer / KOL Affiliate** | A | C | R | I | I | I | I |
 | **Sistem Loyalty Card In-Web `valmart.id`** | A | C | I | I | C | I | R |
 | **Promosi, Poster Medsos, & Banner Web Loyalty Card** | A | R | I | C | R | I | C |
