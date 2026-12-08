@@ -1,5 +1,5 @@
 # Brief Konten Video Valmart - Helmy
-## Week 3: 14 - 20 Desember 2026 (Daily Shop Zonk, Skit Loyalty, & Awareness Cashout #2)
+## Week 3: 14 - 20 Desember 2026 (Daily Shop Zonk, Launch Loyalty Card In-Web, & Awareness Cashout #2)
 
 **Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Handle IG Katalog Valmart - isi setelah akun dibuat]`** & `valmart.id`  
 **Talent / Editor**: Helmy  
@@ -30,22 +30,22 @@
 
 ---
 
-### 🎬 Video 10 - Rabu, 16 Des 2026 [🚓 NYELENEH: POLISI SKIN + REMINDER LOYALTY CARD IN-WEB]
-* **Format**: Komedi Absurd (*Unhinged-to-Convert*, tema badan vektor muka besar ala Upin Ipin) + Reminder Loyalty Card In-Web.
-* **Durasi**: 24 - 30 detik.
-* **Angle**: Helmy "diinterogasi" Polisi Skin karena hampir tiap minggu gonta-ganti koleksi mewah, lalu mengaku pakai jurus **Loyalty Card In-Web di `valmart.id`** (`5x` Free Kode C 12 jam, `10x` Free Kode B 12 jam).
-* *[Catatan Internal: Tunggu konfirmasi teknis final dari Devlin (PIC Web) sebelum tayang.]*
+### 🎬 Video 10 - Rabu, 16 Des 2026 [🎫 LOYALTY CARD IN-WEB VALMART: 5x FREE KODE C, 10x FREE KODE B]
+* **Format**: POV Pelanggan Setia / Launch Program **Loyalty Card In-Web `valmart.id`** (gaya visual badan vektor + muka besar ala Upin Ipin).
+* **Durasi**: 22 - 28 detik.
+* **Angle**: Anak tongkrongan yang sering mabar pakai koleksi Valmart akhir pekan sekarang makin untung karena ada **Loyalty Card langsung di website `valmart.id`**: kumpulin **5x** dapat **Free Kode C (12 jam)**, dan **10x** dapat **Free Kode B (12 jam)**.
+* *[Catatan Internal: Digeser dari 9 Des. Pastikan fitur web dari Devlin sudah live dan mekanisme tracking/klaim sudah final sebelum video naik.]*
 * **Visual**:
-  * 0-5s: Karakter badan vektor muka Helmy segede Upin Ipin duduk di ruangan gelap kena sorot lampu meja interogasi + kabel mouse dililit ke tangan (bukan brosur harga!).
-  * 5-16s: Suara "detektif": *"Ngaku! Kenapa tiap minggu akun lu gonta-ganti Kuronami sama Champions terus?!"*.
-  * 16-26s: Helmy cengengesan nunjukin halaman **Loyalty Card In-Web di `valmart.id`** (`5x -> Kode C 12 jam`, `10x -> Kode B 12 jam`).
+  * 0-6s: Pembuka karakter badan vektor + muka Helmy segede Upin Ipin lagi main pakai skin sultan (Kuronami / Champions) sambil senyum ke kamera.
+  * 6-17s: Rekaman UI **Loyalty Card In-Web di `valmart.id`** (**5x -> Free Kode C 12 Jam** | **10x -> Free Kode B 12 Jam**).
+  * 17-25s: Arahkan cek langsung ke `valmart.id` + kontak WA resmi di bio.
 * **Text on Screen (TOS)**:
-  * "Diinterogasi Polisi Skin gara-gara tiap minggu ganti koleksi"
-  * "Rahasianya: Loyalty Card In-Web valmart.id (5x Kode C 12j | 10x Kode B 12j)"
+  * "Yang sering mabar pakai koleksi Valmart wajib tahu fitur web ini!"
+  * "Loyalty Card In-Web valmart.id: 5x = Free Kode C (12 Jam) | 10x = Free Kode B (12 Jam)"
 * **Audio / Script (Helmy)**:
-  > *"Ngaku kamu! Kenapa tiap minggu lobi kamu gonta-ganti Kuronami, Reaver, sampai Arcane terus?! Santai pak detektif, gak aneh-aneh kok! Gua emang langganan main lewat katalog Valmart, terus sekarang udah ada Loyalty Card langsung di website valmart dot id: lima kali transaksi dapet bonus gratis Kode C dua belas jam, sepuluh kali dapet Kode B dua belas jam! Yang mau mabar irit tapi tetep gaya, cek aja langsung di valmart dot id!"*
-* **Sound / SFX**: Sirene pelan -> Gebrakan meja -> Beat komedi.
-* **Caption**: *"Yang kepo cara dapet bonus Kode C & Kode B 12 jam lewat Loyalty Card In-Web Valmart, langsung cek website valmart.id!"*
+  > *"Buat kalian yang langganan pinjam koleksi di Valmart tiap malam minggu atau push rank bareng squad, jangan sampai kelewatan Loyalty Card langsung di website valmart dot id! Setiap lima kali transaksi, kalian bisa dapet bonus gratis pakai Kode C selama dua belas jam. Dan kalau udah tembus sepuluh kali, dapet bonus Kode B selama dua belas jam! Makin sering mabar, makin banyak bonusnya. Cek progres dan detailnya langsung di valmart dot id!"*
+* **Sound / SFX**: Suara stempel / *ding* -> Gameplay highlight finisher -> Lo-fi chill.
+* **Caption**: *"Mabar rutin sekarang makin untung pakai Loyalty Card langsung di website valmart.id: 5x dapat Kode C 12 jam, 10x dapat Kode B 12 jam! Info lengkap cek valmart.id."*
 
 ---
 
@@ -71,6 +71,7 @@
 * **Format**: POV Liburan Akhir Tahun + Ajakan Live Mabar Sabtu Malam.
 * **Durasi**: 20 - 25 detik.
 * **Angle**: Awal liburan sekolah/kampus! Waktunya push rank bareng squad dan merapat ke Live TikTok jam 20.00 WIB. Sekalian ingatkan bonus sewa gratis bisa didapatkan lewat top up VP >200rb di `@martforum.id` atau langsung pilih stok di IG Katalog Valmart.
+* *[Catatan Lapangan: Jika Helmy batal Live TikTok jam 20.00 WIB Sabtu ini, potong kalimat ajakan Live dan arahkan CTA ke `valmart.id` / IG Katalog.]*
 * **Visual**:
   * 0-5s: Helmy lempar tas/buku ke kasur, langsung nyalain PC: *"Resmi libur! Saatnya push rank!"*.
   * 5-15s: Klip *ace* / *clutch* dengan skin Vandal & Phantom favorit (Kuronami, Prime 3.0, Champions).

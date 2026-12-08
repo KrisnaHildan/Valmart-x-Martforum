@@ -109,7 +109,7 @@
 | VAL-20261208-01 | 2026-12-08 | Valmart | Helmy (Video) | Video #5: Meme Teman Discord Minta Drop Skin + Info IG Katalog Baru Valmart | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261208-01 | 2026-12-08 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Carousel Official MVP Voting Matchday 1 (@martforum.id) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261209-01 | 2026-12-09 | Martforum | Audrey (VO) | VO #4: Edukasi Keamanan Riot ID (Tanpa Password) + Bonus Sewa VP | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
-| VAL-20261209-02 | 2026-12-09 | Valmart | Helmy (Video) | Video #6: Loyalty Card Valmart (5x Free Kode C 12 Jam, 10x Free Kode B 12 Jam) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
+| VAL-20261209-02 | 2026-12-09 | Valmart | Helmy (Video) | Video #6: Edukasi Aman - Waspada Akun Tiruan & Verifikasi Jalur Resmi Valmart | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
 | VAL-20261210-01 | 2026-12-10 | Valmart | Helmy (Video) | Video #7: Awareness Cashout #1 - Pensiun Mabar? Lepas Koleksi Aman ke Valmart | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261211-01 | 2026-12-11 | Martforum | Dika (Editor & Desain) | Poster Katalog Pecahan VP Resmi (Bonus Sewa) & Multi-Game 24 Jam martforum.id | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261211-02 | 2026-12-11 | Martforum | Audrey (VO) | VO #5: Persiapan Weekend - Bundle Prime 3.0 (Masuk Tier >500k Kode B 6 Jam) & WDP MLBB | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
@@ -118,7 +118,7 @@
 | MART-20261214-01 | 2026-12-14 | Martforum | Audrey (VO) | VO #6: Meme Ekspektasi vs Realita Buka Daily Shop (+ Pengingat Bonus 2.050 VP) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261215-01 | 2026-12-15 | Valmart | Helmy (Video) | Video #9: Meme Daily Shop Zonk? Cek Stok Ready di IG Katalog Valmart | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261216-01 | 2026-12-16 | Martforum | Audrey (VO) | VO #7: Trik Pilih Pecahan VP Resmi & Cara Dapat Bonus Sewa Valmart | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
-| VAL-20261216-02 | 2026-12-16 | Valmart | Helmy (Video) | Video #10: Skit Nyeleneh "Polisi Skin" + Reminder Loyalty Card (5x / 10x) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
+| VAL-20261216-02 | 2026-12-16 | Valmart | Helmy (Video) | Video #10: Launch Loyalty Card In-Web Valmart (5x Free Kode C 12 Jam, 10x Free Kode B 12 Jam) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | VAL-20261217-01 | 2026-12-17 | Valmart | Helmy (Video) | Video #11: Awareness Cashout #2 - Butuh Dana Akhir Tahun / Pensiun Mabar Aman | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261218-01 | 2026-12-18 | Martforum | Audrey (VO) | VO #8: Meme Kelakuan Anak Discord Awal Liburan (Otomatis 24 Jam) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261219-01 | 2026-12-19 | Valmart | Helmy (Video) | Video #12: POV Liburan Sekolah - Begadang Push Rank + IG Katalog & Live TikTok | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
@@ -127,8 +127,8 @@
 | VAL-20261222-02 | 2026-12-22 | Valmart | Helmy (Video) | Video #13: Meme Sekte Skin Musim Dingin (Snowfall 2.0 vs Cryostasis vs Kuronami Putih) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261223-01 | 2026-12-23 | Martforum | Dika (Editor & Desain) | Poster Holiday Mabar Rush & Bonus Sewa VP (Selesai Sebelum Libur Dika 24-27 Des) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261223-02 | 2026-12-23 | Martforum | Audrey (VO) | VO #11: Edukasi Legalitas - Ciri Isi Saldo Aman & Anti-Minus | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
-| VAL-20261223-03 | 2026-12-23 | Valmart | Helmy (Video) | Video #14: Edukasi Aman - Waspada Akun Tiruan & Verifikasi Jalur Resmi Valmart | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
-| VAL-20261224-01 | 2026-12-24 | Valmart | Helmy (Video) | Video #15: Meme Malam Libur ("Katanya 1 Game Doang") + Reminder Loyalty Card | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
+| VAL-20261223-03 | 2026-12-23 | Valmart | Helmy (Video) | Video #14: Skit Nyeleneh "Polisi Skin" + Reminder Loyalty Card In-Web (5x / 10x) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
+| VAL-20261224-01 | 2026-12-24 | Valmart | Helmy (Video) | Video #15: Meme Malam Libur ("Katanya 1 Game Doang") + Bonus Sewa VP Martforum | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
 | VAL-20261226-01 | 2026-12-26 | Valmart | Helmy (Video) | Video #16: Showcase Long Weekend + Live Mabar Malam Minggu | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261228-01 | 2026-12-28 | Martforum | Audrey (VO) | VO #12: Payday Akhir Tahun - Amankan Skin & Klaim Bonus Sewa VP Sebelum 2027 | Desember 2026/Week 5 (28 - 31 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261229-01 | 2026-12-29 | Valmart | Helmy (Video) | Video #17: Meme Resolusi Rank 2027 vs Realita Aim Sepanjang 2026 | Desember 2026/Week 5 (28 - 31 Des 2026)/Brief Valmart Helmy.md |

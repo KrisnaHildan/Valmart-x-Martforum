@@ -28,40 +28,40 @@
 
 ---
 
-### 🎬 Video 14 - Rabu, 23 Des 2026 [🛡️ EDUKASI: WASPADA AKUN TIRUAN & VERIFIKASI JALUR RESMI VALMART]
-* **Format**: Edukasi Keamanan Gamer (Bebas Kata Pemicu Ban).
-* **Durasi**: 22 - 28 detik.
-* **Angle**: Menjelang libur Natal & Tahun Baru banyak akun tiruan di medsos. Tegaskan daftar kanal resmi Valmart (**`valmart.id`**, **WA admin `+62 831-7136-8721`**, **TikTok `@valmart.id`**, **IG Utama `@valomart_id`**, dan **IG Katalog resmi `[Handle IG Katalog Valmart]`**) serta ciri koleksi aman tangan pertama.
+### 🎬 Video 14 - Rabu, 23 Des 2026 [🚓 NYELENEH: POLISI SKIN + REMINDER LOYALTY CARD IN-WEB]
+* **Format**: Komedi Absurd (*Unhinged-to-Convert*, tema badan vektor muka besar ala Upin Ipin) + Reminder Loyalty Card In-Web.
+* **Durasi**: 24 - 30 detik.
+* **Angle**: Helmy "diinterogasi" Polisi Skin karena hampir tiap minggu gonta-ganti koleksi mewah, lalu mengaku pakai jurus **Loyalty Card In-Web di `valmart.id`** (`5x` Free Kode C 12 jam, `10x` Free Kode B 12 jam).
+* *[Catatan Internal: Pastikan fitur web dari Devlin (PIC Web) sudah aktif dan mekanisme klaim final sebelum tayang.]*
 * **Visual**:
-  * 0-6s: Helmy menghadap kamera memberi peringatan tentang akun tiruan (*impersonator*) di media sosial.
-  * 6-16s: Checklist 3 ciri aman di layar: (1) Website resmi `valmart.id`, (2) WA admin resmi chat-only di bio, (3) Data tangan pertama lengkap.
-  * 16-24s: Tampilkan daftar akun resmi Valmart di layar dengan rapi.
+  * 0-5s: Karakter badan vektor muka Helmy segede Upin Ipin duduk di ruangan gelap kena sorot lampu meja interogasi + kabel mouse dililit ke tangan (bukan brosur harga!).
+  * 5-16s: Suara "detektif": *"Ngaku! Kenapa tiap minggu akun lu gonta-ganti Kuronami sama Champions terus?!"*.
+  * 16-26s: Helmy cengengesan nunjukin halaman **Loyalty Card In-Web di `valmart.id`** (`5x -> Kode C 12 jam`, `10x -> Kode B 12 jam`).
 * **Text on Screen (TOS)**:
-  * "Akhir tahun makin banyak akun tiruan berkeliaran!"
-  * "Pastikan cek jalur resmi: valmart.id & WA admin di bio"
+  * "Diinterogasi Polisi Skin gara-gara tiap minggu ganti koleksi"
+  * "Rahasianya: Loyalty Card In-Web valmart.id (5x Kode C 12j | 10x Kode B 12j)"
 * **Audio / Script (Helmy)**:
-  > *"Makin dekat akhir tahun, makin banyak modus penipuan mengatasnamakan toko game lewat DM! Biar kalian gak salah alamat, selalu pastikan tiga hal: pertama, cuma order lewat website valmart dot id dan WhatsApp resmi admin yang ada di bio; kedua, pastikan informasi akun tangan pertamanya jelas; dan ketiga, simpan akun resmi kita baik-baik. Main aman itu wajib, cek jalur resmi kita di profil!"*
-* **Sound / SFX**: Sound peringatan halus -> SFX centang verifikasi -> Musik latar tenang.
-* **Caption**: *"Jangan mudah percaya DM mencurigakan! Akun resmi Valmart cuma @valomart_id (IG Utama), [Handle IG Katalog Valmart] (IG Katalog), @valmart.id (TikTok), & valmart.id."*
+  > *"Ngaku kamu! Kenapa tiap minggu lobi kamu gonta-ganti Kuronami, Reaver, sampai Arcane terus?! Santai pak detektif, gak aneh-aneh kok! Gua emang langganan main lewat katalog Valmart, terus sekarang udah ada Loyalty Card langsung di website valmart dot id: lima kali transaksi dapet bonus gratis Kode C dua belas jam, sepuluh kali dapet Kode B dua belas jam! Yang mau mabar irit tapi tetep gaya, cek aja langsung di valmart dot id!"*
+* **Sound / SFX**: Sirene pelan -> Gebrakan meja -> Beat komedi.
+* **Caption**: *"Yang kepo cara dapet bonus Kode C & Kode B 12 jam lewat Loyalty Card In-Web Valmart, langsung cek website valmart.id!"*
 
 ---
 
-### 🎬 Video 15 - Kamis, 24 Des 2026 [🌙 MEME MALAM LIBUR + REMINDER LOYALTY CARD IN-WEB]
-* **Format**: Skit Komedi Relatable Tongkrongan (gaya badan vektor muka besar ala Upin Ipin + meme) + Reminder Loyalty Card In-Web.
+### 🎬 Video 15 - Kamis, 24 Des 2026 [🌙 MEME MALAM LIBUR + BONUS SEWA VP MARTFORUM]
+* **Format**: Skit Komedi Relatable Tongkrongan (gaya badan vektor muka besar ala Upin Ipin + meme) + Pengingat Bonus Sewa VP.
 * **Durasi**: 22 - 26 detik.
-* **Angle**: Malam libur panjang, bilang mau main *"satu match aja"*, tahu-tahu subuh masih *queue* ngejar satu kemenangan. Ingatkan sekalian buat yang sering begadang pakai koleksi Valmart: transaksi ke-5 dapat Free Kode C 12 jam dan ke-10 dapat Free Kode B 12 jam lewat **Loyalty Card In-Web di `valmart.id`**.
-* *[Catatan Internal: Tunggu konfirmasi teknis final dari Devlin (PIC Web) sebelum tayang.]*
+* **Angle**: Malam libur panjang, bilang mau main *"satu match aja"*, tahu-tahu subuh masih *queue* ngejar satu kemenangan. Ingatkan sekalian buat yang mau mabar begadang pakai koleksi Valmart: cek stok ready di `valmart.id`, atau kalau lagi isi VP di `@martforum.id` (`>200rb` dapat Kode C 3 jam, `>500rb` dapat Kode B 6 jam, `>=1jt` dapat Kode A 1 hari), langsung klaim bonus sewanya!
 * **Visual**:
   * 0-5s: Jam menunjukkan `22:00 WIB`, karakter badan vektor muka Helmy ngomong ke mic: *"Guys, satu match aja ya!"*.
   * 5-14s: Lompat ke `03:45 WIB`, lampu mati, karakter masih di depan layar ngejar 1 *win* dengan sisipan meme ngantuk.
-  * 14-23s: Punchline + tampilan UI **Loyalty Card In-Web `valmart.id` (5x Kode C 12j | 10x Kode B 12j)**.
+  * 14-23s: Punchline + tampilan daftar stok `valmart.id` & info 3 tier **Bonus Sewa VP dari `martforum.id`** (`>200rb` Kode C 3j | `>500rb` Kode B 6j | `>=1jt` Kode A 1 hari).
 * **Text on Screen (TOS)**:
   * "Kalimat paling bohong pas malam libur: '1 game terakhir terus tidur'"
-  * "Sering begadang mabar? Cek Loyalty Card In-Web valmart.id: 5x Kode C 12j | 10x Kode B 12j"
+  * "Mabar malam libur? Cek stok valmart.id atau klaim Bonus Sewa VP martforum.id!"
 * **Audio / Script (Helmy)**:
-  > *"Kebohongan terbesar anak Valorant pas malam libur itu bilang: 'satu match aja terus tidur!' Padahal kalau kalah penasaran, kalau menang malah lanjut terus sampai subuh! Buat kalian yang langganan pinjam koleksi Valmart tiap malam libur, jangan lupa cek Loyalty Card langsung di website valmart dot id: lima kali dapat gratis Kode C dua belas jam, sepuluh kali dapat Kode B dua belas jam! Cek progresnya di valmart dot id!"*
+  > *"Kebohongan terbesar anak Valorant pas malam libur itu bilang: 'satu match aja terus tidur!' Padahal kalau kalah penasaran, kalau menang malah lanjut terus sampai subuh! Biar mabar malam libur lu makin seru, langsung cek stok ready di valmart dot id. Apalagi kalau kalian lagi isi VP di Martforum di atas dua ratus ribu, lima ratus ribu, sampai sejuta, langsung dapet bonus gratis sewa di Valmart! Cek detailnya di valmart dot id dan martforum dot id!"*
 * **Sound / SFX**: Detik jam cepat -> Ayam berkokok -> Beat komedi santai.
-* **Caption**: *"Tag temen mabar lu yang paling sering bohong bilang 'last game'! Kumpulin Loyalty Card langsung di website valmart.id: 5x free Kode C 12 jam, 10x free Kode B 12 jam."*
+* **Caption**: *"Tag temen mabar lu yang paling sering bohong bilang 'last game'! Cek stok ready di valmart.id atau dapetin bonus sewa gratis lewat top up VP di @martforum.id (>200rb Kode C 3j | >500rb Kode B 6j | >=1jt Kode A 1 hari)."*
 
 ---
 
@@ -69,6 +69,7 @@
 * **Format**: Showcase Finisher + Undangan Live Mabar Sabtu Malam.
 * **Durasi**: 20 - 25 detik.
 * **Angle**: Isi long weekend setelah Natal dengan mabar seru di Live TikTok jam 20.00 WIB, sekaligus arahkan penonton ke IG Katalog & promo bonus sewa dari `@martforum.id`.
+* *[Catatan Lapangan: Jika Helmy batal Live TikTok jam 20.00 WIB Sabtu ini, potong kalimat ajakan Live dan arahkan CTA ke `valmart.id` / IG Katalog.]*
 * **Visual**:
   * 0-6s: Klip *ace* / *multikill* bersih dengan animasi finisher bervariasi (Kuronami, Prime 3.0, Champions).
   * 6-15s: Tampilan menu lobi siap *queue* bareng penonton.

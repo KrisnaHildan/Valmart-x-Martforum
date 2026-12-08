@@ -1,5 +1,5 @@
 # Brief Konten Video Valmart - Helmy
-## Week 2: 7 - 13 Desember 2026 (IG Katalog, Loyalty Card, & Awareness Cashout #1)
+## Week 2: 7 - 13 Desember 2026 (IG Katalog, Edukasi Aman, & Awareness Cashout #1)
 
 **Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Handle IG Katalog Valmart - isi setelah akun dibuat]`** & `valmart.id`  
 **Talent / Editor**: Helmy  
@@ -17,6 +17,7 @@
 * **Format**: Skit Relatable Lobi Discord.
 * **Durasi**: 22 - 26 detik.
 * **Angle**: Temen tongkrongan yang tiap *buy phase* jongkok minta drop skin Kuronami/Prime, padahal pas barrier terbuka langsung tumbang. Di penutup, kenalkan kalau stok skin rapi sekarang dipisah ke **IG Katalog baru Valmart** & `valmart.id`.
+* *[Catatan Lapangan: Jika akun IG Katalog baru belum live hari ini, cukup arahkan CTA di script & caption ke `valmart.id` saja tanpa menyebut IG Katalog.]*
 * **Visual**:
   * 0-5s: Buy phase di map Ascent/Haven. Temen jongkok berulang kali sambil tembak lantai minta drop Vandal.
   * 5-14s: Helmy lempar senjatanya, 5 detik kemudian si temen tumbang kena Operator lawan.
@@ -31,22 +32,22 @@
 
 ---
 
-### 🎬 Video 6 - Rabu, 9 Des 2026 [🎫 LOYALTY CARD IN-WEB VALMART: 5x FREE KODE C, 10x FREE KODE B]
-* **Format**: POV Pelanggan Setia / Edukasi Program **Loyalty Card In-Web `valmart.id`**.
+### 🎬 Video 6 - Rabu, 9 Des 2026 [🛡️ EDUKASI: WASPADA AKUN TIRUAN & VERIFIKASI JALUR RESMI VALMART]
+* **Format**: Edukasi Keamanan Gamer (Bebas Kata Pemicu Ban, gaya visual badan vektor + muka besar ala Upin Ipin).
 * **Durasi**: 22 - 28 detik.
-* **Angle**: Anak tongkrongan yang sering mabar pakai koleksi Valmart akhir pekan sekarang makin untung karena ada **Loyalty Card langsung di website `valmart.id`**: kumpulin **5x** dapat **Free Kode C (12 jam)**, dan **10x** dapat **Free Kode B (12 jam)**.
-* *[Catatan Internal: Tunggu konfirmasi teknis final dari Devlin (PIC Web) soal basis tracking akun/WA dan mekanisme klaim sebelum materi naik.]*
+* **Angle**: Banyak akun tiruan beredar di medsos mengatasnamakan toko game. Tegaskan daftar kanal resmi Valmart (**`valmart.id`**, **WA admin `+62 831-7136-8721`**, **TikTok `@valmart.id`**, **IG Utama `@valomart_id`**, dan **IG Katalog resmi `[Handle IG Katalog Valmart]`**) serta ciri koleksi aman tangan pertama.
+* *[Catatan Lapangan: Penyebutan IG Katalog di daftar akun resmi bersifat opsional; lewati jika akun IG Katalog belum live saat Video 6 tayang.]*
 * **Visual**:
-  * 0-6s: Pembuka karakter badan vektor + muka Helmy segede Upin Ipin lagi main pakai skin sultan (Kuronami / Champions) sambil senyum ke kamera.
-  * 6-17s: Rekaman UI **Loyalty Card In-Web di `valmart.id`** (**5x -> Free Kode C 12 Jam** | **10x -> Free Kode B 12 Jam**).
-  * 17-25s: Arahkan cek langsung ke `valmart.id` + kontak WA resmi di bio.
+  * 0-6s: Karakter badan vektor + muka Helmy segede Upin Ipin memberi peringatan tentang akun tiruan (*impersonator*) di media sosial.
+  * 6-16s: Checklist 3 ciri aman di layar: (1) Website resmi `valmart.id`, (2) WA admin resmi chat-only di bio, (3) Data tangan pertama lengkap.
+  * 16-24s: Tampilkan daftar akun resmi Valmart di layar dengan rapi.
 * **Text on Screen (TOS)**:
-  * "Yang sering mabar pakai koleksi Valmart wajib tahu fitur web ini!"
-  * "Loyalty Card In-Web valmart.id: 5x = Free Kode C (12 Jam) | 10x = Free Kode B (12 Jam)"
+  * "Hati-hati banyak akun tiruan berkeliaran di medsos!"
+  * "Pastikan cek jalur resmi: valmart.id & WA admin di bio"
 * **Audio / Script (Helmy)**:
-  > *"Buat kalian yang langganan pinjam koleksi di Valmart tiap malam minggu atau push rank bareng squad, jangan sampai kelewatan Loyalty Card langsung di website valmart dot id! Setiap lima kali transaksi, kalian bisa dapet bonus gratis pakai Kode C selama dua belas jam. Dan kalau udah tembus sepuluh kali, dapet bonus Kode B selama dua belas jam! Makin sering mabar, makin banyak bonusnya. Cek progres dan detailnya langsung di valmart dot id!"*
-* **Sound / SFX**: Suara stempel / *ding* -> Gameplay highlight finisher -> Lo-fi chill.
-* **Caption**: *"Mabar rutin sekarang makin untung pakai Loyalty Card langsung di website valmart.id: 5x dapat Kode C 12 jam, 10x dapat Kode B 12 jam! Info lengkap cek valmart.id."*
+  > *"Makin banyak modus penipuan mengatasnamakan toko game lewat DM! Biar kalian gak salah alamat, selalu pastikan tiga hal: pertama, cuma order lewat website valmart dot id dan WhatsApp resmi admin yang ada di bio; kedua, pastikan informasi akun tangan pertamanya jelas; dan ketiga, simpan akun resmi kita baik-baik. Main aman itu wajib, cek jalur resmi kita di profil!"*
+* **Sound / SFX**: Sound peringatan halus -> SFX centang verifikasi -> Musik latar tenang.
+* **Caption**: *"Jangan mudah percaya DM mencurigakan! Akun resmi Valmart cuma @valomart_id (IG Utama), [Handle IG Katalog Valmart] (IG Katalog), @valmart.id (TikTok), & valmart.id."*
 
 ---
 
@@ -72,6 +73,7 @@
 * **Format**: Montase Finisher Cepat + Ajakan Live TikTok Malam Ini.
 * **Durasi**: 20 - 25 detik.
 * **Angle**: Pamer 5 animasi finisher favorit komunitas sambil ajak penonton request skin di Live TikTok jam 20.00 WIB dan cek stok tersedia di IG Katalog baru.
+* *[Catatan Lapangan: Jika Helmy batal Live TikTok jam 20.00 WIB Sabtu ini, potong kalimat ajakan Live di script/TOS/caption dan fokuskan CTA ke `valmart.id` / IG Katalog.]*
 * **Visual**:
   * 0-7s: Montase cepat 5 finisher (Kuronami, Reaver, Champions, Primordium, Araxys).
   * 7-15s: Lobi party 5 orang + cuplikan singkat Prime 3.0 terbaru.

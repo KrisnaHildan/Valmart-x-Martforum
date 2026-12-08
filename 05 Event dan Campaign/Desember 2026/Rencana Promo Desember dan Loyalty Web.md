@@ -46,6 +46,7 @@ Sesuai arahan koordinator, promo musiman Desember difokuskan hanya pada **3 mome
 * **Penanggung Jawab Sistem Web**: **Devlin**
 * **Penanggung Jawab Promosi, Konsep Poster & Banner Web**: **Hildan**
 * **Eksekusi Desain Grafis**: **Dika** | **Eksekusi Konten Video**: **Helmy**
+* **Target Tayang Konten Launch Pertama**: **Rabu, 16 Desember 2026** *(digeser dari 9 Des; target sistem web Devlin + banner/poster siap maksimal 14-15 Des)*
 
 ### A. Hadiah Resmi yang Sudah Disahkan
 * **5x Sewa** -> **Free Sewa Akun Kode C (12 jam)**
