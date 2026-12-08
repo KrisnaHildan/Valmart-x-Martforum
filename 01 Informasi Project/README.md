@@ -41,7 +41,7 @@ Workspace strategi digital marketing untuk dua brand di bawah supervisi Jeremy:
 ├── 06 Sponsorship/
 │   ├── README.md                          # Master hub sponsorship & aktivasi komunitas
 │   ├── Martforum x COPA.md                # Kemitraan COPA PPI Tiongkok (Terjadwal 2027)
-│   ├── Martforum x PFL.md                 # Blueprint kemitraan Pro Futsal League (PFL)
+│   ├── Martforum x PFL.md                 # Blueprint kemitraan PPIT Fun League (PFL)
 │   └── Script Video Sponsorship PFL.md    # Script produksi video PFL dari footage mentahan
 ├── 07 Internal Tools/
 │   └── Creative Tracker/                  # Sistem Google Sheets + Apps Script sinkronisasi GitHub

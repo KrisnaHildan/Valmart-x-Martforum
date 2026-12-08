@@ -1,6 +1,6 @@
 # Script Konten Video Sponsorship PFL (Dari Footage Mentahan)
 **Sumber Footage:** [Folder Google Drive `pfl video`](https://drive.google.com/drive/folders/1S8vnY17bYZoDV08y3OQHnEAFjUzylBo4) (10 klip vertikal `720x1280`, 30 fps)  
-**Brand Utama:** Martforum.id (`@martforum.id`) — Official Partner PFL  
+**Brand Utama:** Martforum.id (`@martforum.id`) - Official Partner PFL *(PPIT Fun League)*  
 **Format:** Video Vertikal 9:16 (Instagram Reels & TikTok Collab)  
 **Durasi Target:** 35 – 40 detik  
 **PIC Eksekusi:** Dika (Video Editor) & Audrey (Voice Over) *(ad interim pengganti Jonathan)*  
@@ -10,9 +10,9 @@
 ## ⚠️ Catatan Produksi Footage (Untuk Tim Editor & VO)
 
 1. **Konteks Footage:**  
-   Seluruh 10 klip mentahan berisi alur *lifestyle* mahasiswa/anak kos (pulang malam ke asrama -> ngoding di laptop -> capek lalu ajak mabar **Mobile Legends** berempat -> *Victory* -> buka **`martforum.id`** untuk top-up Mobile Legends & Weekly Diamond Pass). Belum ada klip pertandingan futsal di folder ini.
+   Seluruh 10 klip mentahan berisi alur *lifestyle* mahasiswa/anak kos (pulang malam ke asrama -> ngoding di laptop -> capek lalu ajak mabar **Mobile Legends** berempat -> *Victory* -> buka **`martforum.id`** untuk top-up Mobile Legends & Weekly Diamond Pass). Belum ada klip pertandingan PFL di folder ini.
 2. **Jembatan Branding PFL x Martforum:**  
-   Karena visual mentahannya murni *gaming lifestyle*, identitas **Official Partner PFL** wajib diperkuat lewat **badge/watermark `PFL x MARTFORUM.ID`** di pojok atas, kalimat jembatan di VO, serta **motion bumper penutup** `PFL x MARTFORUM.ID`. Jika nanti ada tambahan 1–2 klip lapangan dari tim PFL, bisa langsung diselipkan di opening atau detik `00:16`.
+   Karena visual mentahannya murni *gaming lifestyle*, identitas **Official Partner PFL** wajib diperkuat lewat **badge/watermark `PFL x MARTFORUM.ID`** di pojok atas, kalimat jembatan di VO, serta **motion bumper penutup** `PFL x MARTFORUM.ID`. Jika nanti ada tambahan 1-2 klip pertandingan dari panitia PFL, bisa langsung diselipkan di opening atau detik `00:16`.
 3. **Pengolahan Audio Mentahan:**  
    Audio asli di beberapa klip berisi obrolan ambient dan suara klik keyboard. Gunakan audio asli hanya sebagai aksen di momen natural (seperti kalimat *"Ah, capek. Main lah"* dan sorakan *"Victory!"*), lalu timpa dengan **Voice Over (VO) utama + BGM lo-fi / upbeat** agar alur cerita terasa rapi.
 
@@ -49,7 +49,7 @@
 | **00:16 – 00:20** | **K6** (`ec99a0...`) -> **K8** (`2cc45b...`)<br>*2 dtk + 2 dtk* | Ekspresi senyum fokus main iPad, *cut* ke layar *push* base di MLBB. | `Mau di lapangan atau di Land of Dawn, kekompakan nomor satu.` | 🎙️ **VO:** *"Mau adu taktik di lapangan bareng PFL, atau gas war di Land of Dawn, rasanya selalu beda kalau udah kompak."* |
 | **00:20 – 00:25** | **K9** (`059ceb...`)<br>*Ambil detik 00:05 – 00:12* | Detik-detik base pecah hingga logo **VICTORY!** penuh di layar. | `VICTORY! 🔥` | 🔊 **Audio Asli:** Sorakan *"End end end... Victoryyy!"* + SFX hit/win.<br>🎙️ **VO:** *(Masuk setelah "Victory")* *"Apalagi pas berhasil nutup malam dengan Victory bareng kayak gini."* |
 | **00:25 – 00:34** | **K10** (`b79bba...`)<br>*Ambil detik 00:00 – 00:14 (speed-up 1.3x di bagian scroll)* | Lobi game -> jari *swipe* langsung buka `martforum.id` -> klik **Mobile Legends (ID)** -> tampil pilihan Diamond & Weekly Diamond Pass. | `Proses Otomatis • Tanpa Biaya Tersembunyi` *(panah halus ke layar)* | 🎙️ **VO:** *"Biar momen mabar makin seru dan skin tetep on point, urusan isi amunisi game tinggal buka Martforum.id. Prosesnya otomatis, harga transparan, gak pakai drama."* |
-| **00:34 – 00:38** | **Motion Graphic Closing**<br>*(Aset Dika)* | Layar *fade* elegan ke latar gelap berlogo **`PFL x MARTFORUM.ID`** (Official Partner PFL 2026) + alamat web `martforum.id`. | **PFL x MARTFORUM.ID**<br>*Official Partner Pro Futsal League*<br>`martforum.id` | 🔊 **SFX:** Sound *whoosh* + *bell* penutup.<br>🎙️ **VO:** *"Martforum.id, bangga mendukung Pro Futsal League dan setiap momen mabar kalian."* |
+| **00:34 – 00:38** | **Motion Graphic Closing**<br>*(Aset Dika)* | Layar *fade* elegan ke latar gelap berlogo **`PFL x MARTFORUM.ID`** (Official Partner PFL 2026) + alamat web `martforum.id`. | **PFL x MARTFORUM.ID**<br>*Official Partner PPIT Fun League*<br>`martforum.id` | 🔊 **SFX:** Sound *whoosh* + *bell* penutup.<br>🎙️ **VO:** *"Martforum.id, bangga mendukung PPIT Fun League dan setiap momen mabar kalian."* |
 
 ---
 
@@ -61,17 +61,17 @@ Jika ingin versi yang lebih *punchy* di 3 detik pertama (khusus TikTok `@martfor
 
 ---
 
-## 📱 Draft Caption Collab Post (`@martforum.id` x `@pflindonesia`)
+## 📱 Draft Caption Collab Post (`@martforum.id` x `[Handle IG PFL / PPIT Fun League]`)
 
-> Seharian sibuk sama aktivitas dan kerjaan? Cara paling simpel buat nge-charge energi ya kumpul bareng teman satu tim—mau di atas lapangan maupun di layar game. ⚽🎮
+> Seharian sibuk sama aktivitas dan kerjaan? Cara paling simpel buat nge-charge energi ya kumpul bareng teman satu tim - mau di arena pertandingan maupun di layar game. ⚽🎮
 >
-> Dari peluit pertandingan sampai momen *Victory* di malam hari, **Martforum.id** bangga hadir sebagai **Official Partner Pro Futsal League (PFL)** untuk menemani keseruan kalian.
+> Dari peluit pertandingan sampai momen *Victory* di malam hari, **Martforum.id** bangga hadir sebagai **Official Partner PPIT Fun League (PFL)** untuk menemani keseruan kalian.
 >
-> Urusan isi amunisi game kapan saja? Tinggal meluncur ke `martforum.id` — proses otomatis 24 jam, praktis, dan transparan!
+> Urusan isi amunisi game kapan saja? Tinggal meluncur ke `martforum.id` - proses otomatis 24 jam, praktis, dan transparan!
 >
-> Tag teman mabar dan teman satu tim futsal kalian di kolom komentar! 👇🔥
+> Tag teman mabar dan teman satu tim PFL kalian di kolom komentar! 👇🔥
 >
-> #PFLxMartforum #ProFutsalLeague #Martforum #FutsalIndonesia #MabarBareng #SupportSystemGamer
+> #PFLxMartforum #PPITFunLeague #Martforum #MabarBareng #SupportSystemGamer
 
 ---
 
@@ -79,5 +79,5 @@ Jika ingin versi yang lebih *punchy* di 3 detik pertama (khusus TikTok `@martfor
 
 - [ ] **Rasio & Resolusi:** Ekspor akhir `1080x1920` (9:16), 30/60 fps, MP4.
 - [ ] **Mixing Audio:** Pastikan kalimat *"Ah, capek. Main lah"* (K4) dan sorakan *"Victory!"* (K9) terdengar jelas tanpa ketabrak suara VO Audrey.
-- [ ] **Branding PFL:** Karena di mentahan tidak ada rekaman futsal, wajib tempel **watermark halus `PFL x MARTFORUM.ID`** di pojok atas dan **bumper penutup resmi** agar identitas sponsorship PFL tetap kuat.
+- [ ] **Branding PFL:** Karena di mentahan tidak ada rekaman pertandingan PFL, wajib tempel **watermark halus `PFL x MARTFORUM.ID`** di pojok atas dan **bumper penutup resmi** agar identitas sponsorship PFL tetap kuat.
 - [ ] **Kepatuhan Anti-Suspend:** Tidak ada klaim nominal hadiah/uang tunai vulgar atau kata-kata berisiko di teks layar 3 detik pertama.

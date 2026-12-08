@@ -37,23 +37,23 @@
      - **Game Lain**: **Weekly Diamond Pass (1x-5x WDP) & Diamond MLBB**, **Free Fire**, **PUBG Mobile**, **Genshin Impact**, **Honor of Kings**.
   3. **Metode Bayar**: *"QRIS • VA Bank (BCA, Mandiri, BNI, BRI, Permata) • E-Wallet"*.
 
-### 3. ⚽ [PFL x MARTFORUM] CAROUSEL OFFICIAL MVP VOTING MATCHDAY 1 [Selasa, 8 Des 2026]
+### 3. 🏆 [PFL x MARTFORUM] POST/STORY SIMPEL VOTING MVP MATCHDAY 1 [Selasa, 8 Des 2026]
 * **ID Jadwal**: `MART-20261208-01`
-* **Format**: Carousel Feed IG 1080 x 1350 px + Repost Story (Collab Post `@pflindonesia` x `@martforum.id`).
-* **PIC**: **Dika** (desain aset & posting) + Koordinasi **Hildan** dengan Tim Humas PFL.
+* **Format**: Single Feed IG / Carousel Simpel (1080 x 1350 px) atau IG Story Polling (`@martforum.id` + collab/repost `[Handle IG PFL / PPIT Fun League]`).
+* **PIC**: **Dika** (desain template simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
 * **Isi Konten**:
-  1. Foto & statistik singkat 3-4 pemain kunci matchday PFL.
-  2. Syarat voting untuk audiens: wajib follow `@martforum.id`, tulis nama pemain pilihan + klub kebanggaan + tag 2 teman futsal di komentar.
-  3. Apresiasi resmi: Piagam/Plakat Digital MVP persembahan Martforum untuk pemain terpilih + undian hadiah untuk 3 voter terpilih.
+  1. Foto & nama 3-4 kandidat pemain PFL (PPIT Fun League), tanpa tabel statistik rumit.
+  2. Ajakan simpel: follow `@martforum.id` & tulis nama pemain pilihan di komentar / pilih langsung di polling Story.
+  3. Apresiasi: **Shoutout resmi di IG Story `@martforum.id`** untuk MVP terpilih *(hadiah tambahan bersifat opsional jika disetujui Jeremy)*.
 
-### 4. 🏆 [PFL x MARTFORUM] INFOGRAFIS KUIS TEBAK SKOR / JUARA BIG MATCH [Sabtu, 12 Des 2026]
+### 4. 🎯 [PFL x MARTFORUM] POST/STORY SIMPEL TEBAK SKOR / TIM JUARA PFL [Sabtu, 12 Des 2026]
 * **ID Jadwal**: `MART-20261212-01`
-* **Format**: Single Feed IG 1080 x 1350 px + Pin Comment (`@martforum.id`).
-* **PIC**: **Dika** (desain aset & posting) + Koordinasi **Hildan** dengan Tim Humas PFL.
+* **Format**: Single Feed IG (1080 x 1350 px) atau IG Story Polling (`@martforum.id`).
+* **PIC**: **Dika** (desain simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
 * **Isi Konten**:
-  1. Infografis *Head-to-Head* dua tim yang bertanding di Big Match PFL.
-  2. Ajakan suporter untuk menebak skor akhir pertandingan atau prediksi tim juara di kolom komentar.
-  3. Apresiasi hadiah/saldo dari Martforum untuk penebak tepat tercepat.
+  1. Template simpel nama/logo 2 tim yang bertanding di PFL (PPIT Fun League).
+  2. Ajakan simpel tebak skor akhir atau pilih tim jagoan di kolom komentar / polling Story.
+  3. Apresiasi: **Shoutout penebak tepat di IG Story `@martforum.id`** *(saldo/voucher opsional hanya jika ada konfirmasi Jeremy)*.
 
 ---
 
