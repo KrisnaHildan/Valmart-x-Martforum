@@ -1,15 +1,32 @@
 # Brief Konten Voice Over (VO) & Desain - Martforum
-## Week 3: 14 - 20 Desember 2026 (Daily Shop & Awal Liburan)
+## Week 3: 14 - 20 Desember 2026 (Daily Shop, Awal Liburan, & Tebak Skor Championship PFL)
 
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Posting**: **Senin (14 Des), Rabu (16 Des), Jumat (18 Des)**
+**Jadwal Posting**: **Senin (14 Des), Rabu (16 Des), Jumat (18 Des)** *(plus aset Tebak Skor Championship PFL pada **Sabtu, 19 Des**)*
 
 > [!IMPORTANT]
 > **Aturan Produksi:** Buka video dengan gameplay atau tampilan store game asli (bukan cover maskot jas ungu), hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
 
 ---
+
+## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
+
+### 1. 🎯 [PFL x MARTFORUM] TEBAK SKOR CHAMPIONSHIP (SEMI FINAL, JUARA 3, & FINAL) [Sabtu, 19 Des 2026]
+* **ID Jadwal**: `MART-20261219-01`
+* **Konteks Turnamen**: 8 tim poin tertinggi dari Series 1 (`5 Des`) & Series 2 (`12 Des`) bertanding di babak **Championship (19 Des)**.
+* **Format**: Single Feed IG (`1080 x 1350 px`) atau IG Story simpel per match (`@martforum.id`).
+* **PIC**: **Dika** (desain template simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
+* **Isi Konten**:
+  1. Dijalankan untuk **3 match penentuan PFL (PPIT Fun League)**: **Semi Final**, **Penentuan Juara 3**, dan **Final**.
+  2. Template simpel nama/logo 2 tim bertanding (tanpa infografis rumit).
+  3. Ajakan simpel: follow `@martforum.id` + komen tebakan skor & tim pemenang *(contoh: `3-1 win Tim A`)*.
+  4. Hadiah: **1 match = 1 pemenang = 1x WDP MLBB** *(total 3 pemenang = 3x WDP MLBB)* + pengumuman di IG Story `@martforum.id`.
+
+---
+
+## 🎙️ Bagian 2: Naskah Voice Over (VO) Martforum - Audrey
 
 ### 🎙️ Konten VO 6 - Senin, 14 Des 2026 [🃏 MEME DAILY SHOP + REMINDER BONUS SEWA 2.050 VP]
 * **Talent VO**: **Audrey** | **Editor**: **Dika**

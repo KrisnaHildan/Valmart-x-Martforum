@@ -33,7 +33,7 @@ Workspace strategi digital marketing untuk dua brand di bawah supervisi Jeremy:
 │   ├── Referensi Konten Nyeleneh.md       # Playbook konten komedi unhinged tapi jualan
 │   ├── Oktober 2026/                      # Kickoff Sprint 20-31 Okt + Flash Giveaway Widipu
 │   ├── November 2026/                     # Sprint 4 minggu (11.11, Ace Bounty, Sultan Showmatch)
-│   └── Desember 2026/                     # Sprint 5 minggu (termasuk PFL Week 2, USP, Loyalty Web, & Cashout)
+│   └── Desember 2026/                     # Sprint 5 minggu (termasuk Tebak Skor Championship PFL 19 Des, USP, Loyalty Web, & Cashout)
 ├── 05 Event dan Campaign/
 │   ├── README.md                          # Peta navigasi event & program promosi
 │   ├── November 2026/                     # Affiliate Sprint, Sultan Showmatch, Ace Bounty, Mega Sale 11.11

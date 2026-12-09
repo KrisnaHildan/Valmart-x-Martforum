@@ -9,7 +9,15 @@
 **Target Utama**: Membangun *brand awareness* dan sentimen positif di komunitas pelajar Indonesia di Tiongkok & gaming Gen Z melalui pendekatan **softselling** yang elegan dan organik.
 
 > [!NOTE]
-> Dokumen ini merupakan acuan induk perjanjian kerja sama & aset dasar PFL. Seluruh brief eksekusi konten mingguan (Tebak Skor PFL - jadwal main menyusul) sudah digabungkan ke [Brief Martforum Dika dan Audrey.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Desember%202026/Week%202%20(7%20-%2013%20Des%202026)/Brief%20Martforum%20Dika%20dan%20Audrey.md) dan tercatat di [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md).
+> Dokumen ini merupakan acuan induk perjanjian kerja sama & aset dasar PFL. Seluruh brief eksekusi konten mingguan (Tebak Skor Championship **19 Des**) sudah digabungkan ke [Brief Martforum Dika dan Audrey.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Desember%202026/Week%203%20(14%20-%2020%20Des%202026)/Brief%20Martforum%20Dika%20dan%20Audrey.md) dan tercatat di [Jadwal Konten.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/04%20Strategi%20Konten%20dan%20Kreatif/Jadwal%20Konten.md).
+
+---
+
+## 🗓️ Sistem & Timeline Resmi PFL (PPIT Fun League)
+* **Series 1 (5 Desember 2026):** 24 tim bertanding.
+* **Series 2 (12 Desember 2026):** 24 tim yang sama bertanding kembali.
+* **Kualifikasi:** 8 tim dengan poin tertinggi lolos ke babak **Championship**.
+* **Championship (Sabtu, 19 Desember 2026):** Babak penentuan (termasuk **Semi Final**, **Penentuan Juara 3**, dan **Final**).
 
 ---
 
@@ -64,7 +72,7 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
   1. Dika unggah 1 Post Feed atau IG Story simpel berisi nama/logo dua tim yang bertanding.
   2. Audiens follow `@martforum.id` dan tulis tebakan skor + tim pemenang di kolom komentar / Story *(contoh: `3-1 win Tim A`)*.
   3. 1 penebak tepat per match mendapatkan **1x WDP MLBB** + pengumuman di IG Story `@martforum.id`.
-* **Jadwal Main**: **Menyusul** *(menunggu konfirmasi jadwal resmi dari Panitia PFL)*.
+* **Jadwal Main**: **Sabtu, 19 Desember 2026 (Babak Championship)** - diikuti 8 tim poin tertinggi dari Series 1 (5 Des) & Series 2 (12 Des).
 
 ---
 
@@ -157,4 +165,4 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 | **Aset Banner Live Match (Lower Third)** | Dika | Panitia PFL | PNG 1920x200 px (Soft Branding) | 🎨 Siap |
 | **Poster Feed Collab** | Dika | Panitia PFL | Feed IG 1080x1350 px + Collab Post | 🎨 Tayang 5 Des |
 | **Video Collab (30s)** | Dika & Audrey *(VO)* | Panitia PFL | Video Vertikal 9:16 + Collab Post | 🎬 Tayang 6 Des |
-| **Post/Story Simpel Tebak Skor PFL (Semi Final, Juara 3, Final)** | Dika | Panitia PFL | 3x Feed / IG Story Simpel (Hadiah 1 WDP/match) | ⏳ Jadwal Main Menyusul |
+| **Post/Story Simpel Tebak Skor PFL (Semi Final, Juara 3, Final)** | Dika | Panitia PFL | 3x Feed / IG Story Simpel (Hadiah 1 WDP/match) | ⏳ Tayang 19 Des (Championship) |

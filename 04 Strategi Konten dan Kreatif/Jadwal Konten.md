@@ -113,7 +113,6 @@
 | MART-20261211-01 | 2026-12-11 | Martforum | Dika (Editor & Desain) | Poster Katalog Pecahan VP Resmi (Bonus Sewa) & Multi-Game 24 Jam martforum.id | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261211-02 | 2026-12-11 | Martforum | Audrey (VO) | VO #5: Persiapan Weekend - Bundle Prime 3.0 (Masuk Tier >500k Kode B 6 Jam) & WDP MLBB | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261212-01 | 2026-12-12 | Valmart | Helmy (Video) | Video #8: Montase 5 Finisher Favorit + Live Demo Mabar & Cek IG Katalog | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Valmart Helmy.md |
-| MART-20261212-01 | 2026-12-12 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Tebak Skor Per Match: Semi Final, Juara 3, & Final (3x WDP MLBB - Jadwal Match Menyusul) | Desember 2026/Week 2 (7 - 13 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261214-01 | 2026-12-14 | Martforum | Audrey (VO) | VO #6: Meme Ekspektasi vs Realita Buka Daily Shop (+ Pengingat Bonus 2.050 VP) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261215-01 | 2026-12-15 | Valmart | Helmy (Video) | Video #9: Meme Daily Shop Zonk? Cek Stok Ready di IG Katalog Valmart | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261216-01 | 2026-12-16 | Martforum | Audrey (VO) | VO #7: Trik Pilih Pecahan VP Resmi & Cara Dapat Bonus Sewa Valmart | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
@@ -121,6 +120,7 @@
 | VAL-20261217-01 | 2026-12-17 | Valmart | Helmy (Video) | Video #11: Awareness Cashout #2 - Butuh Dana Akhir Tahun / Pensiun Mabar Aman | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261218-01 | 2026-12-18 | Martforum | Audrey (VO) | VO #8: Meme Kelakuan Anak Discord Awal Liburan (Otomatis 24 Jam) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261219-01 | 2026-12-19 | Valmart | Helmy (Video) | Video #12: POV Liburan Sekolah - Begadang Push Rank + IG Katalog & Live TikTok | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
+| MART-20261219-01 | 2026-12-19 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Tebak Skor Championship: Semi Final, Juara 3, & Final (3x WDP MLBB) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261221-01 | 2026-12-21 | Martforum | Audrey (VO) | VO #9: Meme Solo Queue Liburan Sekolah (4 Duelist Auto-Lock) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261222-01 | 2026-12-22 | Martforum | Audrey (VO) | VO #10: Geseran Slot Jumat - Libur Panjang Tetap Otomatis 24 Jam & Bonus Sewa VP | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261222-02 | 2026-12-22 | Valmart | Helmy (Video) | Video #13: Meme Sekte Skin Musim Dingin (Snowfall 2.0 vs Cryostasis vs Kuronami Putih) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |

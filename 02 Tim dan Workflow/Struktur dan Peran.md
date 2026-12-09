@@ -86,7 +86,7 @@
 | **Strategi, Promo Desember, & Brief Mingguan** | A | R | C | C | C | C | C |
 | **Konten Video Valmart (`@valomart_id`, `@valmart.id`, IG Katalog)** | I | A | I | R | I | I | I |
 | **Konten VO & Desain Martforum (`@martforum.id`)** | I | A | I | I | R | R | I |
-| **Konten Sponsorship PFL (Tebak Skor - Jadwal Menyusul)** | A | R/A | I | I | R | C | I |
+| **Konten Sponsorship PFL (Tebak Skor Championship - 19 Des)** | A | R/A | I | I | R | C | I |
 | **Program Streamer / KOL Affiliate** | A | C | R | I | I | I | I |
 | **Sistem Loyalty Card In-Web `valmart.id`** | A | C | I | I | C | I | R |
 | **Promosi, Poster Medsos, & Banner Web Loyalty Card** | A | R | I | C | R | I | C |

@@ -4,7 +4,7 @@
 **Target Akun**: `@martforum.id` (Instagram & TikTok)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)** *(plus aset Tebak Skor PFL - jadwal main menyusul; seluruh brief eksekusi mingguan sudah digabungkan di file ini)*
+**Jadwal Posting**: **Senin (7 Des), Rabu (9 Des), Jumat (11 Des)** *(Tebak Skor Championship PFL masuk Week 3 - Sabtu, 19 Des 2026)*
 
 > [!IMPORTANT]
 > **Aturan Produksi Mulai 7 Desember:**
@@ -36,16 +36,6 @@
      - **Valorant Points**: `475`, `950`, `1.000`, `1.475`, **`2.050` (Bonus Kode C 3 Jam)**, **`2.525`**, `3.050`, `3.650`, **`5.350` (Bonus Kode B 6 Jam)**, `7.300`, **`11.000` (Bonus Kode A 1 Hari)**, `13.050 VP`.
      - **Game Lain**: **Weekly Diamond Pass (1x-5x WDP) & Diamond MLBB**, **Free Fire**, **PUBG Mobile**, **Genshin Impact**, **Honor of Kings**.
   3. **Metode Bayar**: *"QRIS • VA Bank (BCA, Mandiri, BNI, BRI, Permata) • E-Wallet"*.
-
-### 3. 🎯 [PFL x MARTFORUM] TEBAK SKOR PER MATCH (SEMI FINAL, JUARA 3, & FINAL) [Jadwal Menyusul]
-* **ID Jadwal**: `MART-20261212-01` *(slot placeholder di `Jadwal Konten.md`; tanggal final menyusul jadwal resmi Panitia PFL)*.
-* **Format**: Single Feed IG (1080 x 1350 px) atau IG Story simpel per match (`@martforum.id`).
-* **PIC**: **Dika** (desain template simpel & posting) + Koordinasi **Hildan** dengan Panitia PFL.
-* **Isi Konten**:
-  1. Dijalankan untuk **3 match PFL (PPIT Fun League)**: **Semi Final**, **Penentuan Juara 3**, dan **Final**.
-  2. Template simpel nama/logo 2 tim bertanding (tanpa infografis rumit).
-  3. Ajakan simpel: follow `@martforum.id` + komen tebakan skor & tim pemenang *(contoh: `3-1 win Tim A`)*.
-  4. Hadiah: **1 match = 1 pemenang = 1x Weekly Diamond Pass (WDP) MLBB** *(total 3 pemenang = 3x WDP MLBB)* + pengumuman di IG Story `@martforum.id`.
 
 ---
 
