@@ -34,9 +34,9 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
        ┌──────────────────────────────┼──────────────────────────────┐
        │                              │                              │
 [1. Branding Resmi]          [2. Engagement Media Sosial]    [3. Aset Khusus Collab (Softselling)]
- • Logo di Poster PFL         • Road to Champions (17 Des)     • 1 Poster Feed/Story (Kebersamaan Pelajar x Mabar)
- • Banner Live Match Stream   • Giveaway Championship 4x WDP   • 1 Video Reels/TikTok (Cinematic Bonding)
-                                (SF1, SF2, Juara 3, Final)
+ • Logo di Poster PFL         • Feed Road to Champions (17 Des)• 1 Poster Feed/Story (Kebersamaan Pelajar x Mabar)
+ • Banner Live Match Stream   • Giveaway Tebak Juara 1 (4x WDP) • 1 Video Reels/TikTok (Cinematic Bonding)
+                                + Kode Promo MARTFORUMxPFL
 ```
 
 ---
@@ -59,22 +59,20 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
 * **Hak Martforum**: Penayangan aset grafis Martforum khusus di **siaran langsung (*Live Streaming* YouTube PPI Tiongkok)** babak Championship (`19 Des 2026`), bukan untuk feed IG:
   - **Interval Penayangan (Kesepakatan 13 Des 2026)**: Banner muncul setiap **3 menit selama 10 - 15 detik** di posisi aman agar tidak menutup gameplay, serta tetap tampil saat **jeda/break antar game**.
   - **Copywriting Halus**: *"Bangga Dukung PPIT Fun League • Martforum.id (Official Partner PFL)"*.
-  - **Batas Kirim Banner Baru**: Maksimal **17 Desember 2026** sesuai janji ke panitia PPIT.
+  - **Status Banner Baru (Update 16 Des 2026)**: Sedang dalam proses & dikejar Jeremy untuk dikirim ke panitia PPIT sesuai janji **17 Desember 2026**.
 
 ---
 
-### 3. Collab "Road to Champions" (17 Des) & Giveaway Championship (19 Des) di `@martforum.id`
-* **Post Collab "Road to Champions" (Kamis, 17 Des 2026)**:
-  - Postingan Feed/Story di `@martforum.id` yang mengajak collab **`@ppitdepol`** dan **`@ppitiongkok`**, memuat bracket Top 8, format turnamen, jadwal live **YouTube PPI Tiongkok** (`12.45 - 21.20 WIB`), & pengumuman giveaway.
-* **Hadiah Giveaway Resmi (ACC Jeremy, 14 Des 2026 - Total 4 Pemenang = 4x WDP MLBB)**:
-  1. **Semifinal 1** *(15.30 CST)*: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
-  2. **Semifinal 2** *(16.15 CST)*: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
-  3. **Perebutan Juara 3** *(17.30 CST)*: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
-  4. **Grand Final** *(19.15 CST)*: 1 pemenang = **1x Weekly Diamond Pass (WDP) MLBB**.
-* **Mekanisme Eksekusi (`[Menunggu konfirmasi Jeje]`)**:
-  - *Deal PPIT (14-15 Des)*: IG Story Polling Tebak Pemenang di `@martforum.id` 10-15 menit sebelum tiap match (SF1, SF2, Juara 3, Grand Final), lalu undi 1 pemenang per match yang memenuhi syarat follow & tag teman di post *Road to Champions*.
-  - *Usulan Baru Jeremy (15 Des)*: Semua 4x WDP dipusatkan di kolom komentar post collab *Road to Champions* (`17 Des`) lewat format **Tebak Juara 1**. *(Eksekusi final menunggu keputusan Jeremy dan penyelarasan ke panitia PPIT sebelum post 17 Des naik.)*
-* **Jadwal Main Championship**: **Sabtu, 19 Desember 2026** (Top 8 tim dari Series 1 `5 Des` & Series 2 `12 Des`).
+### 3. Feed "Road to Champions" (17 Des), Giveaway Tebak Juara 1 (4x WDP), & Kode `MARTFORUMxPFL`
+* **Feed "Road to Champions" & Giveaway (Kamis, 17 Des 2026 - ACC Final Jeremy 16 Des 2026)**:
+  - Upload **Feed IG di `@martforum.id` (bukan Collab Feed)** lalu dibantu **repost ke IG Story PPIT** (`@ppitdepol` & `@ppitiongkok`), sesuai kesepakatan awal post Story bersama PPIT.
+  - Memuat bracket Top 8, format turnamen, jadwal live **YouTube PPI Tiongkok** (`12.45 - 21.20 WIB`), & **Kode Promo Resmi `MARTFORUMxPFL`** *(mekanisme sama seperti kode promo streamer di `martforum.id`)*.
+* **Mekanisme Giveaway Final (ACC Jeremy, 16 Des 2026 - Total 4 Pemenang = 4x WDP MLBB)**:
+  - **Hadiah**: **4x Weekly Diamond Pass (WDP) MLBB** untuk **4 orang pemenang**.
+  - **Cara Ikut**: Tulis tebakan **Juara 1 PFL Championship** di kolom komentar Feed `@martforum.id` (`MART-20261217-01`) sebelum Championship dimulai (**Sabtu, 19 Des jam 12.45 WIB**).
+  - **Syarat Wajib**: Follow **Instagram & TikTok Martforum serta Valmart**, dan **tag 3 teman** di komentar.
+* **Eksekusi Hari-H Championship (Sabtu, 19 Desember 2026 - `MART-20261219-01`)**:
+  - Tayangkan **IG Story Reminder Live Championship** (`12.45 WIB` di YouTube PPI Tiongkok), **Last Call Tebak Juara 1**, pengingat kode promo **`MARTFORUMxPFL`**, serta **pengumuman & distribusi hadiah 4x WDP** setelah Grand Final selesai (`> 21.20 WIB` / paling lambat `20 Des`).
 
 ---
 
@@ -164,8 +162,8 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 | Item Pekerjaan | PIC Martforum | PIC PFL | Output / Format | Status |
 | :--- | :---: | :---: | :--- | :---: |
 | **Penyediaan Logo Martforum (Vector & PNG)** | Dika | Panitia PFL | File SVG & PNG Transparan High-Res | ✅ Siap Kirim |
-| **Aset Banner Live Match (Lower Third)** | Dika | Panitia PFL | File Banner Livestreaming (muncul tiap 3 mnt, 10-15 dtk & saat break) | ⏳ Kirim versi baru maks. 17 Des |
+| **Aset Banner Live Match (Lower Third)** | Jeremy & Dika | Panitia PFL | File Banner Livestreaming (muncul tiap 3 mnt, 10-15 dtk & saat break) | ⏳ On proses (target kirim 17 Des) |
 | **Poster Feed Collab** | Dika | Panitia PFL | Feed IG 1080x1350 px + Collab Post (`@ppitdepol`, `@ppitiongkok`) | ✅ Tayang 5 Des |
 | **Video Collab (30s)** | Dika & Audrey *(VO)* | Panitia PFL | Video Vertikal 9:16 + Collab Post (`@ppitdepol`, `@ppitiongkok`) | ✅ Tayang 6 Des |
-| **Poster Collab "Road to Champions"** | Dika | Panitia PFL | Feed IG 1080x1350 + Story + Collab (`@ppitdepol`, `@ppitiongkok`) | ⏳ Tayang 17 Des (`MART-20261217-01`) |
-| **Giveaway Championship PFL (SF1, SF2, Juara 3, Grand Final)** | Dika & Hildan | Panitia PFL | Giveaway 4x WDP MLBB (mekanik final `[Menunggu konfirmasi Jeje]`) | ⏳ Tayang 19 Des (`MART-20261219-01`) |
+| **Feed "Road to Champions" + Giveaway Tebak Juara 1 + Kode Promo** | Dika | Panitia PFL | Feed IG `@martforum.id` + Repost IG Story `@ppitdepol` & `@ppitiongkok` + Kode `MARTFORUMxPFL` | ⏳ Tayang 17 Des (`MART-20261217-01`) |
+| **Championship Live Reminder & Pengumuman 4 Pemenang WDP** | Dika & Hildan | Panitia PFL | Story Reminder `12.45 WIB`, Last Call Tebak Juara 1, & Pengumuman 4x WDP pasca Final | ⏳ Tayang 19 Des (`MART-20261219-01`) |

@@ -23,10 +23,14 @@
    - `> Rp 200.000` (mulai `2.050 VP`) -> Free Sewa Kode C (3 jam)
    - `> Rp 500.000` (mulai `5.350 VP`) -> Free Sewa Kode B (6 jam)
    - `>= Rp 1.000.000` (mulai `11.000 VP`) -> Free Sewa Kode A (1 hari / 24 jam)
-4. **Loyalty Card In-Web `valmart.id` (PIC Sistem: Devlin | Promosi/Banner/Poster: Hildan | Desain: Dika):** `5x` sewa -> Free Kode C (12 jam), `10x` sewa -> Free Kode B (12 jam). Update 13 Des: progres terlihat di **web admin & WhatsApp**; jadwal video launch `16 Des` & poster/banner web `18 Des` (`VAL-20261218-01`). *(`[Menunggu konfirmasi Jeje]` status 100% live & alur klaim akhir.)*
+4. **Loyalty Card In-Web (AKTIF untuk 3 Layanan per 16 Des 2026 - PIC Sistem: Devlin | Promosi/Banner/Poster: Hildan | Desain: Dika):**
+   - **Sewa Akun (`valmart.id`)**: `1x sewa = 1 stempel` -> `5` stempel Free Kode C (12 jam), `10` stempel Free Kode B (12 jam).
+   - **Beli Akun (`valmart.id`)**: Kelipatan `Rp 100rb = 1 stempel` -> `5` stempel diskon `Rp 50rb`, `10` stempel diskon `Rp 100rb` *(min. beli Rp 300rb)*.
+   - **Top Up (`martforum.id`)**: Kelipatan `Rp 100rb = 1 stempel` -> `10` stempel diskon `Rp 30rb` *(transaksi > Rp 500rb)*.
+   - Progres tampil di **web admin & WhatsApp**; video launch tayang `16 Des` & poster/banner web `18 Des` (`VAL-20261218-01`).
 5. **Awareness Cashout (Jual Akun ke Valmart):** Jadwal rutin slot edukasi aman (`10 Des`, `17 Des`, `30 Des`) mengarahkan pemilik akun pensiun ke jalur resmi WhatsApp `+62 831-7136-8721`.
 6. **Aturan Martforum:** Sesuai arahan Jeremy, **maskot jas ungu tetap dipakai sepanjang Desember 2026** *(evaluasi gaya baru dilakukan untuk Januari 2027)*. Buka dengan hook/gameplay/UI asli, sebut & tampilkan **`MARTFORUM.ID`** jelas di penutup, klaim layanan cukup **otomatis 24 jam** (tanpa klaim *"3 detik"*).
-7. **Sponsorship PFL (PPIT Fun League):** Series 1 (5 Des) & Series 2 (12 Des) mengadu 24 tim, 8 tim poin tertinggi lolos ke Championship **19 Des**. Jadwal aktivasi resmi di Week 3: **Poster Collab Road to Champions (`17 Des`, collab `@ppitdepol` & `@ppitiongkok`)** + **Giveaway Championship PFL (`19 Des`) berhadiah 4x WDP MLBB** *(SF1, SF2, Juara 3, Grand Final; mekanik akhir menunggu konfirmasi Jeje)*.
+7. **Sponsorship PFL (PPIT Fun League):** Series 1 (5 Des) & Series 2 (12 Des) mengadu 24 tim, 8 tim poin tertinggi lolos ke Championship **19 Des**. Jadwal aktivasi resmi di Week 3: **Feed `17 Des` di `@martforum.id` (repost ke IG Story `@ppitdepol` & `@ppitiongkok`, bukan Collab Feed) berisi Giveaway Tebak Juara 1 (4 pemenang x 1 WDP MLBB, syarat follow IG/TikTok Martforum & Valmart + tag 3 teman) & kode promo `MARTFORUMxPFL`**, diikuti **Story Reminder Live + Pengumuman Pemenang (`19 Des`)**.
 8. **Promo Musiman Desember:** **12.12 dilewati (skipped)**; **Natal (24-26 Des)** & **Tahun Baru (30 Des - 1 Jan)** berjalan terpisah tanpa mengubah USP (aset wajib masuk `Jadwal Konten.md` minimal H-2 sebelum tayang).
 
 ---

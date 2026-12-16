@@ -1,6 +1,6 @@
 # Navigasi Konten: Week 3 (14 - 20 Desember 2026)
 
-* **Fokus Minggu Ini**: Drama Daily Shop, trik pecahan VP + Bonus Sewa Valmart, Launch Loyalty Card In-Web (`16 Des` video & `18 Des` poster/web banner), Awareness Cashout #2, Poster Collab *Road to Champions* PFL (`17 Des`), & Giveaway Championship PFL **4x WDP MLBB** (`19 Des`).
+* **Fokus Minggu Ini**: Drama Daily Shop, trik pecahan VP + Bonus Sewa Valmart, Launch Loyalty Card In-Web (aktif untuk Sewa, Beli Akun, & Top Up: `16 Des` video & `18 Des` poster/web banner), Awareness Cashout #2, Feed *Road to Champions* PFL & Giveaway Tebak Juara 1 (`17 Des`, kode `MARTFORUMxPFL`), serta Championship PFL **4x WDP MLBB** (`19 Des`).
 * **Acuan Wajib**: [Product Knowledge Resmi.md](file:///d:/ANTIGRAVITY/Hildan/All%20Projects/Valmart%20x%20Martforum/01%20Informasi%20Project/Product%20Knowledge%20Resmi.md)
 
 ## 🔗 Sumber Jadwal & Brief Eksekusi

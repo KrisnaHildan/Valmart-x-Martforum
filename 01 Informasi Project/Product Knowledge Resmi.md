@@ -1,6 +1,6 @@
 # Product Knowledge Resmi - Martforum.id & Valmart.id
 **Status**: Dokumen Acuan Wajib Sebelum Menulis Skrip, Poster, & Brief Konten  
-**Sumber Verifikasi**: Website resmi `martforum.id` & `valmart.id` + koreksi langsung Jeremy (Update: 7 Desember 2026)
+**Sumber Verifikasi**: Website resmi `martforum.id` & `valmart.id` + koreksi langsung Jeremy (Update: 16 Desember 2026)
 
 > [!CAUTION]
 > **Aturan Wajib Tim & AI Sebelum Menulis Konten / Poster / Brief**:
@@ -77,8 +77,13 @@ Gunakan **hanya** nominal yang memang tersedia di halaman Valorant `martforum.id
    * **Virtual Account Bank**: BCA, Mandiri, BNI, BRI, Permata
    * **E-Wallet**: GoPay, OVO, DANA, LinkAja
    * **Saldo Martforum** (untuk akun terdaftar)
-5. Masukkan **nomor WhatsApp aktif** (untuk status & bukti transaksi), email *(opsional)*, serta **kode referral/promo** *(jika ada)*.
-6. Selesaikan pembayaran dalam batas waktu **15 menit** $\rightarrow$ diproses **otomatis 24 jam** oleh sistem.
+5. Masukkan **nomor WhatsApp aktif** (untuk status & bukti transaksi), email *(opsional)*, serta **kode referral/promo** *(jika ada, termasuk kode resmi PFL **`MARTFORUMxPFL`**)*.
+6. Selesaikan pembayaran dalam batas waktu **15 menit** -> diproses **otomatis 24 jam** oleh sistem *(catatan payment gateway: nominal transaksi/promo minimal **>= Rp 15.000**)*.
+
+### E. Loyalty Card In-Web `martforum.id` (Top Up - AKTIF per 16 Des 2026)
+* **Status**: **Aktif & sudah bisa dipakai** di website (progres terlihat di web admin & WhatsApp).
+* **Aturan Stempel**: Setiap transaksi kelipatan **Rp 100.000** mendapatkan **1 stempel**.
+* **Reward**: Kumpulkan **10 stempel** -> **Potongan Rp 30.000** *(untuk transaksi di atas Rp 500.000)*.
 
 ---
 
@@ -89,15 +94,17 @@ Gunakan **hanya** nominal yang memang tersedia di halaman Valorant `martforum.id
    * **Durasi Fleksibel**: Mulai dari **3 jam** *(pilihan: **3 jam, 6 jam, 12 jam, hingga 24 jam / 1 hari**)*, menyesuaikan tier akun dan koleksi skin.
    * **Jam Operasional Sewa**: **08.00 - 01.00 WIB**.
    * **Penentuan Harga**: Bervariasi dinamis sesuai tier, rank, dan koleksi skin pada katalog `valmart.id` *(hindari mengklaim durasi 24 jam selalu flat Rp 5.000; jika memakai hook harga hemat internal seperti goceng, sebut sebagai tarif mulai termurah/singkat, bukan mengklaim semua akun 24 jam seharga Rp 5.000)*.
-   * **Loyalty Card In-Web Valmart (`valmart.id`)**:
+   * **Loyalty Card In-Web Valmart (`valmart.id` - AKTIF per 16 Des 2026)**:
      * **PIC Sistem Web**: **Devlin** | **PIC Promosi, Poster & Banner Web**: **Hildan**
-     * **5x sewa** -> **Free Sewa Akun Kode C (12 jam)**
-     * **10x sewa** -> **Free Sewa Akun Kode B (12 jam)**
-     * *[Catatan Internal: Konfirmasi teknis basis tracking progres (akun login vs nomor WA) dan mekanisme klaim ke Devlin sebelum poster & banner final naik.]*
+     * **Status**: **Aktif & sudah bisa dipakai** di website (progres terlihat di **web admin & WhatsApp**).
+     * **Sewa Akun**: **1x sewa = 1 stempel** -> **5 stempel** = **Free Sewa Akun Kode C (12 jam)** | **10 stempel** = **Free Sewa Akun Kode B (12 jam)**.
 2. **Jual Beli Akun Valorant (Jubel)**:
    * Katalog akun siap pakai dengan beragam koleksi skin & tier.
    * **Jam Operasional Jubel**: **24 jam**.
    * **Jaminan**: Klaim **100% Garansi Uang Kembali** & keamanan akun (*First Mail* / *Anti-HB*).
+   * **Loyalty Card In-Web Beli Akun (`valmart.id` - AKTIF per 16 Des 2026)**:
+     * **Aturan Stempel**: Transaksi kelipatan **Rp 100.000 = 1 stempel** (progres terlihat di web admin & WhatsApp).
+     * **Reward**: **5 stempel** = **Potongan Rp 50.000** *(min. pembelian Rp 300.000)* | **10 stempel** = **Potongan Rp 100.000** *(min. pembelian Rp 300.000)*.
 3. **Cashout Akun Valorant**:
    * Layanan jual akun milik pemain ke Valmart dengan proses aman melalui admin resmi (`+62 831-7136-8721`). *(Jangan menjanjikan waktu pencairan spesifik seperti "15 menit" sebelum ada SLA tertulis resmi.)*
 

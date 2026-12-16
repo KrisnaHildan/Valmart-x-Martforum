@@ -18,13 +18,13 @@
 * **ID Jadwal**: `MART-20261223-01` | **Batas Selesai**: **22 - 23 Des 2026** (sebelum cuti Dika `24-27 Des`)
 * **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG / Carousel TikTok & Story, menyambut periode promo **24 - 26 Desember 2026**).
 * **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
-* **Isi Konten (ACC Promo Natal Jeremy, 15 Des 2026):**
+* **Isi Konten (ACC Final Promo Natal Jeremy, 16 Des 2026):**
   1. **Headline**: *"LUCKY ORDER NATAL MARTFORUM.ID - LIBURAN TETAP OTOMATIS 24 JAM!"*
-  2. **Mekanik Promo Natal (24 - 26 Des 2026)**: Setiap transaksi minimal **Rp 100.000** di `martforum.id` pada periode **24 - 26 Desember 2026** otomatis masuk undian Lucky Order yang diundi pada **Minggu, 27 Desember 2026** *(detail hadiah: `[Menunggu konfirmasi Jeje: tetap 3 pemenang x 1 WDP MLBB / 475 VP]`)*.
+  2. **Mekanik Promo Natal (24 - 26 Des 2026)**: Setiap transaksi minimal **Rp 100.000** di `martforum.id` pada periode **24 - 26 Desember 2026** otomatis masuk undian Lucky Order yang diundi pada **Minggu, 27 Desember 2026** untuk **3 orang pemenang: 2 pemenang x 1 WDP MLBB & 1 pemenang x 475 VP Valorant**.
   3. **Highlight Produk & USP Permanen** *(berjalan normal tanpa mengubah tier USP)*:
      - Top Up VP Valorant (`475 s.d. 13.050 VP`), Diamond & WDP MLBB, Free Fire, PUBG Mobile otomatis 24 jam via QRIS, VA Bank, & E-Wallet.
      - **Bonus Sewa Valmart** untuk pembelian VP: **> Rp 200.000** (Kode C 3 jam), **> Rp 500.000** (Kode B 6 jam), **>= Rp 1.000.000** (Kode A 1 hari).
-  4. **CTA**: *"Order minimal 100rb selama 24-26 Des di martforum.id dan otomatis ikut undian tanggal 27 Des!"*.
+  4. **CTA**: *"Order minimal 100rb selama 24-26 Des di martforum.id dan otomatis ikut undian 2 WDP & 475 VP tanggal 27 Des!"*.
 
 ### 2. 🎁 POSTER PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM (KODE B, A, S) [Rabu, 23 Des 2026]
 * **ID Jadwal**: `VAL-20261223-04` | **Batas Selesai**: **22 - 23 Des 2026** (sebelum cuti Dika `24-27 Des`)

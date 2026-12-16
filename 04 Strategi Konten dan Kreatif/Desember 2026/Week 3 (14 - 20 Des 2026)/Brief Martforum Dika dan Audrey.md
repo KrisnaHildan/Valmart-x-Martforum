@@ -13,50 +13,46 @@
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 🚀 [PFL x MARTFORUM] POSTER COLLAB "ROAD TO CHAMPIONS" [Kamis, 17 Des 2026]
+### 1. 🚀 [PFL x MARTFORUM] FEED "ROAD TO CHAMPIONS" & GIVEAWAY TEBAK JUARA 1 + KODE `MARTFORUMxPFL` [Kamis, 17 Des 2026]
 * **ID Jadwal**: `MART-20261217-01` | **Batas Produksi**: **16 Des 2026** (tayang Kamis, 17 Des)
-* **Format**: Feed IG (`1080 x 1350 px`) & IG Story (`1080 x 1920 px`) - kirim **Invite Collab** ke **`@ppitdepol`** dan **`@ppitiongkok`**.
-* **Data Resmi Panitia PFL (15 Des 2026):**
+* **Format (ACC Final Jeremy, 16 Des 2026)**: Single/Carousel Feed di **`@martforum.id`** (`1080 x 1350 px`) + **Repost ke IG Story PPIT** (`@ppitdepol` & `@ppitiongkok`), **bukan Collab Feed** (menyesuaikan kesepakatan awal post Story dengan PPIT).
+* **Data Resmi Panitia PFL & Keputusan Final Jeremy (15-16 Des 2026):**
   1. **Judul**: **PFL Championship 2026/2027** *(PPIT Fun League)*.
   2. **Tanggal & Peserta**: **Sabtu, 19 Desember 2026** - **Top 8 tim** terbaik dari Series 1 (`5 Des`) & Series 2 (`12 Des`).
   3. **Format Turnamen**: Quarterfinal (`BO1`), Semifinal (`BO1`), Perebutan Juara 3 (`BO3`), dan Grand Final (`BO5`).
-  4. **Jadwal Livestream Resmi**: Mulai **12.45 WIB (13.45 CST)** s.d. estimasi **21.20 WIB (22.20 CST)** di channel **YouTube PPI Tiongkok** *(cantumkan bracket Top 8 & logo/info YouTube resmi yang dikirim PPIT 15 Des)*.
+  4. **Jadwal Livestream Resmi**: Mulai **12.45 WIB (13.45 CST)** s.d. estimasi **21.20 WIB (22.20 CST)** di channel **YouTube PPI Tiongkok** *(cantumkan bracket Top 8 & info YouTube resmi yang dikirim PPIT 15 Des)*.
   5. **Rundown Sementara (CST / WIB):** Semifinal 1 (`15.30 CST` / `14.30 WIB`), Semifinal 2 (`16.15 CST` / `15.15 WIB`), Perebutan Juara 3 (`17.30 CST` / `16.30 WIB`), Grand Final (`19.15 CST` / `18.15 WIB`).
-  6. **Info Giveaway 4x WDP MLBB & Kode Promo**:
-     - Hadiah: **4x Weekly Diamond Pass (WDP) MLBB** untuk **4 pemenang**.
-     - `[Menunggu konfirmasi Jeje]`: Finalisasi mekanisme & syarat di caption/poster *(tetap IG Story Polling per match pada 19 Des sesuai kesepakatan PPIT vs geser ke Tebak Juara 1 di kolom komentar post 17 Des; daftar akun wajib follow; serta pencantuman kode promo khusus PFL jika ada)*.
-* **Catatan Tambahan PFL (17 Des)**: Pastikan **banner livestreaming versi baru** dikirim ke grup PPIT paling lambat **17 Desember 2026** sesuai janji ke panitia.
+  6. **Kode Promo Resmi PFL**: **`MARTFORUMxPFL`** *(mekanisme sama seperti kode promo streamer di `martforum.id`)*.
+  7. **Mekanisme Giveaway Final (ACC Jeremy, 16 Des 2026)**:
+     - **Hadiah**: **4x Weekly Diamond Pass (WDP) MLBB** untuk **4 orang pemenang**.
+     - **Cara Ikut**: Tulis tebakan **Juara 1 PFL Championship** di kolom komentar Feed `@martforum.id` *(ditutup sebelum Championship dimulai, Sabtu 19 Des jam `12.45 WIB`)*.
+     - **Syarat Wajib**: Follow **Instagram & TikTok Martforum dan Valmart**, lalu **tag 3 teman** di komentar.
+* **Catatan Tambahan PFL (17 Des)**: **Banner livestreaming versi baru** sedang dalam proses dan dikejar Jeremy untuk dikirim ke panitia PPIT sesuai janji **17 Desember 2026**.
 
 ---
 
-### 2. 🎫 [VALMART] POSTER MEDSOS & WEB BANNER LOYALTY CARD IN-WEB [Jumat, 18 Des 2026]
+### 2. 🎫 [VALMART x MARTFORUM] POSTER MEDSOS & WEB BANNER LOYALTY CARD AKTIF (3 LAYANAN) [Jumat, 18 Des 2026]
 * **ID Jadwal**: `VAL-20261218-01`
 * **PIC Konsep**: **Hildan** | **PIC Desain**: **Dika** | **PIC Sistem Web**: **Devlin**
+* **Status Sistem (Konfirmasi Jeremy, 16 Des 2026)**: **AKTIF & sudah bisa dipakai** di website (progres terlihat di **web admin & WhatsApp**).
 * **Format**:
-  - **Poster Medsos**: Feed IG (`1080 x 1350 px`) & IG Story (`1080 x 1920 px`) untuk `@valomart_id` / IG Katalog Valmart.
-  - **Web Banner**: Ukuran Desktop wide & Mobile compact untuk homepage / katalog `valmart.id`.
-* **Isi Konten Wajib (Mengacu ke `Rencana Promo Desember dan Loyalty Web.md`):**
-  1. **Headline**: *"LOYALTY CARD RESMI DI VALMART.ID"* / *"MAKIN SERING MABAR, DAPET GRATIS SEWA"*.
-  2. **2 Blok Hadiah Utama**:
-     - **5x Sewa** = Free Sewa Akun **Kode C (12 Jam)**
-     - **10x Sewa** = Free Sewa Akun **Kode B (12 Jam)**
-  3. **Visual Kartu Stempel**: Ilustrasi 10 slot stempel dengan highlight jelas di **Slot #5** dan **Slot #10**.
-  4. **Info Progres & Klaim**: Progres terlihat di **web admin & WhatsApp** *(finalisasi kalimat cara cek & klaim menantikan `[Menunggu konfirmasi Jeje]` terkait status live web Devlin & alur klaim akhir)*.
+  - **Poster Medsos**: Carousel Feed (`1080 x 1350 px`, Slide 1 Valmart Sewa & Beli Akun; Slide 2 Martforum Top Up) & IG Story (`1080 x 1920 px`).
+  - **Web Banner**: 2 varian/slide Desktop wide & Mobile compact untuk `valmart.id` & `martforum.id`.
+* **Isi Konten Wajib (Konfirmasi Final Jeremy, 16 Des 2026):**
+  1. **Sewa Akun (`valmart.id`)**: **1x sewa = 1 stempel** -> **5 stempel = Free Sewa Kode C (12 jam)** | **10 stempel = Free Sewa Kode B (12 jam)**.
+  2. **Beli Akun (`valmart.id`)**: Transaksi kelipatan **Rp 100.000 = 1 stempel** -> **5 stempel = Potongan Rp 50.000** *(min. pembelian Rp 300.000)* | **10 stempel = Potongan Rp 100.000** *(min. pembelian Rp 300.000)*.
+  3. **Top Up (`martforum.id`)**: Transaksi kelipatan **Rp 100.000 = 1 stempel** -> **10 stempel = Potongan Rp 30.000** *(untuk transaksi di atas Rp 500.000)*.
+  4. **Info Progres**: Stempel tercatat di sistem & terlihat di **web admin maupun WhatsApp resmi**.
 
 ---
 
-### 3. 🎯 [PFL x MARTFORUM] GIVEAWAY CHAMPIONSHIP PFL (4x WDP MLBB) [Sabtu, 19 Des 2026]
+### 3. 🎯 [PFL x MARTFORUM] STORY REMINDER LIVE CHAMPIONSHIP, LAST CALL TEBAK JUARA 1 & PENGUMUMAN 4 PEMENANG [Sabtu, 19 Des 2026]
 * **ID Jadwal**: `MART-20261219-01`
-* **Konteks Turnamen**: 8 tim poin tertinggi dari Series 1 (`5 Des`) & Series 2 (`12 Des`) bertanding di babak **Championship (Sabtu, 19 Des 2026)**, livestream di **YouTube PPI Tiongkok** mulai **12.45 WIB (13.45 CST)** s.d. estimasi **21.20 WIB (22.20 CST)**.
-* **PIC**: **Dika** (aset visual IG Story/Post) + Koordinasi **Hildan** real-time di grup PPIT.
-* **Detail Hadiah Resmi (ACC Jeremy, 14 Des 2026)**: Total **4x WDP MLBB** untuk **4 pemenang**, masing-masing **1x WDP** untuk:
-  1. **Semifinal 1** *(estimasi 15.30 CST / 14.30 WIB)*
-  2. **Semifinal 2** *(estimasi 16.15 CST / 15.15 WIB)*
-  3. **Perebutan Juara 3** *(estimasi 17.30 CST / 16.30 WIB)*
-  4. **Grand Final** *(estimasi 19.15 CST / 18.15 WIB)*
-* **Mekanisme Eksekusi (`[Menunggu konfirmasi Jeje]`)**:
-  - *Skenario Kesepakatan PPIT (14-15 Des)*: Gunakan **IG Story Polling Tebak Pemenang** di `@martforum.id` 10-15 menit sebelum tiap match dimulai (panitia PPIT memberi info tim lolos di grup WhatsApp secara real-time), lalu undi 1 pemenang per match dari penebak benar yang sudah follow & tag teman di post *Road to Champions*.
-  - *Skenario Alternatif Usulan Jeremy (15 Des)*: Seluruh giveaway **4x WDP** dipusatkan di kolom komentar post *Road to Champions* (`17 Des`) dengan format **Tebak Juara 1**. *(Eksekusi final menunggu keputusan Jeremy dan konfirmasi ke panitia PPIT sebelum post 17 Des naik.)*
+* **Konteks Turnamen**: Babak **Championship PFL (Sabtu, 19 Des 2026)** di **YouTube PPI Tiongkok** mulai **12.45 WIB (13.45 CST)** s.d. estimasi **21.20 WIB (22.20 CST)**.
+* **PIC**: **Dika** (desain Story Reminder & pengumuman pemenang) + **Hildan** (koordinasi grup PPIT & pengundian 4 pemenang).
+* **Rangkaian Output Hari-H (19 Des 2026)**:
+  1. **Story Pagi/Siang (Sebelum `12.45 WIB`)**: Reminder jadwal live YouTube PPI Tiongkok, tombol/link ke Feed `MART-20261217-01` untuk **Last Call Giveaway Tebak Juara 1 (4x WDP MLBB)** sebelum ditutup saat match dimulai, serta pengingat kode promo **`MARTFORUMxPFL`**.
+  2. **Pasca Grand Final (`> 21.20 WIB` / paling lambat `20 Des`)**: Verifikasi peserta (tebak Juara 1 benar + follow IG & TikTok Martforum & Valmart + tag 3 teman), undi **4 pemenang (masing-masing 1x WDP MLBB)**, umumkan di IG Story `@martforum.id`, dan distribusikan hadiah WDP.
 
 ---
 

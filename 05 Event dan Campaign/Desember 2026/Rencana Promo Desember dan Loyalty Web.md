@@ -35,8 +35,8 @@ Sesuai arahan koordinator & Jeremy, promo musiman Desember berjalan terpisah unt
 | Momentum | Tanggal | Brand & Kanal | Tujuan Utama | Mekanik Promo Resmi & Catatan Konfirmasi | Batas Siap Aset |
 | :--- | :---: | :--- | :--- | :--- | :---: |
 | **12.12** | **12 Des** *(Sabtu)* | Martforum & Valmart | *(Dilewati)* | **`SKIPPED / Dibatalkan`** *(Keputusan 13 Des 2026 karena mekanik belum dikunci di jobdesk editor sebelum hari-H).* | - |
-| **Natal** | **24-26 Des** *(Kam-Sab)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tangkap trafik libur sekolah & libur panjang Natal | • **Martforum (Opsi A - ACC Jeremy 15 Des):** **Lucky Order Natal** - setiap order min. **Rp 100.000** otomatis ikut undian tanggal **27 Des 2026** *(hadiah: `[Menunggu konfirmasi Jeje: tetap 3 pemenang x 1 WDP / 475 VP]`)*.<br>• **Valmart (Revisi Opsi B - ACC Jeremy 15 Des):** **Sewa 12 Jam Bonus +12 Jam**, khusus akun **Kode B, A, dan S**. | **22-23 Des** *(wajib beres sebelum Dika cuti 24-27 Des)* |
-| **Tahun Baru** | **30 Des - 1 Jan** *(Rab-Jum)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tutup tahun & dorong transaksi *payday* akhir tahun | • **Martforum (ACC Jeremy 15 Des):** **Rebutan WDP/VP** - **2 hari** bagi-bagi **WDP Rp 10.000** (kuota **3 orang/hari**) + **1 hari** bagi-bagi **475 VP Rp 30.000** (kuota **3 orang**) *(`[Menunggu konfirmasi Jeje: mekanisme kupon/flash sale web & jam mulai rebutan]`)*.<br>• **Valmart (Opsi A - ACC Jeremy 15 Des):** **Sewa 12 Jam & 24 Jam (All Tier) Bonus +6 Jam**. | **28 Des** |
+| **Natal** | **24-26 Des** *(Kam-Sab)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tangkap trafik libur sekolah & libur panjang Natal | • **Martforum (Opsi A - ACC Final Jeremy 16 Des):** **Lucky Order Natal** - setiap order min. **Rp 100.000** otomatis ikut undian tanggal **27 Des 2026** untuk **3 pemenang (2 pemenang x 1 WDP MLBB & 1 pemenang x 475 VP Valorant)**.<br>• **Valmart (Revisi Opsi B - ACC Jeremy 15 Des):** **Sewa 12 Jam Bonus +12 Jam**, khusus akun **Kode B, A, dan S**. | **22-23 Des** *(wajib beres sebelum Dika cuti 24-27 Des)* |
+| **Tahun Baru** | **30 Des - 1 Jan** *(Rab-Jum)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tutup tahun & dorong transaksi *payday* akhir tahun | • **Martforum (Update Final Jeremy 16 Des):** **Rebutan WDP/VP (Setting Waktu Tertentu di Web)** - **2 hari** bagi-bagi **WDP Rp 15.000** *(min. payment gateway Rp 15.000; kuota **3 orang/hari**)* + **1 hari** bagi-bagi **475 VP Rp 30.000** *(kuota **3 orang**)* *(`[Menunggu konfirmasi Jeje: jam mulai & jadwal tanggal WDP vs 475 VP sebelum desain 28 Des]`)*.<br>• **Valmart (Opsi A - ACC Jeremy 15 Des):** **Sewa 12 Jam & 24 Jam (All Tier) Bonus +6 Jam**. | **28 Des** |
 
 > [!NOTE]
 > **Catatan Operasional Week 4 & Libur Live TikTok:**
@@ -45,44 +45,37 @@ Sesuai arahan koordinator & Jeremy, promo musiman Desember berjalan terpisah unt
 
 ---
 
-## 3. Brief Koordinasi Loyalty Card In-Web (`valmart.id`)
+## 3. Brief Koordinasi Loyalty Card In-Web (AKTIF untuk 3 Layanan - Update 16 Des 2026)
 
 * **Penanggung Jawab Sistem Web**: **Devlin**
 * **Penanggung Jawab Promosi, Konsep Poster & Banner Web**: **Hildan**
-* **Eksekusi Desain Grafis**: **Dika** | **Eksekusi Konten Video**: **Helmy**
-* **Target Tayang Konten Launch Pertama**: **Rabu, 16 Desember 2026** *(Video `VAL-20261216-02`)* & **Jumat, 18 Desember 2026** *(Deliverable Desain Dika `VAL-20261218-01`: Poster Medsos & Web Banner Loyalty Card)*.
-* **Update Sistem Web (Jeremy, 13 Des 2026)**: Perbaikan sistem Loyalty Card oleh Devlin dijadwalkan rampung 13 Des; **progres Loyalty Card tampil di web admin & WhatsApp** *(`[Menunggu konfirmasi Jeje: pastikan sudah 100% live 16 Des & detail alur klaimnya]`)*.
+* **Eksekusi Desain Grafis**: **Dika** | **Eksekusi Konten Video**: **Helmy & Tall**
+* **Status Sistem (Konfirmasi Jeremy, 16 Des 2026)**: **AKTIF & sudah bisa dipakai!** Progres stempel terlihat di **web admin & WhatsApp**.
+* **Jadwal Aset**: Video Launch `VAL-20261216-02` (**16 Des 2026**) & Poster Medsos + Web Banner `VAL-20261218-01` (**18 Des 2026**).
 
-### A. Hadiah Resmi yang Sudah Disahkan
-* **5x Sewa** -> **Free Sewa Akun Kode C (12 jam)**
-* **10x Sewa** -> **Free Sewa Akun Kode B (12 jam)**
+### A. Aturan Stempel & Hadiah Resmi untuk 3 Layanan (Konfirmasi Final Jeremy, 16 Des 2026)
 
-### B. Catatan Teknis Sistem & Klaim (Devlin & Jeremy)
-1. **Update Jeremy (13 Des 2026)**: Progres Loyalty Card akan terlihat di **web admin & WhatsApp** pelanggan.
-2. **Konfirmasi Final yang Masih Ditunggu (`[Menunggu konfirmasi Jeje]`)**:
-   - Pastikan sistem web 100% live per **16 Des 2026**.
-   - Basis pencatatan di web (akun login vs input nomor WA) serta cara klaim final saat tembus 5x / 10x (kode voucher otomatis di web vs kirim bukti progress ke WA resmi `+62 831-7136-8721`) sebelum poster & banner `VAL-20261218-01` naik final.
+| Layanan & Platform | Cara Dapat Stempel | Reward 5 Stempel | Reward 10 Stempel | Catatan S&K Penting |
+| :--- | :--- | :--- | :--- | :--- |
+| **Sewa Akun** (`valmart.id`) | **1x sewa** = **1 stempel** | **Free Sewa Kode C (12 jam)** | **Free Sewa Kode B (12 jam)** | Berlaku untuk semua order sewa di sistem. |
+| **Beli Akun / Jubel** (`valmart.id`) | Transaksi kelipatan **Rp 100.000** = **1 stempel** | **Potongan Rp 50.000** *(min. beli Rp 300.000)* | **Potongan Rp 100.000** *(min. beli Rp 300.000)* | Hitung kelipatan per nominal Rp 100rb. |
+| **Top Up Game** (`martforum.id`) | Transaksi kelipatan **Rp 100.000** = **1 stempel** | *(Belum ada tier 5 stempel)* | **Potongan Rp 30.000** *(transaksi di atas Rp 500.000)* | `[Catatan Koordinator: cek S&K apakah potongan 30rb Top Up >500rb dapat digabung USP Bonus Sewa Kode B]`. |
 
-### C. Struktur Copy & Elemen Banner Web (`valmart.id`)
-* **Penempatan**: Homepage / Halaman Katalog Sewa `valmart.id` (rasio Desktop wide & Mobile compact).
+### B. Struktur Copy & Elemen Banner Web (`valmart.id` & `martforum.id`)
+* **Penempatan**: Homepage / Katalog `valmart.id` & `martforum.id` (disarankan **2 varian/slide**: Slide 1 fokus **Sewa & Beli Akun Valmart**, Slide 2 fokus **Top Up Martforum**; rasio Desktop wide & Mobile compact).
 * **Elemen Visual Wajib**:
-  * Ikon kartu stempel 10 slot dengan penanda jelas di **Slot #5 (Kode C 12 Jam)** dan **Slot #10 (Kode B 12 Jam)**.
-  * Gaya visual selaras identitas gaming gelap + aksen tegas khas Valmart.
+  * Ikon kartu stempel 10 slot dengan penanda jelas di **Slot #5** dan **Slot #10**.
+  * Gaya visual selaras identitas masing-masing brand (Valmart: gelap tegas; Martforum: dark/teal modern).
 * **Draf Copy Banner Web**:
-  * **Headline**: `MAKIN SERING MABAR, DAPET GRATIS SEWA DI VALMART.ID`
-  * **Subheadline**: `5x Sewa -> Free Kode C (12 Jam) | 10x Sewa -> Free Kode B (12 Jam)`
-  * **Microcopy / Status**: `[Isi 1 kalimat cara cek progres & klaim setelah jawaban teknis Devlin diterima]`
-  * **Tombol CTA**: `Cek Progress Loyalty` / `Pilih Akun Sekarang`
+  * **Varian Valmart**: *"LOYALTY CARD VALMART.ID AKTIF! Sewa Akun (5x Free Kode C 12j | 10x Free Kode B 12j) & Beli Akun (Kelipatan 100rb = 1 Stempel: 5 Stempel Diskon 50rb | 10 Stempel Diskon 100rb, min. 300rb)."*
+  * **Varian Martforum**: *"LOYALTY CARD MARTFORUM.ID AKTIF! Top Up Kelipatan Rp 100.000 = 1 Stempel | 10 Stempel = Potongan Rp 30.000 (transaksi > Rp 500.000)."*
+  * **Microcopy / Status**: *"Progres stempel otomatis tercatat dan bisa dicek lewat web maupun WhatsApp resmi."*
+  * **Tombol CTA**: `Cek Progress Loyalty` / `Order Sekarang`
 
-### D. Struktur Copy & Elemen Poster Medsos (`@valomart_id` & IG Katalog)
-* **Format**: Feed 1080 x 1350 px (4:5) + Story 1080 x 1920 px (9:16).
+### C. Struktur Copy & Elemen Poster Medsos (`VAL-20261218-01`)
+* **Format**: Carousel Feed `1080 x 1350 px` (Slide 1: Valmart Sewa & Beli Akun; Slide 2: Martforum Top Up) + Story `1080 x 1920 px`.
 * **Susunan Konten**:
-  1. **Header**: *"LOYALTY CARD RESMI DI VALMART.ID"*
-  2. **2 Blok Hadiah Utama**:
-     - **5x Transaksi Sewa** = Gratis Sewa Akun **Kode C (12 Jam)**
-     - **10x Transaksi Sewa** = Gratis Sewa Akun **Kode B (12 Jam)**
-  3. **Alur 3 Langkah Simpel** *(sesuaikan dengan jawaban teknis Devlin)*:
-     - Langkah 1: `[Masuk akun / input nomor WA di valmart.id - tunggu konfirmasi Devlin]`
-     - Langkah 2: Transaksi sewa terhitung otomatis ke kartu loyalty di website.
-     - Langkah 3: `[Klaim kode di web / kirim progress ke WA admin +62 831-7136-8721 - tunggu konfirmasi Devlin]`
-  4. **Footer**: Logo Valmart + `valmart.id` + info resmi IG Katalog.
+  1. **Header**: *"LOYALTY CARD RESMI SUDAH AKTIF!"*
+  2. **Rincian 3 Layanan**: Cantumkan tabel/blok reward Sewa Akun, Beli Akun, dan Top Up sesuai Bagian A.
+  3. **Cara Cek Progres**: Progres tercatat di sistem & terlihat di **web admin serta WhatsApp** (WA resmi Valmart `+62 831-7136-8721`).
+  4. **Footer**: Logo Valmart & Martforum + `valmart.id` & `martforum.id`.

@@ -13,16 +13,16 @@
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 🎆 POSTER PROMO TAHUN BARU MARTFORUM (REBUTAN WDP 10RB & 475 VP 30RB) & CLOSING 2026 [Rabu, 30 Des 2026]
+### 1. 🎆 POSTER PROMO TAHUN BARU MARTFORUM (REBUTAN WDP 15RB & 475 VP 30RB) & CLOSING 2026 [Rabu, 30 Des 2026]
 * **ID Jadwal**: `MART-20261230-01` | **Batas Selesai Desain**: **Senin, 28 Des 2026** (H-2 sebelum tayang)
 * **Jadwal Publikasi**: Rabu, 30 Desember 2026 (Feed IG / Carousel TikTok & Story, periode promo **30 Des 2026 - 1 Jan 2027**).
 * **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
-* **Isi Konten (ACC Promo Tahun Baru Jeremy, 15 Des 2026):**
+* **Isi Konten (Update Final Jeremy, 16 Des 2026):**
   1. **Headline**: *"REBUTAN TAHUN BARU MARTFORUM.ID - TERIMA KASIH 2026, SIAP GAS KE 2027!"*
-  2. **Mekanik Promo Tahun Baru (30 Des 2026 - 1 Jan 2027)**:
-     - **2 Hari Rebutan WDP MLBB Rp 10.000** (kuota terbatas **3 pemenang per hari**).
-     - **1 Hari Rebutan 475 VP Valorant Rp 30.000** (kuota terbatas **3 pemenang**).
-     - `[Menunggu konfirmasi Jeje]`: Cara rebutan final (kode kupon di web, flash sale produk khusus di web, atau jadwal jam mulai rebutan per hari) wajib dikunci sebelum desain masuk produksi 28 Des.
+  2. **Mekanik Promo Tahun Baru (30 Des 2026 - 1 Jan 2027 - Setting Waktu Tertentu di Web `martforum.id`)**:
+     - **2 Hari Rebutan WDP MLBB Rp 15.000** *(minimum payment gateway Rp 15.000; kuota terbatas **3 orang per hari**)*.
+     - **1 Hari Rebutan 475 VP Valorant Rp 30.000** *(kuota terbatas **3 orang**)*.
+     - `[Menunggu konfirmasi Jeje]`: Jam mulai flash sale & pembagian tanggal pasti (hari mana WDP vs 475 VP) sebelum desain masuk produksi **28 Des 2026**.
   3. **Info Bonus VP Permanen** *(tidak berubah)*: Pembelian VP >200rb / >500rb / >=1jt di `martforum.id` tetap dapat bonus sewa akun di Valmart.
   4. **Pesan Brand**: *"Resmi, Otomatis 24 Jam, Cukup ID Game Tanpa Password."*
 

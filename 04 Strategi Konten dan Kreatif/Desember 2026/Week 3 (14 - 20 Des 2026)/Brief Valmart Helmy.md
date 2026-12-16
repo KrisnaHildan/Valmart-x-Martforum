@@ -37,7 +37,7 @@
 * **Format**: POV Pelanggan Setia / Launch Program **Loyalty Card In-Web `valmart.id`** (gaya visual badan vektor + muka **Tall** segede Upin Ipin, opsional sisipan *"spill chat customer"* buatan sendiri).
 * **Durasi**: 22 - 28 detik.
 * **Angle**: Anak tongkrongan yang sering mabar pakai koleksi Valmart akhir pekan sekarang makin untung karena ada **Loyalty Card langsung di website `valmart.id`**: kumpulin **5x** dapat **Free Kode C (12 jam)**, dan **10x** dapat **Free Kode B (12 jam)**.
-* *[Catatan Internal: Per info Jeremy 13 Des, perbaikan web Devlin dijadwalkan selesai 13 Des dan progres terlihat di web admin & WA. `[Menunggu konfirmasi Jeje]` pastikan web sudah 100% live sebelum video publish.]*
+* *[Catatan Internal (Update 16 Des): Loyalty Card In-Web sudah **AKTIF & bisa dipakai** di website (progres terlihat di web admin & WA) untuk semua layanan: Sewa Akun (`5x` Kode C 12j, `10x` Kode B 12j), Beli Akun (kelipatan 100rb = 1 stempel; `5` stempel diskon 50rb, `10` stempel diskon 100rb min. 300rb), serta Top Up Martforum (kelipatan 100rb = 1 stempel; `10` stempel diskon 30rb >500rb). Opsional: tambahkan 1 kalimat singkat bahwa Beli Akun Valmart & Top Up Martforum juga sudah dapat stempel Loyalty Card.]*
 * **Visual**:
   * 0-6s: Pembuka karakter badan vektor + muka **Tall** segede Upin Ipin lagi main pakai skin sultan (Kuronami / Champions) dengan hook VO yang nendang.
   * 6-17s: Rekaman UI **Loyalty Card In-Web di `valmart.id`** (**5x -> Free Kode C 12 Jam** | **10x -> Free Kode B 12 Jam**) + contoh tampilan progres di web/WA.
