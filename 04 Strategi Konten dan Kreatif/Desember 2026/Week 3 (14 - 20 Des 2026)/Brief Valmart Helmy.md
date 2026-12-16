@@ -1,13 +1,16 @@
-# Brief Konten Video Valmart - Helmy
+# Brief Konten Video Valmart - Helmy & Tall
 ## Week 3: 14 - 20 Desember 2026 (Daily Shop Zonk, Launch Loyalty Card In-Web, & Awareness Cashout #2)
 
-**Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Handle IG Katalog Valmart - isi setelah akun dibuat]`** & `valmart.id`  
-**Talent / Editor**: Helmy  
+**Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Menunggu konfirmasi Jeje: handle IG Katalog Valmart]`** & `valmart.id`  
+**Talent VO & Maskot Wajah**: **Tall** *(aktif sejak 10 Des 2026)* | **Video Editor**: **Helmy**  
 **Jadwal Posting**: **Selasa (15 Des), Rabu (16 Des), Kamis (17 Des), Sabtu (19 Des)**
 
 > [!WARNING]
-> **Aturan Wajib Visual Baru, Anti-Suspend, & Anti-Asumsi:**
-> - **Arah Visual Baru:** Bawakan dengan tema **karakter badan vektor + kepala/muka asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** oleh **Helmy** dipadukan gameplay Valorant, tanpa cover brosur teks harga/jualan di 3 detik awal.
+> **Aturan Wajib Visual Baru, Anti-Suspend, & Arahan Terbaru (Jeremy):**
+> - **Arah Visual & Maskot Wajah (Tall):** Gunakan wajah **Tall** (dimanipulasi gaya **karakter badan vektor + kepala/muka ukuran besar ala Upin Ipin, *back to old days* mix meme**) sebagai maskot & cover video Valmart bersama editing **Helmy**.
+> - **Hook Pembuka VO Tall:** Buat kalimat pembuka VO **Tall** lebih nendang dan mengejutkan di 3 detik awal agar menahan *watch time* (tetap tanpa cover brosur harga/jualan vulgar di 3 detik awal).
+> - **Sisipan Chat Customer Buatan Sendiri:** Masukkan variasi **"spill chat customer"** buatan sendiri menggunakan nomor kedua **Helmy** sebagai bumbu konten interaktif (**dilarang** memakai screenshot chat customer asli).
+> - **Live TikTok Skip Desember:** Sesuai keputusan **Jeremy (11 Des 2026)**, **Live TikTok Valmart diliburkan sepanjang Desember 2026** - jangan masukkan ajakan Live TikTok ke dalam naskah atau CTA video.
 > - **Video #11 (Cashout):** Dilarang menyebut *"jual akun"*, *"cair 15 menit"*, atau nominal uang di 3 detik awal/caption. Arahkan ke jalur resmi WhatsApp admin (`+62 831-7136-8721`, chat-only, jual-beli 24 jam) dan `valmart.id`.
 
 ---
@@ -31,18 +34,18 @@
 ---
 
 ### 🎬 Video 10 - Rabu, 16 Des 2026 [🎫 LOYALTY CARD IN-WEB VALMART: 5x FREE KODE C, 10x FREE KODE B]
-* **Format**: POV Pelanggan Setia / Launch Program **Loyalty Card In-Web `valmart.id`** (gaya visual badan vektor + muka besar ala Upin Ipin).
+* **Format**: POV Pelanggan Setia / Launch Program **Loyalty Card In-Web `valmart.id`** (gaya visual badan vektor + muka **Tall** segede Upin Ipin, opsional sisipan *"spill chat customer"* buatan sendiri).
 * **Durasi**: 22 - 28 detik.
 * **Angle**: Anak tongkrongan yang sering mabar pakai koleksi Valmart akhir pekan sekarang makin untung karena ada **Loyalty Card langsung di website `valmart.id`**: kumpulin **5x** dapat **Free Kode C (12 jam)**, dan **10x** dapat **Free Kode B (12 jam)**.
-* *[Catatan Internal: Digeser dari 9 Des. Pastikan fitur web dari Devlin sudah live dan mekanisme tracking/klaim sudah final sebelum video naik.]*
+* *[Catatan Internal: Per info Jeremy 13 Des, perbaikan web Devlin dijadwalkan selesai 13 Des dan progres terlihat di web admin & WA. `[Menunggu konfirmasi Jeje]` pastikan web sudah 100% live sebelum video publish.]*
 * **Visual**:
-  * 0-6s: Pembuka karakter badan vektor + muka Helmy segede Upin Ipin lagi main pakai skin sultan (Kuronami / Champions) sambil senyum ke kamera.
-  * 6-17s: Rekaman UI **Loyalty Card In-Web di `valmart.id`** (**5x -> Free Kode C 12 Jam** | **10x -> Free Kode B 12 Jam**).
+  * 0-6s: Pembuka karakter badan vektor + muka **Tall** segede Upin Ipin lagi main pakai skin sultan (Kuronami / Champions) dengan hook VO yang nendang.
+  * 6-17s: Rekaman UI **Loyalty Card In-Web di `valmart.id`** (**5x -> Free Kode C 12 Jam** | **10x -> Free Kode B 12 Jam**) + contoh tampilan progres di web/WA.
   * 17-25s: Arahkan cek langsung ke `valmart.id` + kontak WA resmi di bio.
 * **Text on Screen (TOS)**:
   * "Yang sering mabar pakai koleksi Valmart wajib tahu fitur web ini!"
   * "Loyalty Card In-Web valmart.id: 5x = Free Kode C (12 Jam) | 10x = Free Kode B (12 Jam)"
-* **Audio / Script (Helmy)**:
+* **Audio / Script (VO Tall / Edit Helmy)**:
   > *"Buat kalian yang langganan pinjam koleksi di Valmart tiap malam minggu atau push rank bareng squad, jangan sampai kelewatan Loyalty Card langsung di website valmart dot id! Setiap lima kali transaksi, kalian bisa dapet bonus gratis pakai Kode C selama dua belas jam. Dan kalau udah tembus sepuluh kali, dapet bonus Kode B selama dua belas jam! Makin sering mabar, makin banyak bonusnya. Cek progres dan detailnya langsung di valmart dot id!"*
 * **Sound / SFX**: Suara stempel / *ding* -> Gameplay highlight finisher -> Lo-fi chill.
 * **Caption**: *"Mabar rutin sekarang makin untung pakai Loyalty Card langsung di website valmart.id: 5x dapat Kode C 12 jam, 10x dapat Kode B 12 jam! Info lengkap cek valmart.id."*
@@ -67,19 +70,18 @@
 
 ---
 
-### 🎬 Video 12 - Sabtu, 19 Des 2026 [🏫 LIBURAN SEKOLAH: PUSH RANK MALAM MINGGU + LIVE TIKTOK]
-* **Format**: POV Liburan Akhir Tahun + Ajakan Live Mabar Sabtu Malam.
+### 🎬 Video 12 - Sabtu, 19 Des 2026 [🏫 LIBURAN SEKOLAH: BEGADANG PUSH RANK + IG KATALOG VALMART]
+* **Format**: POV Liburan Akhir Tahun + Ajakan Cek Stok Ready & Bonus Sewa VP (`@martforum.id`). *(Tanpa Live TikTok - Live diliburkan sepanjang Desember 2026.)*
 * **Durasi**: 20 - 25 detik.
-* **Angle**: Awal liburan sekolah/kampus! Waktunya push rank bareng squad dan merapat ke Live TikTok jam 20.00 WIB. Sekalian ingatkan bonus sewa gratis bisa didapatkan lewat top up VP >200rb di `@martforum.id` atau langsung pilih stok di IG Katalog Valmart.
-* *[Catatan Lapangan: Jika Helmy batal Live TikTok jam 20.00 WIB Sabtu ini, potong kalimat ajakan Live dan arahkan CTA ke `valmart.id` / IG Katalog.]*
+* **Angle**: Awal liburan sekolah/kampus! Waktunya begadang push rank bareng squad dengan koleksi skin ready di **IG Katalog Valmart** & `valmart.id` (bisa juga sisipkan screenshot *"spill chat customer"* buatan sendiri yang minta akun skin buat begadang). Sekalian ingatkan bonus sewa gratis lewat top up VP >200rb di `@martforum.id`.
 * **Visual**:
-  * 0-5s: Helmy lempar tas/buku ke kasur, langsung nyalain PC: *"Resmi libur! Saatnya push rank!"*.
-  * 5-15s: Klip *ace* / *clutch* dengan skin Vandal & Phantom favorit (Kuronami, Prime 3.0, Champions).
-  * 15-22s: Ajakan Live TikTok jam 20.00 WIB + cek IG Katalog.
+  * 0-5s: Karakter badan vektor muka **Tall** lempar tas/buku ke kasur, langsung nyalain PC dengan hook VO nendang: *"Resmi libur! Saatnya push rank!"*.
+  * 5-15s: Klip *ace* / *clutch* dengan skin Vandal & Phantom favorit (Kuronami, Prime 3.0, Champions) + opsional bubble chat buatan sendiri.
+  * 15-22s: Tampilan stok ready `valmart.id` & IG Katalog Valmart + pengingat bonus sewa VP Martforum.
 * **Text on Screen (TOS)**:
   * "Ujian kelar = waktunya push rank bareng squad!"
-  * "Merapat ke Live TikTok jam 20.00 WIB • Stok ready ada di IG Katalog"
-* **Audio / Script (Helmy)**:
-  > *"Ujian udah kelar, tugas udah beres, artinya resmi masuk mode libur panjang! Malam minggu ini jangan sampai mabar lu hambar gara-gara senjata polos. Buat yang mau nyicipin koleksi sultan mulai durasi tiga jam, cek aja stok terbarunya di IG Katalog Valmart atau valmart dot id. Plus buat yang lagi isi VP di Martforum di atas dua ratus ribu, kalian juga dapet bonus sewa gratis di sini! Jangan lupa merapat ke Live jam delapan malam nanti!"*
+  * "Cek stok ready di IG Katalog Valmart & valmart.id"
+* **Audio / Script (VO Tall / Edit Helmy)**:
+  > *"Ujian udah kelar, tugas udah beres, artinya resmi masuk mode libur panjang! Malam minggu ini jangan sampai mabar lu hambar gara-gara senjata polos. Buat yang mau nyicipin koleksi sultan mulai durasi tiga jam sampai dua puluh empat jam, cek aja stok terbarunya di IG Katalog kita atau valmart dot id. Plus buat yang lagi isi VP di Martforum di atas dua ratus ribu, kalian juga dapet bonus sewa gratis di sini! Langsung gaskeun cek valmart dot id!"*
 * **Sound / SFX**: Bel sekolah -> Beat gaming enerjik.
-* **Caption**: *"Yang udah resmi libur mana suaranya?! Merapat ke Live jam 20.00 WIB malam ini! List akun ready cek di [Handle IG Katalog Valmart] & valmart.id."*
+* **Caption**: *"Yang udah resmi libur mana suaranya?! Cek list akun ready buat push rank malam ini di [Menunggu konfirmasi Jeje: handle IG Katalog Valmart] & valmart.id, atau isi VP >200rb di @martforum.id biar dapet bonus sewa gratis!"*

@@ -2,10 +2,12 @@
 **Proyek**: Valmart.id & Martforum.id  
 **Supervisi**: Jeremy | **Koordinator**: Hildan  
 **PIC Sistem Web**: Devlin | **PIC Desain/Video**: Dika & Helmy  
-**Pembaruan**: 7 Desember 2026
+**Pembaruan**: 16 Desember 2026
 
 > [!CAUTION]
-> **Aturan Anti-Asumsi:** Seluruh poin yang masih bertanda **`[Perlu Konfirmasi Final]`** (persentase diskon tambahan, kuota promo, dan teknis sistem web) **dilarang** dipublikasikan ke poster/video sebelum disahkan oleh **Jeremy** atau **Devlin**.
+> **Aturan Anti-Asumsi & Aturan Wajib GitHub (Jeremy, 13 Des 2026):**
+> 1. Seluruh poin yang masih bertanda **`[Menunggu konfirmasi Jeje]`** atau **`[Perlu Konfirmasi Final]`** **dilarang** dipublikasikan ke poster/video sebelum disahkan oleh **Jeremy** atau **Devlin**.
+> 2. **Aturan Wajib H-2:** Setiap event dan promo yang sudah fix **wajib** langsung dimasukkan ke GitHub (`Jadwal Konten.md` + brief mingguan) lengkap dengan batas produksi editor minimal **H-2 sebelum tayang** agar tidak ada promo yang terlewat.
 
 ---
 
@@ -28,16 +30,18 @@ Pembelian Valorant Points (VP) di `martforum.id` otomatis mendapatkan bonus grat
 
 ## 2. Rencana 3 Momentum Promo Desember 2026
 
-Sesuai arahan koordinator, promo musiman Desember difokuskan hanya pada **3 momentum utama** (di luar USP permanen di atas):
+Sesuai arahan koordinator & Jeremy, promo musiman Desember berjalan terpisah untuk **3 momentum utama** tanpa mengubah mekanik **USP permanen** di atas:
 
-| Momentum | Tanggal | Brand & Kanal | Tujuan Utama | Opsi Mekanik Promo `[Perlu Konfirmasi Final Jeremy]` | Batas Siap Aset |
+| Momentum | Tanggal | Brand & Kanal | Tujuan Utama | Mekanik Promo Resmi & Catatan Konfirmasi | Batas Siap Aset |
 | :--- | :---: | :--- | :--- | :--- | :---: |
-| **12.12** | **12 Des** *(Sabtu)* | Martforum (`martforum.id`) + Valmart (Live TikTok 20.00 WIB) | Dorong lonjakan order hari kembar & trafik pertama USP | • Martforum: Tambahan kode kupon / potongan khusus 12.12 untuk VP/MLBB atau tetap menonjolkan **USP Bonus Sewa** + harga promo web.<br>• Valmart: Promo durasi/tier tertentu saat Live TikTok 20.00 WIB. | **10 Des** |
-| **Natal** | **24-26 Des** *(Kam-Sab)* | Valmart (`valmart.id`, IG Katalog) + Martforum (otomatis 24 jam) | Tangkap trafik libur sekolah & libur panjang Natal | • Valmart: Paket sewa libur panjang / booster Loyalty Card selama periode Natal.<br>• Martforum: Pengingat **otomatis 24 jam** + **USP Bonus Sewa** untuk beli skin liburan. | **23 Des** *(wajib beres sebelum Dika cuti 24-27 Des)* |
-| **Tahun Baru** | **30 Des - 1 Jan** *(Rab-Jum)* | Valmart (`valmart.id`) + Martforum (`martforum.id`) | Tutup tahun & dorong transaksi *payday* akhir tahun | • Martforum: Dorong pembelian VP *payday* akhir bulan (otomatis masuk tier Bonus Sewa).<br>• Valmart: Promo mabar Malam Tahun Baru + *reminder* cashout lepas akun lama aman. | **29 Des** |
+| **12.12** | **12 Des** *(Sabtu)* | Martforum & Valmart | *(Dilewati)* | **`SKIPPED / Dibatalkan`** *(Keputusan 13 Des 2026 karena mekanik belum dikunci di jobdesk editor sebelum hari-H).* | - |
+| **Natal** | **24-26 Des** *(Kam-Sab)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tangkap trafik libur sekolah & libur panjang Natal | • **Martforum (Opsi A - ACC Jeremy 15 Des):** **Lucky Order Natal** - setiap order min. **Rp 100.000** otomatis ikut undian tanggal **27 Des 2026** *(hadiah: `[Menunggu konfirmasi Jeje: tetap 3 pemenang x 1 WDP / 475 VP]`)*.<br>• **Valmart (Revisi Opsi B - ACC Jeremy 15 Des):** **Sewa 12 Jam Bonus +12 Jam**, khusus akun **Kode B, A, dan S**. | **22-23 Des** *(wajib beres sebelum Dika cuti 24-27 Des)* |
+| **Tahun Baru** | **30 Des - 1 Jan** *(Rab-Jum)* | Martforum (`martforum.id`) + Valmart (`valmart.id`) | Tutup tahun & dorong transaksi *payday* akhir tahun | • **Martforum (ACC Jeremy 15 Des):** **Rebutan WDP/VP** - **2 hari** bagi-bagi **WDP Rp 10.000** (kuota **3 orang/hari**) + **1 hari** bagi-bagi **475 VP Rp 30.000** (kuota **3 orang**) *(`[Menunggu konfirmasi Jeje: mekanisme kupon/flash sale web & jam mulai rebutan]`)*.<br>• **Valmart (Opsi A - ACC Jeremy 15 Des):** **Sewa 12 Jam & 24 Jam (All Tier) Bonus +6 Jam**. | **28 Des** |
 
 > [!NOTE]
-> **Catatan Operasional Week 4 (Natal):** Karena **Dika** cuti pada **24-27 Desember 2026**, seluruh poster promo Natal (Feed & Story) wajib selesai dan disetujui paling lambat **Rabu, 23 Desember 2026**.
+> **Catatan Operasional Week 4 & Libur Live TikTok:**
+> 1. Karena **Dika** cuti pada **24-27 Desember 2026**, seluruh poster promo Natal (Martforum `MART-20261223-01` & Valmart `VAL-20261223-04`) wajib selesai dan disetujui paling lambat **22-23 Desember 2026**.
+> 2. **Live TikTok Valmart diliburkan (skip) sepanjang Desember 2026** sesuai keputusan Jeremy (11 Des 2026).
 
 ---
 
@@ -46,15 +50,18 @@ Sesuai arahan koordinator, promo musiman Desember difokuskan hanya pada **3 mome
 * **Penanggung Jawab Sistem Web**: **Devlin**
 * **Penanggung Jawab Promosi, Konsep Poster & Banner Web**: **Hildan**
 * **Eksekusi Desain Grafis**: **Dika** | **Eksekusi Konten Video**: **Helmy**
-* **Target Tayang Konten Launch Pertama**: **Rabu, 16 Desember 2026** *(digeser dari 9 Des; target sistem web Devlin + banner/poster siap maksimal 14-15 Des)*
+* **Target Tayang Konten Launch Pertama**: **Rabu, 16 Desember 2026** *(Video `VAL-20261216-02`)* & **Jumat, 18 Desember 2026** *(Deliverable Desain Dika `VAL-20261218-01`: Poster Medsos & Web Banner Loyalty Card)*.
+* **Update Sistem Web (Jeremy, 13 Des 2026)**: Perbaikan sistem Loyalty Card oleh Devlin dijadwalkan rampung 13 Des; **progres Loyalty Card tampil di web admin & WhatsApp** *(`[Menunggu konfirmasi Jeje: pastikan sudah 100% live 16 Des & detail alur klaimnya]`)*.
 
 ### A. Hadiah Resmi yang Sudah Disahkan
 * **5x Sewa** -> **Free Sewa Akun Kode C (12 jam)**
 * **10x Sewa** -> **Free Sewa Akun Kode B (12 jam)**
 
-### B. 2 Pertanyaan Teknis Wajib ke Devlin (Sebelum Banner & Poster Final Naik)
-1. **Basis pencatatan progres stempel di `valmart.id`**: Progres `5x` dan `10x` dihitung berdasarkan **akun login user** di website atau **input nomor WhatsApp** pelanggan?
-2. **Mekanisme klaim hadiah setelah tembus 5x / 10x**: User langsung mendapatkan **kode voucher / klaim otomatis di web**, atau **tunjukkan screenshot progress Loyalty Card di web ke admin WhatsApp resmi (`+62 831-7136-8721`)**?
+### B. Catatan Teknis Sistem & Klaim (Devlin & Jeremy)
+1. **Update Jeremy (13 Des 2026)**: Progres Loyalty Card akan terlihat di **web admin & WhatsApp** pelanggan.
+2. **Konfirmasi Final yang Masih Ditunggu (`[Menunggu konfirmasi Jeje]`)**:
+   - Pastikan sistem web 100% live per **16 Des 2026**.
+   - Basis pencatatan di web (akun login vs input nomor WA) serta cara klaim final saat tembus 5x / 10x (kode voucher otomatis di web vs kirim bukti progress ke WA resmi `+62 831-7136-8721`) sebelum poster & banner `VAL-20261218-01` naik final.
 
 ### C. Struktur Copy & Elemen Banner Web (`valmart.id`)
 * **Penempatan**: Homepage / Halaman Katalog Sewa `valmart.id` (rasio Desktop wide & Mobile compact).

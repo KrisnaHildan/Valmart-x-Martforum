@@ -1,29 +1,39 @@
 # Brief Konten Voice Over (VO) & Desain - Martforum
 ## Week 4: 21 - 27 Desember 2026 (Penyesuaian Libur Dika 24 - 27 Des)
 
-**Target Akun**: `@martforum.id` (Instagram & TikTok)  
+**Target Akun**: `@martforum.id` (Instagram & TikTok) + aset Poster Promo Natal Valmart (`VAL-20261223-04`)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
 **Jadwal Khusus Week 4**: **Senin (21 Des), Selasa (22 Des - Geseran Slot Jumat 25 Des), Rabu (23 Des)**
 
 > [!IMPORTANT]
-> **Pengaturan Deadline Produksi:**
-> Karena Dika berhalangan pada **24 - 27 Desember 2026**, seluruh editing 3 video VO dan 1 Poster Holiday **wajib selesai paling lambat Rabu, 23 Desember 2026**. Tanpa template cover maskot jas ungu, buka video dengan gameplay asli, hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
+> **Pengaturan Deadline Produksi & Aturan Visual:**
+> Karena **Dika** cuti pada **24 - 27 Desember 2026**, seluruh editing 3 video VO dan **2 Poster Promo Natal (Martforum `MART-20261223-01` & Valmart `VAL-20261223-04`)** wajib selesai paling lambat **22 - 23 Desember 2026**. Per arahan Jeremy (Des 2026), **maskot jas ungu Martforum tetap boleh dipakai sepanjang Desember 2026** *(evaluasi gaya baru di Januari 2027)*; tetap buka video dengan hook/gameplay yang jelas, hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
 
 ---
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 🎄 POSTER HOLIDAY MABAR RUSH & BONUS SEWA VP [Rabu, 23 Des 2026]
-* **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG / Carousel TikTok & Story).
+### 1. 🎄 POSTER PROMO NATAL MARTFORUM (LUCKY ORDER MIN. 100RB) & HOLIDAY 24 JAM [Rabu, 23 Des 2026]
+* **ID Jadwal**: `MART-20261223-01` | **Batas Selesai**: **22 - 23 Des 2026** (sebelum cuti Dika `24-27 Des`)
+* **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG / Carousel TikTok & Story, menyambut periode promo **24 - 26 Desember 2026**).
 * **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
-* **Isi Konten (Berdasarkan Fakta Terverifikasi):**
-  1. **Headline**: *"LIBUR PANJANG TETAP GAS MABAR 24 JAM!"*
-  2. **Subheadline**: *"Sistem martforum.id tetap aktif otomatis 24 jam selama libur Natal & Akhir Tahun."*
-  3. **Highlight Produk & USP**:
-     - Top Up VP Valorant (`475 s.d. 13.050 VP`), Diamond & WDP MLBB, Free Fire, PUBG Mobile via QRIS, VA Bank, & E-Wallet.
+* **Isi Konten (ACC Promo Natal Jeremy, 15 Des 2026):**
+  1. **Headline**: *"LUCKY ORDER NATAL MARTFORUM.ID - LIBURAN TETAP OTOMATIS 24 JAM!"*
+  2. **Mekanik Promo Natal (24 - 26 Des 2026)**: Setiap transaksi minimal **Rp 100.000** di `martforum.id` pada periode **24 - 26 Desember 2026** otomatis masuk undian Lucky Order yang diundi pada **Minggu, 27 Desember 2026** *(detail hadiah: `[Menunggu konfirmasi Jeje: tetap 3 pemenang x 1 WDP MLBB / 475 VP]`)*.
+  3. **Highlight Produk & USP Permanen** *(berjalan normal tanpa mengubah tier USP)*:
+     - Top Up VP Valorant (`475 s.d. 13.050 VP`), Diamond & WDP MLBB, Free Fire, PUBG Mobile otomatis 24 jam via QRIS, VA Bank, & E-Wallet.
      - **Bonus Sewa Valmart** untuk pembelian VP: **> Rp 200.000** (Kode C 3 jam), **> Rp 500.000** (Kode B 6 jam), **>= Rp 1.000.000** (Kode A 1 hari).
-  4. **CTA**: *"Isi amunisi kapan saja di martforum.id"*.
+  4. **CTA**: *"Order minimal 100rb selama 24-26 Des di martforum.id dan otomatis ikut undian tanggal 27 Des!"*.
+
+### 2. 🎁 POSTER PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM (KODE B, A, S) [Rabu, 23 Des 2026]
+* **ID Jadwal**: `VAL-20261223-04` | **Batas Selesai**: **22 - 23 Des 2026** (sebelum cuti Dika `24-27 Des`)
+* **Jadwal Publikasi**: Rabu, 23 Desember 2026 (Feed IG `@valomart_id` / IG Katalog Valmart & Story, menyambut periode promo **24 - 26 Desember 2026**).
+* **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
+* **Isi Konten (ACC Promo Natal Jeremy, 15 Des 2026):**
+  1. **Headline**: *"PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM!"*
+  2. **Mekanik Promo (24 - 26 Des 2026)**: Berlaku khusus sewa akun tier **Kode B, Kode A, dan Kode S** *(sewa 12 jam langsung dapat tambahan +12 jam jadi total 24 jam)*.
+  3. **Alur Order & Jam Layanan Resmi**: Cek stok di `valmart.id` atau IG Katalog Valmart, lalu order via WhatsApp resmi admin (`+62 831-7136-8721`, chat-only, jam sewa `08.00 - 01.00 WIB`).
 
 ---
 

@@ -1,26 +1,39 @@
 # Brief Konten Voice Over (VO) & Desain - Martforum
 ## Week 5: 28 - 31 Desember 2026 (Payday & Closing 2026)
 
-**Target Akun**: `@martforum.id` (Instagram & TikTok)  
+**Target Akun**: `@martforum.id` (Instagram & TikTok) + aset Poster Promo Tahun Baru Valmart (`VAL-20261230-04`)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Aktif kembali)*  
-**Jadwal Posting**: **Senin (28 Des), Rabu (30 Des)**
+**Jadwal Posting**: **Senin (28 Des), Rabu (30 Des)** *(batas siap desain promo Tahun Baru maksimal **28 Des 2026**)*
 
 > [!IMPORTANT]
-> **Aturan Produksi:** Buka setiap video dari gameplay asli atau layar UI website (tanpa cover maskot ungu), hindari klaim diskon fiktif jika tidak ada promo khusus web, hindari klaim *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
+> **Aturan Produksi:** Per arahan Jeremy (Des 2026), **maskot jas ungu Martforum tetap boleh dipakai sepanjang Desember 2026** *(evaluasi gaya baru dilakukan untuk Januari 2027)*. Tetap buka video dari gameplay asli atau layar UI website dengan hook kuat, hindari klaim fiktif serta *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
 
 ---
 
 ## 🎨 Bagian 1: Deliverables Desain Grafis (Dika Moklet)
 
-### 1. 🎆 POSTER PENUTUP TAHUN 2026 & NEW YEAR MABAR 2027 [Rabu, 30 Des 2026]
-* **Jadwal Publikasi**: Rabu, 30 Desember 2026 (Feed IG / Carousel TikTok & Story).
+### 1. 🎆 POSTER PROMO TAHUN BARU MARTFORUM (REBUTAN WDP 10RB & 475 VP 30RB) & CLOSING 2026 [Rabu, 30 Des 2026]
+* **ID Jadwal**: `MART-20261230-01` | **Batas Selesai Desain**: **Senin, 28 Des 2026** (H-2 sebelum tayang)
+* **Jadwal Publikasi**: Rabu, 30 Desember 2026 (Feed IG / Carousel TikTok & Story, periode promo **30 Des 2026 - 1 Jan 2027**).
 * **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
-* **Isi Konten**:
-  1. **Headline**: *"TERIMA KASIH 2026, SIAP GAS KE 2027!"*
-  2. **Subheadline**: *"Rayakan malam pergantian tahun bareng squad - sistem martforum.id tetap aktif otomatis 24 jam."*
-  3. **Info Bonus VP**: *"Jangan lupa, pembelian VP >200rb / >500rb / >=1jt di martforum.id tetap dapat bonus sewa akun di Valmart!"*
+* **Isi Konten (ACC Promo Tahun Baru Jeremy, 15 Des 2026):**
+  1. **Headline**: *"REBUTAN TAHUN BARU MARTFORUM.ID - TERIMA KASIH 2026, SIAP GAS KE 2027!"*
+  2. **Mekanik Promo Tahun Baru (30 Des 2026 - 1 Jan 2027)**:
+     - **2 Hari Rebutan WDP MLBB Rp 10.000** (kuota terbatas **3 pemenang per hari**).
+     - **1 Hari Rebutan 475 VP Valorant Rp 30.000** (kuota terbatas **3 pemenang**).
+     - `[Menunggu konfirmasi Jeje]`: Cara rebutan final (kode kupon di web, flash sale produk khusus di web, atau jadwal jam mulai rebutan per hari) wajib dikunci sebelum desain masuk produksi 28 Des.
+  3. **Info Bonus VP Permanen** *(tidak berubah)*: Pembelian VP >200rb / >500rb / >=1jt di `martforum.id` tetap dapat bonus sewa akun di Valmart.
   4. **Pesan Brand**: *"Resmi, Otomatis 24 Jam, Cukup ID Game Tanpa Password."*
+
+### 2. 🎉 POSTER PROMO TAHUN BARU VALMART: SEWA 12 JAM & 24 JAM (ALL TIER) BONUS +6 JAM [Rabu, 30 Des 2026]
+* **ID Jadwal**: `VAL-20261230-04` | **Batas Selesai Desain**: **Senin, 28 Des 2026** (H-2 sebelum tayang)
+* **Jadwal Publikasi**: Rabu, 30 Desember 2026 (Feed IG `@valomart_id` / IG Katalog Valmart & Story, periode promo **30 Des 2026 - 1 Jan 2027**).
+* **Ukuran**: 1080 x 1350 px (Feed) & 1080 x 1920 px (Story).
+* **Isi Konten (ACC Promo Tahun Baru Jeremy, 15 Des 2026):**
+  1. **Headline**: *"PROMO TAHUN BARU VALMART: SEWA 12 JAM & 24 JAM BONUS +6 JAM!"*
+  2. **Mekanik Promo (30 Des 2026 - 1 Jan 2027)**: Berlaku untuk **semua tier akun (All Tier)** - sewa **12 jam** jadi 18 jam, sewa **24 jam** jadi 30 jam.
+  3. **Alur Order & Jam Layanan Resmi**: Cek stok di `valmart.id` atau IG Katalog Valmart, lalu order via WhatsApp resmi admin (`+62 831-7136-8721`, chat-only, jam sewa `08.00 - 01.00 WIB`).
 
 ---
 

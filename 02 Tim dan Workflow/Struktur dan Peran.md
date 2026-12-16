@@ -1,7 +1,7 @@
 # Struktur Tim & Peran Anggota
 **Proyek**: Valmart.id & Martforum.id  
 **Supervisi**: Jeremy | **Koordinator**: Hildan  
-**Pembaruan Terakhir**: 7 Desember 2026
+**Pembaruan Terakhir**: 16 Desember 2026
 
 ---
 
@@ -37,25 +37,34 @@
 
 ### 4. Helmy - PIC Sosmed & Video Editor Valmart
 * **Fokus Utama**: Pertumbuhan `@valomart_id` (IG Utama), `@valmart.id` (TikTok), dan pemisahan katalog ke akun IG Katalog baru Valmart.
-* **Jadwal Tayang**: **4x/minggu (Selasa, Rabu, Kamis, Sabtu)** + **Live TikTok Sabtu 20.00 WIB** *(Week 5 tutup tahun: 3 video)*.
+* **Jadwal Tayang**: **4x/minggu (Selasa, Rabu, Kamis, Sabtu)** *(Week 5 tutup tahun: 3 video; **Live TikTok diliburkan sepanjang Desember 2026** sesuai keputusan Jeremy 11 Des)*.
 * **Tanggung Jawab**:
-  * Memproduksi video pendek bertema visual **karakter badan vektor dengan kepala/muka orang asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** yang tetap aman dari suspend (buka video dengan gameplay/muka asli, bukan brosur harga).
-  * Menyisipkan topik Loyalty Card In-Web (`5x` Free Kode C 12 jam, `10x` Free Kode B 12 jam), awareness cashout (lepas akun aman ke Valmart), dan ajakan cek **IG Katalog baru Valmart** serta `valmart.id`.
-  * Memandu sesi **Live TikTok Demo Skin** setiap Sabtu pukul 20.00 WIB dan menjaga interaksi komentar.
+  * Memproduksi dan mengedit video pendek bertema visual **karakter badan vektor dengan kepala/muka Tall ukuran besar ala Upin Ipin (*back to old days* mix meme)** yang tetap aman dari suspend (buka video dengan hook kuat & gameplay/visual karakter, bukan brosur harga).
+  * Menyiapkan variasi **"spill chat customer"** buatan sendiri menggunakan nomor kedua Helmy (**dilarang** memakai screenshot chat customer asli).
+  * Menyisipkan topik Loyalty Card In-Web (`5x` Free Kode C 12 jam, `10x` Free Kode B 12 jam), awareness cashout (lepas akun aman ke Valmart), promo musiman (Natal & Tahun Baru), serta ajakan cek **IG Katalog baru Valmart** dan `valmart.id`.
 
 ---
 
-### 5. Dika (`@Jamor anyar Moklet`) - Ad Interim Video Editor & Desain Grafis Martforum
-* **Fokus Utama**: Eksekusi visual, edit video VO Martforum, desain poster promo, serta deliverable sponsorship PFL.
-* **Jadwal Aktif**: Mengikuti jadwal **Senin, Rabu, Jumat** (+ aset desain promo & PFL sesuai `Jadwal Konten.md`).
-* **Catatan Libur**: Berhalangan pada **24-27 Desember 2026** (seluruh aset Week 4 selesai sebelum 24 Des; aktif kembali Senin, 28 Des).
+### 5. Tall - Talent VO & Maskot Wajah Valmart *(Aktif sejak 10 Desember 2026)*
+* **Fokus Utama**: Mengisi suara (*Voice Over*) konten video Valmart dan menjadi wajah utama karakter maskot/cover video Valmart bersama **Helmy**.
 * **Tanggung Jawab**:
-  * Mengedit video VO Audrey dengan gaya visual gameplay/UI asli `martforum.id` (tanpa cover maskot jas ungu seragam) dan menampilkan brand recall **`MARTFORUM.ID`** jelas di akhir video.
-  * Mendesain poster promo Martforum, katalog pecahan VP resmi (`475`-`13.050 VP`), poster/banner Loyalty Card sesuai arahan Hildan, serta aset PFL (Kuis Tebak Skor Semi Final, Juara 3, & Final).
+  * Membaca naskah VO Valmart langsung dari Google Sheets Creative Tracker / brief mingguan dengan **hook pembuka 3 detik awal yang lebih nendang dan mengejutkan**.
+  * Menyediakan foto/ekspresi wajah untuk diolah Helmy menjadi karakter badan vektor ala Upin Ipin & cover video Valmart.
+  * Berkoordinasi dengan Helmy & Hildan terkait jadwal rekaman agar target tayang **Selasa, Rabu, Kamis, Sabtu** aman tepat waktu.
 
 ---
 
-### 6. Audrey - Talent VO Martforum & Event Support
+### 6. Dika (`@Jamor anyar Moklet`) - Ad Interim Video Editor & Desain Grafis Martforum
+* **Fokus Utama**: Eksekusi visual, edit video VO Martforum, desain poster promo (Martforum & Valmart), serta deliverable sponsorship PFL.
+* **Jadwal Aktif**: Mengikuti jadwal **Senin, Rabu, Jumat** (+ aset desain promo, Loyalty Card, & PFL sesuai `Jadwal Konten.md`).
+* **Catatan Libur**: Berhalangan pada **24-27 Desember 2026** (seluruh aset Week 4 termasuk 2 Poster Natal wajib selesai paling lambat **22 - 23 Des**; aktif kembali Senin, 28 Des).
+* **Tanggung Jawab**:
+  * Mengedit video VO Audrey dengan gaya visual gameplay/UI asli `martforum.id` **(maskot jas ungu tetap boleh dipakai sepanjang Desember 2026; evaluasi gaya visual baru di Januari 2027)** dan menampilkan brand recall **`MARTFORUM.ID`** jelas di akhir video.
+  * Mendesain poster promo Martforum & Valmart (Natal & Tahun Baru), katalog pecahan VP resmi (`475`-`13.050 VP`), poster & web banner Loyalty Card (`VAL-20261218-01`), serta aset PFL (**Poster Collab Road to Champions 17 Des** & **Giveaway Championship PFL 4x WDP MLBB 19 Des**).
+
+---
+
+### 7. Audrey - Talent VO Martforum & Event Support
 * **Fokus Utama**: Pengisian suara (*Voice Over*) resmi Martforum (`@martforum.id`) dan dukungan event/komunitas.
 * **Jadwal Rekaman / Tayang**: **3x VO/minggu (Senin, Rabu, Jumat)**.
 * **Tanggung Jawab**:
@@ -65,7 +74,7 @@
 
 ---
 
-### 7. Devlin - PIC Sistem Web
+### 8. Devlin - PIC Sistem Web
 * **Fokus Utama**: Pengembangan, stabilitas, dan fitur baru pada website (`valmart.id` & `martforum.id`).
 * **Tanggung Jawab**:
   * Membangun dan memastikan sistem **Loyalty Card In-Web di `valmart.id`** berjalan lancar (pencatatan jumlah sewa dan mekanisme klaim hadiah `5x` / `10x`).
@@ -74,22 +83,22 @@
 
 ---
 
-### 8. Status Jonathan
+### 9. Status Jonathan
 * **Status**: **Cuti Sementara (November - Desember 2026)**. Tugas harian desain dan VO Martforum sementara ditangani oleh **Dika** dan **Audrey**.
 
 ---
 
 ## 2. Matriks RACI (Tim Inti Aktif)
 
-| Area Kerja / Inisiatif | Jeremy | Hildan | Jhona | Helmy | Dika | Audrey | Devlin |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Strategi, Promo Desember, & Brief Mingguan** | A | R | C | C | C | C | C |
-| **Konten Video Valmart (`@valomart_id`, `@valmart.id`, IG Katalog)** | I | A | I | R | I | I | I |
-| **Konten VO & Desain Martforum (`@martforum.id`)** | I | A | I | I | R | R | I |
-| **Konten Sponsorship PFL (Tebak Skor Championship - 19 Des)** | A | R/A | I | I | R | C | I |
-| **Program Streamer / KOL Affiliate** | A | C | R | I | I | I | I |
-| **Sistem Loyalty Card In-Web `valmart.id`** | A | C | I | I | C | I | R |
-| **Promosi, Poster Medsos, & Banner Web Loyalty Card** | A | R | I | C | R | I | C |
-| **Keputusan Diskon, S&K Klaim, & Evaluasi Bulanan** | R/A | R | C | C | I | I | C |
+| Area Kerja / Inisiatif | Jeremy | Hildan | Jhona | Helmy | Tall | Dika | Audrey | Devlin |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Strategi, Promo Desember, & Brief Mingguan** | A | R | C | C | I | C | C | C |
+| **Konten Video Valmart (`@valomart_id`, `@valmart.id`, IG Katalog)** | I | A | I | R | R | I | I | I |
+| **Konten VO & Desain Martforum (`@martforum.id`)** | I | A | I | I | I | R | R | I |
+| **Konten Sponsorship PFL (Road to Champions 17 Des & 4x WDP 19 Des)** | A | R/A | I | I | I | R | C | I |
+| **Program Streamer / KOL Affiliate** | A | C | R | I | I | I | I | I |
+| **Sistem Loyalty Card In-Web `valmart.id`** | A | C | I | I | I | C | I | R |
+| **Promosi, Poster Medsos, & Banner Web Loyalty Card** | A | R | I | C | C | R | I | C |
+| **Keputusan Diskon, S&K Klaim, & Evaluasi Bulanan** | R/A | R | C | C | I | I | I | C |
 
 *Keterangan:* **R** = Pelaksana Utama | **A** = Penanggung Jawab Akhir | **C** = Kolaborasi/Konsultasi | **I** = Penerima Laporan.

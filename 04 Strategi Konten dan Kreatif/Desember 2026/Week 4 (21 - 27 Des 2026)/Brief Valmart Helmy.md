@@ -1,12 +1,16 @@
-# Brief Konten Video Valmart - Helmy
+# Brief Konten Video Valmart - Helmy & Tall
 ## Week 4: 21 - 27 Desember 2026 (Pekan Natal & Long Weekend)
 
-**Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Handle IG Katalog Valmart - isi setelah akun dibuat]`** & `valmart.id`  
-**Talent / Editor**: Helmy  
+**Target Akun**: `@valmart.id` (TikTok) & `@valomart_id` (IG Utama) -> arahkan katalog ke **`[Menunggu konfirmasi Jeje: handle IG Katalog Valmart]`** & `valmart.id`  
+**Talent VO & Maskot Wajah**: **Tall** *(aktif sejak 10 Des 2026)* | **Video Editor**: **Helmy**  
 **Jadwal Posting**: **Selasa (22 Des), Rabu (23 Des), Kamis (24 Des), Sabtu (26 Des)**
 
 > [!WARNING]
-> **Aturan Wajib Visual Baru:** Gunakan gaya visual **karakter badan vektor + muka asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** oleh **Helmy** dipadukan gameplay Valorant, tanpa cover brosur teks jualan/harga vulgar di 3 detik awal. Gunakan hanya data kontak & jam operasional terverifikasi (WA `+62 831-7136-8721` chat-only, sewa `08.00-01.00 WIB`, jual-beli `24 jam`).
+> **Aturan Wajib Visual Baru & Arahan Terbaru (Jeremy):**
+> - **Arah Visual & Maskot Wajah (Tall):** Gunakan wajah **Tall** dengan gaya **karakter badan vektor + muka asli ukuran besar ala Upin Ipin (*back to old days* mix meme)** bersama editing **Helmy**, dipadukan gameplay Valorant dan tanpa cover brosur teks jualan/harga vulgar di 3 detik awal.
+> - **Hook Pembuka VO Tall + Spill Chat Customer:** Buat hook pembuka VO **Tall** lebih nendang/mengejutkan di 3 detik awal, dan sisipkan variasi **"spill chat customer"** buatan sendiri pakai nomor kedua **Helmy** (**dilarang** memakai screenshot chat customer asli).
+> - **Live TikTok Skip Desember:** Sesuai keputusan **Jeremy (11 Des 2026)**, **Live TikTok Valmart diliburkan sepanjang Desember 2026**.
+> - **Fakta Resmi:** Gunakan hanya data kontak & jam operasional terverifikasi (WA `+62 831-7136-8721` chat-only, sewa `08.00-01.00 WIB`, jual-beli `24 jam`).
 
 ---
 
@@ -65,19 +69,18 @@
 
 ---
 
-### 🎬 Video 16 - Sabtu, 26 Des 2026 [🎮 WEEKEND SHOWCASE + LIVE MABAR MALAM MINGGU]
-* **Format**: Showcase Finisher + Undangan Live Mabar Sabtu Malam.
+### 🎬 Video 16 - Sabtu, 26 Des 2026 [🎮 SHOWCASE LONG WEEKEND NATAL: PROMO SEWA 12 JAM BONUS +12 JAM (KODE B, A, S)]
+* **Format**: Showcase Finisher + Reminder Hari Terakhir **Promo Natal Valmart** (`24 - 26 Des 2026`). *(Tanpa Live TikTok - Live diliburkan sepanjang Desember 2026.)*
 * **Durasi**: 20 - 25 detik.
-* **Angle**: Isi long weekend setelah Natal dengan mabar seru di Live TikTok jam 20.00 WIB, sekaligus arahkan penonton ke IG Katalog & promo bonus sewa dari `@martforum.id`.
-* *[Catatan Lapangan: Jika Helmy batal Live TikTok jam 20.00 WIB Sabtu ini, potong kalimat ajakan Live dan arahkan CTA ke `valmart.id` / IG Katalog.]*
+* **Angle**: Isi long weekend akhir pekan Natal dengan mabar pakai koleksi skin sultan lewat **Promo Natal Valmart (hari terakhir 26 Des): sewa 12 jam bonus +12 jam khusus Kode B, Kode A, dan Kode S**, sekaligus arahkan penonton ke IG Katalog Valmart, `valmart.id`, & bonus sewa VP dari `@martforum.id`.
 * **Visual**:
-  * 0-6s: Klip *ace* / *multikill* bersih dengan animasi finisher bervariasi (Kuronami, Prime 3.0, Champions).
-  * 6-15s: Tampilan menu lobi siap *queue* bareng penonton.
-  * 15-22s: Helmy ajak penonton gabung Live TikTok jam 20.00 WIB.
+  * 0-6s: Klip *ace* / *multikill* bersih dengan animasi finisher bervariasi (Kuronami, Prime 3.0, Champions) + hook VO **Tall** yang nendang.
+  * 6-15s: Tampilan daftar akun **Kode B, Kode A, dan Kode S** di `valmart.id` / IG Katalog + opsional *"spill chat customer"* buatan sendiri yang nanya promo 12 jam bonus 12 jam.
+  * 15-22s: Highlight info hari terakhir Promo Natal Valmart (`26 Des`) + arahkan order ke WA resmi admin.
 * **Text on Screen (TOS)**:
-  * "Long weekend mabar di rumah aja? Gas Live TikTok jam 20.00 WIB!"
-  * "Cek koleksi ready di IG Katalog Valmart & valmart.id"
-* **Audio / Script (Helmy)**:
-  > *"Long weekend masih di rumah aja? Mending merapat ke lobi bareng gua nanti malam jam delapan di Live TikTok! Kalian bisa request mau lihat finisher skin apa aja dari katalog Valmart, atau ikut mabar bareng. Yang pengen nyicipin koleksi sendiri buat push rank malam ini, pilihan durasinya dari tiga jam sampai dua puluh empat jam, tinggal cek IG Katalog atau valmart dot id!"*
+  * "Long weekend Natal mabar di rumah? Hari terakhir Promo 12 Jam Bonus +12 Jam!"
+  * "Khusus Kode B, A, & S (24-26 Des) • Cek IG Katalog & valmart.id"
+* **Audio / Script (VO Tall / Edit Helmy)**:
+  > *"Long weekend Natal masih gabut di rumah aja? Mumpung hari ini hari terakhir Promo Natal Valmart, kalau lu sewa dua belas jam buat akun Kode B, Kode A, atau Kode S, langsung dapet bonus tambahan dua belas jam lagi alias full dua puluh empat jam! Lumayan banget buat push rank bareng squad dari siang sampai besoknya. Cek stok ready-nya sekarang di IG Katalog kita atau valmart dot id!"*
 * **Sound / SFX**: Beat Phonk selaras dengan *kill banner* in-game.
-* **Caption**: *"Long weekend waktunya push rank bareng! Sampai ketemu di Live jam 20.00 WIB nanti malam. Cek stok di [Handle IG Katalog Valmart] & valmart.id."*
+* **Caption**: *"Hari terakhir Promo Natal Valmart (24-26 Des)! Sewa 12 jam akun Kode B, A, atau S langsung bonus +12 jam. Cek stok ready di [Menunggu konfirmasi Jeje: handle IG Katalog Valmart] & valmart.id."*

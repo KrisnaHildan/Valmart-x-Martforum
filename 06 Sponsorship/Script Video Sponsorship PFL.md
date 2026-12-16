@@ -61,7 +61,7 @@ Jika ingin versi yang lebih *punchy* di 3 detik pertama (khusus TikTok `@martfor
 
 ---
 
-## 📱 Draft Caption Collab Post (`@martforum.id` x `[Handle IG PFL / PPIT Fun League]`)
+## 📱 Draft Caption Collab Post (`@martforum.id` x `@ppitdepol` & `@ppitiongkok`)
 
 > Seharian sibuk sama aktivitas dan kerjaan? Cara paling simpel buat nge-charge energi ya kumpul bareng teman satu tim - mau di arena pertandingan maupun di layar game. ⚽🎮
 >
