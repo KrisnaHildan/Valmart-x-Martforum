@@ -25,6 +25,17 @@
      - `[Menunggu konfirmasi Jeje]`: Jam mulai flash sale & pembagian tanggal pasti (hari mana WDP vs 475 VP) sebelum desain masuk produksi **28 Des 2026**.
   3. **Info Bonus VP Permanen** *(tidak berubah)*: Pembelian VP >200rb / >500rb / >=1jt di `martforum.id` tetap dapat bonus sewa akun di Valmart.
   4. **Pesan Brand**: *"Resmi, Otomatis 24 Jam, Cukup ID Game Tanpa Password."*
+* **Draft Caption Siap Upload (`@martforum.id`)**:
+  > REBUTAN TAHUN BARU MARTFORUM.ID! 🎆⚡
+  >
+  > Terima kasih sudah mabar bareng Martforum sepanjang 2026! Menyambut 2027, siap-siap ikutan promo **Rebutan Tahun Baru** di martforum.id periode **30 Desember 2026 - 1 Januari 2027**:
+  > 🔥 **2 Hari Rebutan WDP MLBB Rp 15.000** (kuota 3 orang per hari - tanggal [isi setelah konfirmasi Jeje], jam [isi setelah konfirmasi Jeje] WIB)
+  > 🔥 **1 Hari Rebutan 475 VP Valorant Rp 30.000** (kuota 3 orang - tanggal [isi setelah konfirmasi Jeje], jam [isi setelah konfirmasi Jeje] WIB)
+  >
+  > Plus pembelian VP >200rb / >500rb / >=1jt tetap dapat bonus sewa akun di @valomart_id dan sistem tetap otomatis 24 jam selama malam tahun baru!
+  > Catat jamnya dan standby di martforum.id!
+  >
+  > #Martforum #PromoTahunBaru #RebutanWDP #RebutanVP #TopUpOtomatis24Jam
 
 ### 2. 🎉 POSTER PROMO TAHUN BARU VALMART: SEWA 12 JAM & 24 JAM (ALL TIER) BONUS +6 JAM [Rabu, 30 Des 2026]
 * **ID Jadwal**: `VAL-20261230-04` | **Batas Selesai Desain**: **Senin, 28 Des 2026** (H-2 sebelum tayang)
@@ -34,6 +45,14 @@
   1. **Headline**: *"PROMO TAHUN BARU VALMART: SEWA 12 JAM & 24 JAM BONUS +6 JAM!"*
   2. **Mekanik Promo (30 Des 2026 - 1 Jan 2027)**: Berlaku untuk **semua tier akun (All Tier)** - sewa **12 jam** jadi 18 jam, sewa **24 jam** jadi 30 jam.
   3. **Alur Order & Jam Layanan Resmi**: Cek stok di `valmart.id` atau IG Katalog Valmart, lalu order via WhatsApp resmi admin (`+62 831-7136-8721`, chat-only, jam sewa `08.00 - 01.00 WIB`).
+* **Draft Caption Siap Upload (`@valomart_id` / IG Katalog)**:
+  > PROMO TAHUN BARU VALMART: SEWA 12 JAM & 24 JAM BONUS +6 JAM! 🎉🔥
+  >
+  > Rayakan pergantian tahun di lobi Valorant bareng squad! Khusus periode **30 Desember 2026 - 1 Januari 2027**, setiap sewa **12 jam** atau **24 jam** untuk **SEMUA TIER AKUN (All Tier)** langsung dapat **bonus +6 jam**!
+  >
+  > Cek katalog stok ready di valmart.id atau IG Katalog Valmart, lalu order lewat WhatsApp resmi admin (+62 831-7136-8721, chat-only, jam sewa 08.00 - 01.00 WIB).
+  >
+  > #Valmart #PromoTahunBaru #SewaAkunValorant #ValorantIndonesia #NewYearMabar
 
 ---
 

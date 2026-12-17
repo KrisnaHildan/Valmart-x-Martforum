@@ -28,6 +28,24 @@
      - **Cara Ikut**: Tulis tebakan **Juara 1 PFL Championship** di kolom komentar Feed `@martforum.id` *(ditutup sebelum Championship dimulai, Sabtu 19 Des jam `12.45 WIB`)*.
      - **Syarat Wajib**: Follow **Instagram & TikTok Martforum dan Valmart**, lalu **tag 3 teman** di komentar.
 * **Catatan Tambahan PFL (17 Des)**: **Banner livestreaming versi baru** sedang dalam proses dan dikejar Jeremy untuk dikirim ke panitia PPIT sesuai janji **17 Desember 2026**.
+* **Draft Caption Siap Upload (`@martforum.id`)**:
+  > ROAD TO CHAMPIONS PFL 2026/2027 + GIVEAWAY 4x WDP MLBB! 🏆🔥
+  >
+  > Delapan tim terbaik dari Series 1 dan 2 siap adu taktik di babak Championship PPIT Fun League (PFL) @ppitdepol x @ppitiongkok!
+  >
+  > 📅 Sabtu, 19 Desember 2026
+  > 📺 Live Streaming: YouTube PPI Tiongkok (mulai 12.45 WIB / 13.45 CST)
+  > ⚔️ Format: QF (BO1), Semifinal (BO1), Juara 3 (BO3), Grand Final (BO5)
+  >
+  > IKUTAN GIVEAWAY TEBAK JUARA 1 (Total 4x WDP MLBB untuk 4 pemenang)!
+  > Cara ikutan gampang banget:
+  > 1. Follow Instagram @martforum.id & @valomart_id + TikTok @martforum.id & @valmart.id
+  > 2. Tulis tebakan tim JUARA 1 PFL Championship di kolom komentar + tag 3 teman kalian!
+  > *(Tebakan ditutup Sabtu, 19 Des jam 12.45 WIB sebelum Championship dimulai. Pemenang diumumkan di Story @martforum.id setelah Grand Final!)*
+  >
+  > Butuh top up MLBB atau game favorit sebelum mabar? Gunakan kode promo resmi **MARTFORUMxPFL** di martforum.id! Otomatis 24 jam tanpa password.
+  >
+  > #PFLxMartforum #PPITFunLeague #Martforum #Valmart #MLBBGiveaway #GiveawayWDP
 
 ---
 
@@ -43,6 +61,24 @@
   2. **Beli Akun (`valmart.id`)**: Transaksi kelipatan **Rp 100.000 = 1 stempel** -> **5 stempel = Potongan Rp 50.000** *(min. pembelian Rp 300.000)* | **10 stempel = Potongan Rp 100.000** *(min. pembelian Rp 300.000)*.
   3. **Top Up (`martforum.id`)**: Transaksi kelipatan **Rp 100.000 = 1 stempel** -> **10 stempel = Potongan Rp 30.000** *(untuk transaksi di atas Rp 500.000)*.
   4. **Info Progres**: Stempel tercatat di sistem & terlihat di **web admin maupun WhatsApp resmi**.
+* **Draft Caption Siap Upload (Carousel IG `@valomart_id` / IG Katalog & `@martforum.id`)**:
+  > LOYALTY CARD RESMI SUDAH AKTIF! Makin sering transaksi, makin banyak bonusnya! 🎫🔥
+  >
+  > Sekarang setiap order di ekosistem Valmart & Martforum langsung ngumpulin stempel:
+  > 🟣 **Sewa Akun Valorant (`valmart.id`)** - 1x sewa = 1 stempel:
+  > • 5 stempel: GRATIS sewa Kode C (12 jam)
+  > • 10 stempel: GRATIS sewa Kode B (12 jam)
+  >
+  > 🟣 **Beli Akun Valorant (`valmart.id`)** - kelipatan Rp 100rb = 1 stempel:
+  > • 5 stempel: Potongan Rp 50.000 *(min. pembelian Rp 300rb)*
+  > • 10 stempel: Potongan Rp 100.000 *(min. pembelian Rp 300rb)*
+  >
+  > 🔵 **Top Up Game (`martforum.id`)** - kelipatan Rp 100rb = 1 stempel:
+  > • 10 stempel: Potongan Rp 30.000 *(transaksi di atas Rp 500rb)*
+  >
+  > Progres stempel kamu tercatat di sistem dan bisa dicek lewat web maupun WhatsApp resmi. Langsung cek katalog di valmart.id dan top up di martforum.id sekarang!
+  >
+  > #Valmart #Martforum #LoyaltyCard #SewaAkunValorant #TopUpGameOtomatis
 
 ---
 

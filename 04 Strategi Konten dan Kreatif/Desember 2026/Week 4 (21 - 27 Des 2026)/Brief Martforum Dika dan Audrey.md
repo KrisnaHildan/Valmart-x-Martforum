@@ -25,6 +25,19 @@
      - Top Up VP Valorant (`475 s.d. 13.050 VP`), Diamond & WDP MLBB, Free Fire, PUBG Mobile otomatis 24 jam via QRIS, VA Bank, & E-Wallet.
      - **Bonus Sewa Valmart** untuk pembelian VP: **> Rp 200.000** (Kode C 3 jam), **> Rp 500.000** (Kode B 6 jam), **>= Rp 1.000.000** (Kode A 1 hari).
   4. **CTA**: *"Order minimal 100rb selama 24-26 Des di martforum.id dan otomatis ikut undian 2 WDP & 475 VP tanggal 27 Des!"*.
+* **Draft Caption Siap Upload (`@martforum.id`)**:
+  > LUCKY ORDER NATAL MARTFORUM.ID! 🎄🎮
+  >
+  > Rayakan libur Natal bareng squad tanpa takut toko tutup! Sistem martforum.id tetap jalan otomatis 24 jam penuh selama tanggal merah.
+  >
+  > Khusus periode **24 - 26 Desember 2026**, setiap transaksi minimal **Rp 100.000** di martforum.id otomatis ikut undian Lucky Order (diundi Minggu, 27 Desember 2026) berhadiah:
+  > 🏆 2 pemenang x 1 Weekly Diamond Pass (WDP) MLBB
+  > 🏆 1 pemenang x 475 VP Valorant
+  >
+  > Plus pembelian VP Valorant >200rb / >500rb / >=1jt tetap otomatis dapat bonus sewa akun di @valomart_id!
+  > Langsung top up di martforum.id - cukup ID game tanpa password.
+  >
+  > #Martforum #PromoNatal #LuckyOrder #TopUpOtomatis24Jam #ValorantID #MLBBIndonesia
 
 ### 2. 🎁 POSTER PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM (KODE B, A, S) [Rabu, 23 Des 2026]
 * **ID Jadwal**: `VAL-20261223-04` | **Batas Selesai**: **22 - 23 Des 2026** (sebelum cuti Dika `24-27 Des`)
@@ -34,6 +47,15 @@
   1. **Headline**: *"PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM!"*
   2. **Mekanik Promo (24 - 26 Des 2026)**: Berlaku khusus sewa akun tier **Kode B, Kode A, dan Kode S** *(sewa 12 jam langsung dapat tambahan +12 jam jadi total 24 jam)*.
   3. **Alur Order & Jam Layanan Resmi**: Cek stok di `valmart.id` atau IG Katalog Valmart, lalu order via WhatsApp resmi admin (`+62 831-7136-8721`, chat-only, jam sewa `08.00 - 01.00 WIB`).
+* **Draft Caption Siap Upload (`@valomart_id` / IG Katalog)**:
+  > PROMO NATAL VALMART: SEWA 12 JAM BONUS +12 JAM! 🎁❄️
+  >
+  > Libur Natal waktunya push rank pakai skin andalan seharian penuh! Khusus periode **24 - 26 Desember 2026**, sewa akun durasi **12 jam** langsung dapat **bonus +12 jam** (total 24 jam)!
+  >
+  > Berlaku khusus akun tier **Kode B, Kode A, dan Kode S**.
+  > Cek stok akun ready di valmart.id atau IG Katalog Valmart, lalu langsung order lewat WhatsApp resmi admin (+62 831-7136-8721, chat-only, jam sewa 08.00 - 01.00 WIB).
+  >
+  > #Valmart #PromoNatal #SewaAkunValorant #ValorantIndonesia #RentalAkunValorant
 
 ---
 
