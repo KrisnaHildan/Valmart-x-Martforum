@@ -4,7 +4,7 @@
 **Target Akun**: `@martforum.id` (Instagram & TikTok) + dukungan aset desain `valmart.id` (`VAL-20261218-01`)  
 **Talent VO**: **Audrey**  
 **Editor Video & Desain Grafis**: **Dika (`@Jamor anyar Moklet`)** *(Ad Interim)*  
-**Jadwal Posting**: **Senin (14 Des), Rabu (16 Des), Kamis (17 Des - PFL Road to Champions), Jumat (18 Des - VO + Desain Loyalty Card Valmart), Sabtu (19 Des - PFL Championship)**
+**Jadwal Posting**: **Senin (14 Des), Rabu (16 Des), Kamis (17 Des - PFL Road to Champions), Jumat (18 Des - VO + Desain Loyalty Card Valmart), Sabtu (19 Des - PFL Championship Reminder), Minggu (20 Des - Poster Pengumuman 4 Pemenang PFL)**
 
 > [!IMPORTANT]
 > **Aturan Produksi:** Per arahan Jeremy (Desember 2026), **maskot jas ungu Martforum tetap boleh dipakai sepanjang Desember 2026** *(evaluasi gaya visual baru dilakukan untuk Januari 2027)*. Tetap buka video dengan hook/gameplay yang kuat, hindari klaim waktu spesifik *"3 detik"*, dan tutup setiap video dengan suara serta teks **`MARTFORUM.ID`** yang jelas.
@@ -82,13 +82,41 @@
 
 ---
 
-### 3. 🎯 [PFL x MARTFORUM] STORY REMINDER LIVE CHAMPIONSHIP, LAST CALL TEBAK JUARA 1 & PENGUMUMAN 4 PEMENANG [Sabtu, 19 Des 2026]
+### 3. 🎯 [PFL x MARTFORUM] STORY REMINDER LIVE CHAMPIONSHIP & LAST CALL GIVEAWAY PFL (`4x WDP`) [Sabtu, 19 Des 2026]
 * **ID Jadwal**: `MART-20261219-01`
 * **Konteks Turnamen**: Babak **Championship PFL (Sabtu, 19 Des 2026)** di **YouTube PPI Tiongkok** mulai **12.45 WIB (13.45 CST)** s.d. estimasi **21.20 WIB (22.20 CST)**.
-* **PIC**: **Dika** (desain Story Reminder & pengumuman pemenang) + **Hildan** (koordinasi grup PPIT & pengundian 4 pemenang).
+* **PIC**: **Dika** (desain Story Reminder & Last Call) + **Hildan** (koordinasi grup PPIT & pengundian acak 4 pemenang pasca Final).
 * **Rangkaian Output Hari-H (19 Des 2026)**:
-  1. **Story Pagi/Siang (Sebelum `12.45 WIB`)**: Reminder jadwal live YouTube PPI Tiongkok, tombol/link ke Feed `MART-20261217-01` untuk **Last Call Giveaway Tebak Juara 1 (4x WDP MLBB)** sebelum ditutup saat match dimulai, serta pengingat kode promo **`MARTFORUMxPFL`**.
-  2. **Pasca Grand Final (`> 21.20 WIB` / paling lambat `20 Des`)**: Verifikasi peserta (tebak Juara 1 benar + follow IG & TikTok Martforum & Valmart + tag 3 teman), undi **4 pemenang (masing-masing 1x WDP MLBB)**, umumkan di IG Story `@martforum.id`, dan distribusikan hadiah WDP.
+  1. **Story Pagi/Siang (Sebelum `12.45 WIB`)**: Reminder jadwal live YouTube PPI Tiongkok, tombol/link ke Feed `MART-20261217-01` untuk **Last Call Giveaway 4x WDP MLBB** sebelum ditutup saat match dimulai, serta pengingat kode promo **`MARTFORUMxPFL`**.
+  2. **Pasca Grand Final (`> 21.20 WIB`)**: Hildan melakukan pengundian acak **4 pemenang dari semua peserta yang komen** di post `MART-20261217-01` dan memenuhi syarat (follow IG & TikTok Martforum & Valmart + tag 3 teman), lalu menyerahkan 4 username pemenang ke **Dika** untuk dibuatkan poster pengumuman tayang Minggu (`20 Des`).
+
+---
+
+### 4. 🏆 [PFL x MARTFORUM] POSTER PENGUMUMAN 4 PEMENANG GIVEAWAY PFL (FEED & STORY IG) [Minggu, 20 Des 2026]
+* **ID Jadwal**: `MART-20261220-01` | **Batas Produksi**: Setelah undian pasca Final (`19 Des malam`) -> tayang **Minggu, 20 Des 2026**.
+* **Format (ACC Final Jeremy, 18 Des 2026)**: Feed IG (`1080 x 1350 px`) & IG Story (`1080 x 1920 px`) di **`@martforum.id`** *(mention akun PPIT `@ppitdepol` & `@ppitiongkok` agar mudah direpost ke Story)*.
+* **Aturan Penentuan Pemenang (ACC Final Jeremy, 18 Des 2026)**:
+  - **4 pemenang dipilih secara acak dari semua komentator** di post `MART-20261217-01` yang memenuhi syarat (follow IG & TikTok Martforum & Valmart + tag 3 teman), masing-masing mendapatkan **1x Weekly Diamond Pass (WDP) MLBB**.
+* **Elemen Desain Wajib**:
+  1. **Header**: *"SELAMAT KEPADA 4 PEMENANG GIVEAWAY PFL x MARTFORUM.ID!"*.
+  2. **Daftar Pemenang**: 4 slot username pemenang + keterangan hadiah **`1x WDP MLBB`** per pemenang.
+  3. **Instruksi Klaim**: DM ke **`@martforum.id`** dengan mengirim **User ID & Server MLBB** untuk proses pengiriman hadiah.
+  4. **Footer**: Logo PFL & `martforum.id` + info kode promo **`MARTFORUMxPFL`**.
+* **Draft Caption Siap Upload (`@martforum.id`)**:
+  > SELAMAT KEPADA 4 PEMENANG GIVEAWAY PFL x MARTFORUM.ID! 🏆🎉
+  >
+  > Terima kasih untuk semua yang sudah ikut meramaikan PFL Championship bersama @martforum.id x @ppitdepol x @ppitiongkok! Berdasarkan pengundian acak dari seluruh peserta yang memenuhi syarat di kolom komentar, ini dia 4 pemenang yang berhak mendapatkan masing-masing **1x Weekly Diamond Pass (WDP) MLBB**:
+  > 1. @[username_1]
+  > 2. @[username_2]
+  > 3. @[username_3]
+  > 4. @[username_4]
+  >
+  > Bagi para pemenang, segera **DM ke @martforum.id** dengan format:
+  > **Nama / User ID + Server MLBB** agar hadiah WDP bisa langsung diproses!
+  >
+  > Yang belum beruntung jangan sedih, top up MLBB & game favorit lainnya tetap pakai kode promo **MARTFORUMxPFL** di martforum.id - otomatis 24 jam tanpa password!
+  >
+  > #PFLxMartforum #PPITFunLeague #Martforum #GiveawayWDP #MLBBIndonesia
 
 ---
 

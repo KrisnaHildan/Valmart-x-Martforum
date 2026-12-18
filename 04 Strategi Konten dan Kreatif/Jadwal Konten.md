@@ -123,6 +123,7 @@
 | VAL-20261218-01 | 2026-12-18 | Valmart | Dika (Editor & Desain) | Poster & Web Banner Loyalty Card Aktif (Sewa & Beli Akun Valmart + Top Up Martforum) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261219-01 | 2026-12-19 | Valmart | Helmy (Video) | Video #12: POV Liburan Sekolah - Begadang Push Rank + IG Katalog Valmart | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Valmart Helmy.md |
 | MART-20261219-01 | 2026-12-19 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Story Reminder Live Championship, Last Call Tebak Juara 1 (4x WDP) & Kode MARTFORUMxPFL | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
+| MART-20261220-01 | 2026-12-20 | Martforum | Dika (Editor & Desain) | [PFL x Martforum] Poster Pengumuman 4 Pemenang Giveaway PFL (Feed & Story IG) | Desember 2026/Week 3 (14 - 20 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261221-01 | 2026-12-21 | Martforum | Audrey (VO) | VO #9: Meme Solo Queue Liburan Sekolah (4 Duelist Auto-Lock) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | MART-20261222-01 | 2026-12-22 | Martforum | Audrey (VO) | VO #10: Geseran Slot Jumat - Libur Panjang Tetap Otomatis 24 Jam & Bonus Sewa VP | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Martforum Dika dan Audrey.md |
 | VAL-20261222-02 | 2026-12-22 | Valmart | Helmy (Video) | Video #13: Meme Sekte Skin Musim Dingin (Snowfall 2.0 vs Cryostasis vs Kuronami Putih) | Desember 2026/Week 4 (21 - 27 Des 2026)/Brief Valmart Helmy.md |

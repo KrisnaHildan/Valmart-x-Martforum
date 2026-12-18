@@ -67,12 +67,14 @@ Kemitraan **PFL x Martforum.id** memadukan pilar *official branding*, interaksi 
 * **Feed "Road to Champions" & Giveaway (Kamis, 17 Des 2026 - ACC Final Jeremy 16 Des 2026)**:
   - Upload **Feed IG di `@martforum.id` (bukan Collab Feed)** lalu dibantu **repost ke IG Story PPIT** (`@ppitdepol` & `@ppitiongkok`), sesuai kesepakatan awal post Story bersama PPIT.
   - Memuat bracket Top 8, format turnamen, jadwal live **YouTube PPI Tiongkok** (`12.45 - 21.20 WIB`), & **Kode Promo Resmi `MARTFORUMxPFL`** *(mekanisme sama seperti kode promo streamer di `martforum.id`)*.
-* **Mekanisme Giveaway Final (ACC Jeremy, 16 Des 2026 - Total 4 Pemenang = 4x WDP MLBB)**:
+* **Mekanisme Giveaway Final (ACC Jeremy, 16 Des & Update 18 Des 2026 - Total 4 Pemenang = 4x WDP MLBB)**:
   - **Hadiah**: **4x Weekly Diamond Pass (WDP) MLBB** untuk **4 orang pemenang**.
   - **Cara Ikut**: Tulis tebakan **Juara 1 PFL Championship** di kolom komentar Feed `@martforum.id` (`MART-20261217-01`) sebelum Championship dimulai (**Sabtu, 19 Des jam 12.45 WIB**).
   - **Syarat Wajib**: Follow **Instagram & TikTok Martforum serta Valmart**, dan **tag 3 teman** di komentar.
-* **Eksekusi Hari-H Championship (Sabtu, 19 Desember 2026 - `MART-20261219-01`)**:
-  - Tayangkan **IG Story Reminder Live Championship** (`12.45 WIB` di YouTube PPI Tiongkok), **Last Call Tebak Juara 1**, pengingat kode promo **`MARTFORUMxPFL`**, serta **pengumuman & distribusi hadiah 4x WDP** setelah Grand Final selesai (`> 21.20 WIB` / paling lambat `20 Des`).
+  - **Penentuan Pemenang (ACC Final Jeremy, 18 Des 2026)**: **4 pemenang dipilih secara acak dari semua komentator** yang memenuhi syarat (tidak harus tebakan juara 1 benar).
+* **Eksekusi Hari-H & Pasca Championship**:
+  - **Sabtu, 19 Des 2026 (`MART-20261219-01`)**: Tayangkan **IG Story Reminder Live Championship** (`12.45 WIB` di YouTube PPI Tiongkok), **Last Call Giveaway**, & pengingat kode promo **`MARTFORUMxPFL`**, lalu lakukan pengundian acak 4 pemenang pasca Grand Final.
+  - **Minggu, 20 Des 2026 (`MART-20261220-01`)**: Dika unggah **Poster Pengumuman 4 Pemenang Giveaway PFL** di **Feed & Story IG `@martforum.id`** dan proses distribusi 4x WDP MLBB.
 
 ---
 
@@ -166,4 +168,5 @@ Sesuai arahan strategi, aset konten resmi peluncuran collab **PFL x Martforum.id
 | **Poster Feed Collab** | Dika | Panitia PFL | Feed IG 1080x1350 px + Collab Post (`@ppitdepol`, `@ppitiongkok`) | ✅ Tayang 5 Des |
 | **Video Collab (30s)** | Dika & Audrey *(VO)* | Panitia PFL | Video Vertikal 9:16 + Collab Post (`@ppitdepol`, `@ppitiongkok`) | ✅ Tayang 6 Des |
 | **Feed "Road to Champions" + Giveaway Tebak Juara 1 + Kode Promo** | Dika | Panitia PFL | Feed IG `@martforum.id` + Repost IG Story `@ppitdepol` & `@ppitiongkok` + Kode `MARTFORUMxPFL` | ⏳ Tayang 17 Des (`MART-20261217-01`) |
-| **Championship Live Reminder & Pengumuman 4 Pemenang WDP** | Dika & Hildan | Panitia PFL | Story Reminder `12.45 WIB`, Last Call Tebak Juara 1, & Pengumuman 4x WDP pasca Final | ⏳ Tayang 19 Des (`MART-20261219-01`) |
+| **Championship Live Reminder & Last Call Giveaway** | Dika & Hildan | Panitia PFL | Story Reminder `12.45 WIB`, Last Call Giveaway, & Undian Acak Pasca Final | ⏳ Tayang 19 Des (`MART-20261219-01`) |
+| **Poster Pengumuman 4 Pemenang Giveaway PFL** | Dika & Hildan | Panitia PFL | Feed IG 1080x1350 & Story IG `@martforum.id` (4 pemenang acak dari semua komen) | ⏳ Tayang 20 Des (`MART-20261220-01`) |
